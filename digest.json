@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T12:19:24.448510+00:00",
- "generated_display": "Sunday, 29 November 2026 · 14:19",
+ "generated_at": "2026-11-29T21:29:40.293255+00:00",
+ "generated_display": "Sunday, 29 November 2026 · 23:29",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,44 +23,54 @@
  },
  "stories": [
   {
-   "title": "'I gave nothing away for free': Ra'am's Abbas defends declaring Hamas terrorist org. for first time",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916440",
-   "summary": "Ra'am's goal, Abbas said, was to be an influential partner in a \"change government\" which would work to protect and improve the condition of the Israeli Arab community.",
+   "title": "Azerbaijan Airlines flight to Tel Aviv turns back to Baku over Tunisian crewmember",
+   "link": "https://www.jpost.com/israel-news/article-916520",
+   "summary": "The incident comes approximately two months after the attempted hijacking of flydubai flight FZ1073. The attacker, one of the aircraft's pilots, was an Omani national.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-11-29T11:59:24+00:00"
+   "published": "2026-11-29T21:11:51+00:00"
   },
   {
-   "title": "Israel plans NIS 150,000 campaign to curb tourist misconduct in Thailand amid mounting complaints",
-   "link": "https://www.jpost.com/israel-news/article-916448",
-   "summary": "The planned campaign will include media outreach, printed materials, educational events, and briefings for service providers and travel agents who will help disseminate its messages.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-11-29T11:41:10+00:00"
-  },
-  {
-   "title": "Israeli leadership rivals hold talks to break election deadlock",
-   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-11-29T09:15:55+00:00"
-  },
-  {
-   "title": "בחירות גורליות בספרד: רה\"מ האנטי-ישראלי \"לא מדמיין הפסד\", גם מנהיג הימין טוען ל\"טבח בעזה\"",
-   "link": "https://www.ynet.co.il/news/article/s1oibsyyqg",
-   "summary": "מיליונים מצביעים בבחירות שהפכו למשאל עם על שלטונו בן 8 השנים של פדרו סנצ'ס, \"כוכב השמאל העולמי\" בשל מתקפותיו על ישראל, התנגדותו לטראמפ ומדיניות הגירה פתוחה. הסקרים חוזים ניצחון ל\"טכנוקרט\" ומנהיג הימין אלברטו נונייס פייחו, שמבטיח לשים סוף ל\"שנים של שחיתות\", ותוקף את סנצ'ס על ניהול כושל שהביא לזינוק ביוקר המחיה ולהסתערות המהגרים על סאוטה. כדי לסלקו מהשלטון הוא יצטרך את הימין הקיצוני - שמבטיח \"פחות ב",
+   "title": "על סף מהפך בספרד: רה\"מ האנטי-ישראלי בדרך החוצה, התחזקות משמעותית לימין הקיצוני",
+   "link": "https://www.ynet.co.il/news/article/skafl1cyxx",
+   "summary": "אחרי ספירת כ-68% מהקולות בבחירות, מפלגת העם מהימין-מרכז מובילה על המפלגה הסוציאליסטית של רה\"מ פדרו סנצ'ס. מפלגת הימין הקיצוני \"ווקס\" התחזקה משמעותית ועשויה להשתלב בממשלה - לראשונה מאז חזרת ספרד לדמוקרטיה אחרי נפילת הרודן פרנקו. אחרי 8 שנות שלטון סנצ'ס, יותר מ-78% מבעלי זכות הבחירה הגיעו לקלפיות - שיעור ההצבעה הגבוה זה יותר מ-40 שנה",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-11-29T10:01:15+00:00"
+   "published": "2026-11-29T20:58:36+00:00"
+  },
+  {
+   "title": "Spain after Sánchez: What does People's Party leader Feijóo think about Israel? - explainer",
+   "link": "https://www.jpost.com/international/article-916518",
+   "summary": "Under Sánchez, Spain has recognized Palestinian statehood, imposed an arms embargo on Israel, and repeatedly accused the Jewish state of committing genocide in Gaza.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-11-29T20:29:53+00:00"
+  },
+  {
+   "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+   "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+   "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-11-29T17:17:00+00:00"
+  },
+  {
+   "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+   "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-11-29T18:41:42+00:00"
   },
   {
    "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
@@ -70,62 +80,162 @@
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-11-29T10:30:36+00:00"
+   "published": "2026-11-29T18:18:40+00:00"
   },
   {
-   "title": "פייגלין: נתמוך בממשלת אחדות, אך אם לא יוצע לנו תפקיד בטחוני בכיר לא נצטרף אליה",
-   "link": "https://www.inn.co.il/flashes/1143063",
-   "summary": "<p>מפלגת זהות הודיעה כי תצביע בעד הקמת ממשלת אחדות אם זו תובא לאישור הכנסת. עם זאת, במפלגה הבהירו כי יצטרפו לקואליציה רק אם יקבלו תפקיד ביטחוני בכיר שיאפשר להם לשנות את מדיניות הביטחון.</p><p>לדברי יו\"ר המפלגה, ח\"כ משה פייגלין, \"הקרע בחברה הישראלית הוביל את מדינת ישראל אל סיפה של מלחמת אזרחים, אל גל סרבנות ופירוק צה\"ל, ועודד את חמאס לפתוח במתקפת הזוועות. הקרע הפנימי מסוכן לפחות כמו האויב מבחוץ - ו",
-   "source": "ערוץ 7",
+   "title": "הקבינט אישר להפעיל ברצועת עזה פיילוט של כוח הייצוב הבינלאומי",
+   "link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-2769-dd41-a1fa-777b2d6a0000",
+   "summary": "מלדנוב הוסיף כי ישראל חתמה על הסכם שיעגן את המנדט ואת חלוקת האחריות בשטח בינו לצה\"ל. לפי מקורות המעורים בפרטים, כוח הייצוב עשוי להתבסס על חיילים מאוגנדה ובורונדי אך המדינות עדיין לא חתמו על הסכם סופי",
+   "source": "הארץ",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-11-29T11:15:00+00:00"
+   "published": "2026-11-29T19:53:00+00:00"
   },
   {
-   "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-   "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-   "summary": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
-   "source": "NY Times World",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "source": "TechCrunch",
    "lang": "en",
-   "topic": "world",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-11-29T08:49:35+00:00"
+   "published": "2026-11-29T21:29:31+00:00"
   },
   {
-   "title": "הציוץ של ליברמן נגד בנט: \"למה אתה מאמין לנתניהו?!\"",
-   "link": "https://www.ynet.co.il/news/article/rki7z9kyxl",
-   "summary": "יו\"ר ישראל ביתנו יצא בפומבי נגד המאמצים של יו\"ר ביחד להביא לממשלת אחדות עם הליכוד. במקביל, התקדמות במגעים בין איזנקוט לבנט",
+   "title": "הקבינט מתכנס לאישור פריסת הכוח הבינ\"ל בעזה, העיכוב יוצג לטראמפ",
+   "link": "https://www.ynet.co.il/news/article/rys2tffjxx",
+   "summary": "הקבינט צפוי לאשר צעדים צעדים ליישום תוכנית \"20 הנקודות\" של טראמפ, הכוללים יציאת כ-4,000 פלסטינים שאושרו בשב\"כ להכשרה משטרתית במצרים, והכנסת ציוד להקמת בסיסים לכוח הייצוב. במועצת השלום טוענים כי חמאס הסכים להתפרק מנשקו בסוף יולי. אם הוא לא יעשה זאת מרצון, צה\"ל יפרק בכוח",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-11-29T11:57:18+00:00"
+   "published": "2026-11-29T17:26:54+00:00"
   },
   {
-   "title": "Spaniards vote in general election with PM Sanchez in tight race",
-   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-   "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-   "source": "BBC World",
+   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+   "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+   "source": "TechCrunch",
    "lang": "en",
-   "topic": "world",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-11-29T08:04:28+00:00"
+   "published": "2026-11-29T19:46:59+00:00"
   },
   {
-   "title": "בצל החרם האקדמי והרפואי: משלחת רופאים מאמריקה הלטינית תגיע להכשרה בישראל",
-   "link": "https://www.walla.co.il/news/israel/383963544",
-   "summary": "בצל משבר החרם האקדמי והרפואי, משלחת של כ-20 רופאים מומחים בתחום הסיסטיק פיברוזיס (CF) תגיע בפברואר הקרוב ממרכז ודרום אמריקה למרכז הרפואי הדסה, במסגרת תוכנית הכשרה והתלמדות ייחודית בתחום הטיפול במחלה. הרופאים, העובדים במרכזים רפואיים במדינות דרום ומרכז אמריקה, יגיעו למרכז לסיסטיק פיברוזיס בהדסה הר הצופים במסגרת תוכנית Israel Clinical Exchange, שהוקמה בהדסה ומחברת בין רופאים מאזורים אלו לבין הידע וה",
+   "title": "הבטחות הבחירות שנשכחו: המהלך של איזנקוט שמציב את בנט בפני דילמה",
+   "link": "https://www.israelhayom.co.il/news/politics/article/21960032",
+   "summary": "הקמת הממשלה שמקדם יו\"ר מפלגת ישר! מעוררת שאלות על ההבטחות שבמרכז קמפיין הבחירות: הדרישה לגיוס חרדים וההתחייבות להקמת ממשלה ציונית • כעת, כשהקואליציה המסתמנת נשענת גם על תמיכת המפלגות הערביות, ניצבים בנט וחברי הכנסת מהמחנה הציוני בפני הכרעה פוליטית",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-11-29T18:45:26+00:00"
+  },
+  {
+   "title": "סאנצ'ס בדרך לתבוסה: הימין על סף ניצחון בספרד",
+   "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
+   "summary": "שיעור הצבעה גבוה טרף את הקלפים בבחירות ההיסטוריות במדינה • מסתמן כי שתי מפלגות הימין זוכות לרוב אבסולוטי בפרלמנט • השמאל הקיצוני במדינה מתרסק, המפלגה שקראה לניתוק הקשר עם ישראל לא תזכה באף מושב",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-11-29T18:43:33+00:00"
+  },
+  {
+   "title": "מה יעשו מחר המניות הדואליות, והאנליסט האופטימי שחתך את התחזית ל-S&P 500",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001565375#utm_source=RSS",
+   "summary": "שובו של ג'נסן הואנג לאנבידיה הצית ראלי ענק בוול סטריט - אך הבעיות בתחום ה-AI לא נפתרו; המשקיעים יעקבו אחר עדותו מול הקונגרס • ההתפתחויות הפוליטיות בישראל עשויות לגרור תנועות חדות בשוקי המניות והמט\"ח • דוח התעסוקה צפוי לאפשר לפד להעלות ריבית בשבוע הבא • וגם: אחד האנליסטים האופטימיים בארה\"ב שוב חותך את תחזיתו ל-S&P 500 • כל מה שכדאי לדעת לקראת שבוע המסחר",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-11-29T19:00:00+00:00"
+  },
+  {
+   "title": "RuneScape breached, dev says change your password ASAP",
+   "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+   "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-11-29T20:02:26+00:00"
+  },
+  {
+   "title": "בגלל איש צוות תוניסאי: מטוס מאזרבייג'ן שהמריא לישראל נאלץ לשוב על עקבותיו",
+   "link": "https://www.walla.co.il/news/israel/383963681",
+   "summary": "מטוס שהיה בדרכו הערב (ראשון) מאזרבייג'ן לישראל נאלץ לשוב על עקבותיו לאחר שהתברר כי על סיפונו איש צוות בעל אזרחות של מדינה שאינה מקיימת יחסים דיפלומטיים עם ישראל. לפי גורם המעורה בפרטים, מדובר ככל הנראה באזרח תוניסיה. האירוע התגלה לאחר שהמטוס כבר המריא, כאשר במשרד התחבורה זיהו כי פרטיו של אחד מאנשי הצוות אינם תואמים את הרשימות שהועברו לישראל 48 שעות קודם לכן. בעקבות הממצא הורה המשרד למטוס לשוב לנקו",
    "source": "וואלה",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-11-29T07:55:42+00:00"
+   "published": "2026-11-29T19:22:51+00:00"
   },
   {
-   "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+   "title": "Spain election results live: Early count indicates tight race",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+   "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-11-29T18:27:24+00:00"
+  },
+  {
+   "title": "בשווי של 5.3 מיליארד שקל: חברת האנרגיה של מאיר שמיר בדרך לבורסה",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001565479#utm_source=RSS",
+   "summary": "שמיר אנרגיה, בניהולו של ליאור פרבר, תבקש לגייס כ-600 מיליון שקל, כחלק מהנפקה ראשונית של מניותיה בבורסה • פועלים אקוויטי, צפויה למכור כמחצית ממניותיה ולרשום הצפת ערך של פי 2 על ההשקעה שביצע לפני פחות משנה • בעלת השליטה, מבטח שמיר תמשיך להחזיק בשליטה עם מניות בשווי של כ-3.8 מיליארד שקל",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-11-29T18:03:00+00:00"
+  },
+  {
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-11-29T21:25:49+00:00"
+  },
+  {
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-11-29T20:17:47+00:00"
+  },
+  {
+   "title": "Harry Styles fan injured after falling from balcony at concert",
+   "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-11-29T21:00:57+00:00"
+  },
+  {
+   "title": "Netanyahu's push for unity government collapses in Israel",
+   "link": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+   "summary": "Gadi Eisenkot rejected Benjamin Netanyahu's unity government offer, per the Times of Israel, as the ex-military chief nears an ousting coalition.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-11-29T17:22:39+00:00"
+  },
+  {
+   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-   "summary": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
+   "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
    "source": "NPR News",
    "lang": "en",
    "topic": "world",
@@ -133,34 +243,14 @@
    "published": "2026-11-29T11:46:08+00:00"
   },
   {
-   "title": "וושינגטון החליפה דיסקט. עכשיו תור ירושלים",
-   "link": "https://www.haaretz.co.il/blogs/mitvim/2026-11-29/ty-article-magazine/000001a1-ee2f-d175-abf5-fe3fb49f0000",
-   "summary": "בחירות האמצע בארה\"ב, שנערכו בתחילת החודש, הוכיחו שלא רק שישראל אינה פרה קדושה, אלא שלשתי המפלגות יש ביקורת קשה עליה. ממשלה חדשה בירושלים תוכל לעצור את הסחף השלילי רק אם תשכיל להבין שחילופי גברי והסברה נמרצת לא יספיקו",
-   "source": "הארץ",
+   "title": "הסל של המדינה לא הגדיל את מכירות קרפור ופגע ברווחי הרשת",
+   "link": "https://www.ynet.co.il/economy/article/b13sf0fjxx",
+   "summary": "לפי הדוחות הכספיים של הרשת, ברבעון השלישי נרשמה ירידה בפדיון למ\"ר, ההכנסות גדלו במעט ל-859 מיליון שקל. צביקה שווימר, יו\"ר קרפור אמר ל-ynet: \"אנחנו עומדים ביעדים שהצבנו לעצמנו ומתקדמים להנפקה\". עם זאת, ההערכות בשוק הן שהשווי יהיה נמוך משמעותית מהיעד של 800-900 מיליון שקל שחברת האם אלקטרה ציפתה לקבל",
+   "source": "Ynet כלכלה",
    "lang": "he",
-   "topic": "israel",
+   "topic": "business",
    "rtl": true,
-   "published": "2026-11-29T08:00:01+00:00"
-  },
-  {
-   "title": "דוח מטריד: כמעט מחצית מיהודי בריטניה חווים אנטישמיות והצקות מקצועיות",
-   "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21956565",
-   "summary": "כמעט מחצית מהעובדים היהודים חוו או היו עדים לאנטישמיות ולאפליה במקום העבודה • אחד המשתתפים בסקר: \"חושב פעמיים אם לענוד שרשרת מגן דוד\" • 46% חוששים לדבר על יהדותם, עובדים מסתירים סממנים דתיים ותרבותיים ורבים שוקלים לעזוב • מספר היהודים הבריטים שעלו לישראל זינק ב־33% תוך שנה",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-11-29T12:03:53+00:00"
-  },
-  {
-   "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
-   "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
-   "summary": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-11-29T11:11:54+00:00"
+   "published": "2026-11-29T16:53:37+00:00"
   },
   {
    "title": "צניחה של 65%: האם סופטבנק בדרך להפיל את מגדל הקלפים של ה-AI?",
@@ -183,104 +273,14 @@
    "published": "2026-11-29T08:05:45+00:00"
   },
   {
-   "title": "Spaniards vote in contentious election that could see far-right gains",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-   "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-11-29T09:38:16+00:00"
-  },
-  {
-   "title": "כפי שנחשף בגלובס: היבואנית של דרימי פרסמה תשקיף לקראת הנפקה. זה השווי המבוקש",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001565361#utm_source=RSS",
-   "summary": "קריסטלינו, העוסקת ביבוא ושיווק מוצרי חשמל לבית, כלי תחבורה חשמליים, תנסה להנפיק את מניותיה לפי שווי של כמעט 800 מיליון • אשתקד רכשה קרן רקיע שמוביל יוסי בן שלום מחצית ממניות החברה מידי מייסדיה, משפחת אלבז, לפי שווי של כחצי מיליארד שקל • הקבוצה צפויה לסיים את השנה עם הכנסות של 685 מיליון שקל",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-11-29T11:26:00+00:00"
-  },
-  {
-   "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-   "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-11-29T11:44:09+00:00"
-  },
-  {
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-11-28T20:45:00+00:00"
-  },
-  {
-   "title": "ישראכרט: נחתום על מזכר הבנות לרכישת וואן זירו בשבועות הקרובים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001565336#utm_source=RSS",
-   "summary": "חברת כרטיסי האשראי שבשליטת קבוצת דלק של יצחק תשובה מדווחת למשקיעים כי היא במגעים לחתימה על מזכר הבנות לרכישה של הבנק הדיגיטלי וואן זירו, כארבעה חודשים אחרי שהעסקה לרכישת בנק אש קרסה • שעשוע מבקש יותר ממיליארד שקל - כפליים מהשווי שעליו דובר באש",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-11-29T11:01:00+00:00"
-  },
-  {
-   "title": "Almost every great Black Friday deal is still available",
-   "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-   "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-11-29T00:29:18+00:00"
-  },
-  {
-   "title": "מסחר עצמאי או תיק השקעות מנוהל - מה עדיף ואיך תוכלו לדעת מה הכי מתאים לכם?",
-   "link": "https://www.ynet.co.il/economy/interactive/wallstreet/article/skgoudkkme",
-   "summary": "דמי ניהול של אחוז אחד בשנה נשמעים זניחים, אבל לאורך 15 שנה הם עלולים להסתכם במאות אלפי שקלים. כל מה שצריך לדעת לפני שבוחרים בין תיק מנוהל לחשבון מסחר עצמאי",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-11-29T11:15:51+00:00"
-  },
-  {
-   "title": "Iran reportedly used Starlink in military operations against U.S.",
-   "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-11-28T22:28:01+00:00"
-  },
-  {
-   "title": "בגובה 1.76 מטר ובמשקל 75 קילו: סמסונג תחשוף רובוט דמוי אדם ראשון",
-   "link": "https://www.ynet.co.il/digital/technews/article/hk84jdf1xg",
-   "summary": "לפי דיווחים חדשים, ענקית הטכנולוגיה הדרום קוריאנית צפויה לחשוף בינואר הקרוב בתערוכת CES שני רובוטים דמויי אדם, ולהצטרף לתחרות מול טסלה ובוסטון דיינמיקס. היעד הראשון הוא קווי הייצור במפעלי החברה, אבל בטווח הארוך יצרנית הסמארטפונים ומכשירי החשמל מכוונת גם לבתים שלנו",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-11-29T09:40:57+00:00"
-  },
-  {
-   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+   "title": "Why solo dining is a rising self-care trend",
    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-11-29T10:42:17+00:00"
+   "published": "2026-11-29T14:37:52+00:00"
   }
  ]
 }
