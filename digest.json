@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T04:18:28.341857+00:00",
- "generated_display": "Tuesday, 01 December 2026 · 06:18",
+ "generated_at": "2026-12-01T21:45:00.784190+00:00",
+ "generated_display": "Tuesday, 01 December 2026 · 23:45",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,264 +23,264 @@
  },
  "stories": [
   {
-   "title": "Spain’s election offers Israel a chance to reset strained diplomatic relations - editorial",
-   "link": "https://www.jpost.com/opinion/article-916655",
-   "summary": "Jerusalem and Madrid do not need to agree on Gaza or Palestinian statehood to maintain productive diplomatic relations and cooperate on shared interests.",
+   "title": "WATCH: Haredi protesters block roads, light rail near Old City over arrest of IDF draft dodger",
+   "link": "https://www.jpost.com/israel-news/article-916786",
+   "summary": "Protesters blocked roads near IDF Square, adjacent to Jerusalem's Old City, following the arrest of an IDF draft dodger.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-01T05:54:22+00:00"
+   "published": "2026-12-01T21:39:18+00:00"
   },
   {
-   "title": "Vance meets Michigan senator-elect El-Sayed after bitter midterm campaign",
-   "link": "https://www.jpost.com/american-politics/article-916678",
-   "summary": "El-Sayed’s spokesperson said the two discussed health care and support for workers. Her account made no mention of Israel or Gaza.",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-01T18:59:25+00:00"
+  },
+  {
+   "title": "WATCH: IDF, Shin Bet kill Hamas deputy aerial array chief in Khan Yunis airstrike",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-916787",
+   "summary": "Satari, who held several positions in Hamas over the years, was a central member of the terror organization's senior leadership since before October 7.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-01T04:31:54+00:00"
+   "published": "2026-12-01T21:51:13+00:00"
   },
   {
-   "title": "עידן הבינה המלאכותית של ישראל מתחיל עכשיו",
-   "link": "https://www.ynet.co.il/news/article/hkcjfpqkmx",
-   "summary": "רפואה מותאמת אישית, הזדמנויות חדשות ליזמים וצמצום פערים חברתיים: מהלך הרחבת תשתיות ה-AI שיוצא לדרך מציב בפני ישראל הזדמנות לפרק חדש של צמיחה ושגשוג. ההחלטות שנקבל עכשיו יקבעו אילו אפשרויות ייפתחו בפני הדור הבא",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-01T03:41:00+00:00"
-  },
-  {
-   "title": "The best last-minute deals to grab before Cyber Monday ends",
-   "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-   "summary": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however, as the hours drag on and we approach midnight, more items — including AirPods Pro 3 and […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-01T03:30:28+00:00"
-  },
-  {
-   "title": "מ-1,404 ל-505: הנתון המדאיג שמאיים על אומת הסטארט-אפ",
-   "link": "https://www.israelhayom.co.il/tech/tech-news/article/21967925",
-   "summary": "דוח המולמו\"פ החדש מציג את ישראל בצמרת העולמית במו\"פ ובבינה מלאכותית, עם התאוששות חדה בהייטק ובגיוסי ההון • אבל מתחת לפני השטח מסתתרת נסיגה מדאיגה, והיא נוגעת בדיוק במה שהפך את ישראל לאומת הסטארט-אפ המפורסמת",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-01T03:58:00+00:00"
-  },
-  {
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-11-30T21:17:40+00:00"
-  },
-  {
-   "title": "כמו תקציב למשרד ממשלתי: שווי האוכל שהולך לפח מדי שנה - והמכה לכיס שלנו",
-   "link": "https://www.israelhayom.co.il/business/article/21967952",
-   "summary": "מדוח אובדן והצלת המזון ה-11 עולה כי כ-39% מהמזון שיוצר בישראל בשנת 2025 אבד - יותר ממחציתו בשלב הצריכה הביתית • על פי האומדנים, הצלת מזון ראוי למאכל עשויה לסגור את פער אי-הביטחון התזונתי ולחסוך למשק כ-6.1 מיליארד שקלים בשנה • ובארגון מתריעים: \"תוכנית ללא תקציב תישאר בגדר הצהרת כוונות\"",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-01T03:55:00+00:00"
-  },
-  {
-   "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
-   "link": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-   "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-01T02:46:53+00:00"
-  },
-  {
-   "title": "המינוי המפתיע של ליברמן לתפקיד שר העלייה והקליטה | פרסום ראשון",
-   "link": "https://www.ynet.co.il/news/article/yokra14975263",
-   "summary": "יו\"ר ישראל ביתנו החליט למנות את מקורבו, ח\"כ לשעבר אלכס קושניר, לתפקיד - על אף שכלל לא הוצב ברשימה לכנסת ה-26. המינוי יתבצע על חשבונה של חברת הכנסת המובילה, שהגיבה: \"זו זכותו המלאה של יו\"ר המפלגה\"",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-11-30T22:00:00+00:00"
-  },
-  {
-   "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-11-30T20:09:28+00:00"
-  },
-  {
-   "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-   "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-   "summary": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-01T03:21:48+00:00"
-  },
-  {
-   "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-01T02:55:10+00:00"
-  },
-  {
-   "title": "השעון מתקתק לטובת נתניהו, ובנט מספק לו זמן לעוד מניפולציות וקונספירציות",
-   "link": "https://www.haaretz.co.il/news/elections/2026-12-01/ty-article/.highlight/000001a2-2dfe-df92-a1ff-7dff80ec0000",
-   "summary": "יו\"ר ביחד מבקש למצב עצמו כיחיד שאכפת לו מחיילי צה\"ל, והתנהלותו מספקת לנתניהו זמן למניפולציות. בד בבד, נראה שרוב חברי סיעתו יצביעו בעד ממשלה בראשות איזנקוט, בכל הרכב שיציג. בזמן שנתניהו מוסיף לנסות ולחרחר מלחמה, טראמפ משך את השטיח מתחת לרגליו",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-01T04:00:51+00:00"
-  },
-  {
-   "title": "מחצית מכמות הגשם השנתית ביומיים - החורף מגיע בסערה | התחזית",
-   "link": "https://www.walla.co.il/news/israel/383963910",
-   "summary": "מערכת גשם חריגה צפויה לפקוד את ישראל החל מהיום (שלישי) ובעיקר בימים רביעי עד שישי. כך עדכן השירות המטאורולוגי לקראת למזג האוויר הקיצוני הצפוי. היום צפוי להיות מעונן חלקית. והטמפרטורות ירדו במידה ניכרת והן תהיינה נמוכות מהרגיל. עד לשעות אחר הצהריים צפויים גשמים מקומיים בעיקר בצפון. ייתכן אובך מקומי בדרום הארץ ובמרכזה.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-01T03:44:23+00:00"
-  },
-  {
-   "title": "מנהל ההשקעות שמשוכנע: \"לא נראה ירידות כמו בהתפוצצות בועת הדוט.קום\"",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001565604#utm_source=RSS",
-   "summary": "רוברט כרמלי, מנהל ההשקעות הראשי בארבע עונות, רואה לא מעט סדקים בשוק המניות, ובפרט החששות סביב בועת ה־AI והעלאות הריבית • עם זאת, הוא משוכנע שאנחנו רחוקים מירידות בקנה מידה היסטורי • וגם: הדגל האדום שהוא רואה באנבידיה",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-01T04:01:00+00:00"
-  },
-  {
-   "title": "המס השקט שכבר עלה לכם אלפי שקלים, ויגבה עוד מאות ב־2027",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001565577#utm_source=RSS",
-   "summary": "הקפאת הצמדת מדרגות מס ההכנסה ונקודות הזיכוי למדד נכנסת לשנתה השלישית, וממשיכה לשחוק בשקט את תלוש השכר של העובדים במשק • כמה יפסיד כל שכיר בשנה הקרובה, מדוע ריווח המדרגות לא ביטל את הפגיעה ולמה הנזק ימשיך ללוות אותנו גם ב־2028?",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-01T03:57:00+00:00"
-  },
-  {
-   "title": "North Korea's Kim Jong Un heads to China for state visit",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-01T01:11:55+00:00"
-  },
-  {
-   "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-01T00:57:54+00:00"
-  },
-  {
-   "title": "אנבידיה רוצה להפוך את ישראל למעצמת AI. רק מאיפה יגיע כל החשמל?",
-   "link": "https://www.ynet.co.il/digital/technews/article/h1g311qjkql",
-   "summary": "ענקית הטק ושותפותיה הכריזו על תוכנית להקמת תשתית בינה מלאכותית בישראל שתכלול יותר מ-200 אלף מעבדים מתקדמים. אלא שמאחורי ההבטחה השאפתנית מסתתרים אתגרים כבדי משקל שעלולים להשאיר את החזון על הנייר",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-11-30T16:57:36+00:00"
-  },
-  {
-   "title": "Did Palestine just lose its staunchest supporter in Europe?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
-   "summary": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
+   "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+   "link": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+   "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
    "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-11-30T22:22:05+00:00"
+   "published": "2026-12-01T21:06:24+00:00"
   },
   {
-   "title": "First Palestinian to face death penalty under new law",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-   "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
-   "source": "Al Jazeera",
+   "title": "במדינת לאום יהודית נדרש רוב מהותי, לא רק ספירת אצבעות טכנית בכנסת",
+   "link": "https://www.israelhayom.co.il/news/politics/article/21977419",
+   "summary": "הרצאה של אהרן ברק במערכה הראשונה עלולה להפוך לפסק דין מחייב במערכה החמישית • בניגוד לטענתו כי פסילת המפלגות הערביות פוגעת בזכותן הדמוקרטית, שותפות קואליציונית אינה זכות יסוד • ורוב קואליציוני אמיתי מחייב הסכמה על עצם קיומה של ישראל כמדינת לאום יהודית",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-01T21:01:13+00:00"
+  },
+  {
+   "title": "אוטונומיה בכנסת אינה שוויון אזרחי - היא תחילת פירוק הריבונות",
+   "link": "https://www.israelhayom.co.il/news/politics/article/21977513",
+   "summary": "הניסיון להעלות על סדר היום תוכנית לאוטונומיה ערבית בגליל מעיד על אובדן האינסטינקט הלאומי הבסיסי • ממחוזות גאורגיה ועד חצי האי קרים - ההיסטוריה מוכיחה שאוטונומיה למיעוט המשתייך לקולקטיב עוין הופכת לתשתית בדלנות • ובישראל היא עלולה להוביל לאובדן ריבונות מוחלט",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-01T20:58:55+00:00"
+  },
+  {
+   "title": "Anthropic seemed poised to end privacy — then its research dropped",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-01T21:07:43+00:00"
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-01T21:31:12+00:00"
+  },
+  {
+   "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+   "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+   "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+   "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-01T02:09:22+00:00"
+   "published": "2026-12-01T15:36:57+00:00"
   },
   {
-   "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
-   "link": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
-   "summary": "Spain's People's Party win with Vox could spark a right-wing wave across the European Union, as analysts cite immigration and a deep housing crisis.",
+   "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+   "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+   "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-01T19:39:34+00:00"
+  },
+  {
+   "title": "כוננות הצפות וחסימות כבישים מהשרון ועד אשקלון: \"אירוע גשם חריג\" | התחזית",
+   "link": "https://www.ynet.co.il/news/article/ryoa7003yqx",
+   "summary": "לפי השירות המטאורולוגי תנאי ה\"סופר אל ניניו\" יביאו מערכת גשם חריגה, שצפויה להוריד עד כ-200 מ\"מ בתוך 48-36 שעות בלבד באזורי השרון, גוש דן, השפלה ומישור החוף הדרומי. בשל חשש להצפות בצירי תנועה מרכזיים, בנתיבי ישראל השלימו את ההכנות ההיערכות ותגברו את מערך צוותי האחזקה והחירום",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-01T17:09:04+00:00"
+  },
+  {
+   "title": "הפורעים ירו גם לעבר יהודים; בממשל טראמפ מודאגים מהמצב ביו\"ש",
+   "link": "https://www.ynet.co.il/news/article/hkqa1o2jql",
+   "summary": "להצתות הליליות ביהודה ושומרון קדם אירוע חריג שדווח כ\"פיגוע\", לאחר שרעולי פנים פתחו באש לעבר מטיילים יהודים שאותם \"זיהו\" כערבים. בצה\"ל הקימו כוח ייעודי, ואלוף פיקוד המרכז הבהיר: \"חובה על הלוחמים לא לעמוד מנגד\". גם מזכיר המדינה האמריקני הביע חשש מהמצב: \"זה הדבר האחרון שאנחנו רוצים לראות\"",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-01T21:08:21+00:00"
+  },
+  {
+   "title": "Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump",
+   "link": "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump",
+   "summary": "Gadi Eisenkot's bloc finalized coalition deals, holding 48 of 120 Knesset seats, and courts Arab parties and United Torah Judaism to reach majority.",
    "source": "Fox News World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-11-30T17:27:52+00:00"
+   "published": "2026-12-01T16:56:50+00:00"
   },
   {
-   "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "source": "BBC Business",
+   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+   "source": "BBC World",
    "lang": "en",
-   "topic": "business",
+   "topic": "world",
    "rtl": false,
-   "published": "2026-12-01T00:04:39+00:00"
+   "published": "2026-12-01T17:47:29+00:00"
   },
   {
-   "title": "Apple launches its first (RED) products in three years",
-   "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-   "summary": "(RED) Apple products return for World AIDS day.",
+   "title": "מומחי ההשקעות עונים: איפה כדאי להשקיע בבורסה?",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001565897#utm_source=RSS",
+   "summary": "בפאנל השקעות שנערך בוועידת ישראל לעסקים של גלובס בהנחיית גיא נתן, סימן שי זיגלמן מבנק הפועלים שלושה סקטורים בעלי פוטנציאל בבורסה בתל אביב, ומתן שטרית מהפניקס התייחס לתחזיות הצמיחה ולתוואי הריבית בישראל ובארה\"ב • ענבל פולק מרשות ניירות ערך הציגה את התוכנית להנגשת השקעות אלטרנטיביות לציבור הרחב, וחוקרת הרגולציה הפיננסית טל הפלינג הצביעה על היעדר השקיפות בניהול כספי הפנסיה",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-01T16:37:00+00:00"
+  },
+  {
+   "title": "נבות בר: \"360% תשואה? רק התחלנו. מה שעשינו באגד יקרה גם בהוט מובייל\"",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001565844#utm_source=RSS",
+   "summary": "מייסד ומנכ\"ל קיסטון, ד״ר נבות בר, קרא בוועידת ישראל לעסקים של גלובס להאיץ את פיתוח רשת החשמל כדי לשמור על היתרון הטכנולוגי והביטחוני של ישראל • עוד חשף: תוכנית לפיצול הוט מובייל בדרך לבורסה והערכה להנפקת אגד ב-9 מיליארד שקל",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-01T15:35:00+00:00"
+  },
+  {
+   "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+   "summary": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-01T14:33:04+00:00"
+  },
+  {
+   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "summary": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-01T19:38:42+00:00"
+  },
+  {
+   "title": "יהדות התורה במרתון שיחות עם ישר, אך אנשיה חלוקים לגבי הסיכוי להשיג מתווה גיוס מוסכם",
+   "link": "https://www.haaretz.co.il/news/politi/2026-12-01/ty-article/000001a2-32f5-d445-a3ab-f6ffc72c0000",
+   "summary": "הצדדים מנסים לגבש מתווה שיעמוד במבחן בג\"ץ, ובמקביל יניח את דעתם של המנהיגים החרדים. ראשי גוש איזנקוט נפגשו: \"דנו בהיערכות ובתיאום מהלכים לקראת השבעת ממשלה חדשה וטובה לישראל בהקדם\"",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-01T19:10:48+00:00"
+  },
+  {
+   "title": "טרם נעצרו חשודים בהצתת הכנסיות ליד רמאללה; בכיר ביטחוני: יש להחזיר את המעצרים המנהליים",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-32c1-d4e3-a3a6-f3ebf2600000",
+   "summary": "המשטרה הודיעה כי הקימה צוות חקירה מיוחד בשיתוף שב\"כ בעקבות הצתת הכנסיות בטייבה ובעאבוד והשחתת המנזר. צה\"ל פרסם היום נתונים על פעולות האכיפה שנקט נגד טרור יהודי, אולם הם מעידים בעיקר על היקפה המצומצם",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-01T18:35:57+00:00"
+  },
+  {
+   "title": "German company sets its sights on super heavy rocket after historic launch",
+   "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+   "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-11-30T21:27:12+00:00"
+   "published": "2026-12-01T21:21:33+00:00"
   },
   {
-   "title": "US issues rare warning over risks of doing business in China",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-   "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-01T01:55:03+00:00"
+   "published": "2026-12-01T16:46:54+00:00"
   },
   {
-   "title": "זכו בפיס: פושט רגל קיבל את הפרס הגדול בלוטו, אבל דווקא הנושים הרוויחו",
-   "link": "https://www.ynet.co.il/economy/article/yokra14974849",
-   "summary": "החייב גרף 1.5 מיליון שקל בפיס וחשב שהסתדר בחיים, אבל הנאמנת בלמה את המהלך ברגע האחרון. התוצאה: הנושים קיבלו 100% מהכסף בחזרה",
+   "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+   "link": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+   "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-01T21:13:49+00:00"
+  },
+  {
+   "title": "ברקע ההתקדמות בהקמת ממשלה: הבורסה ננעלה בעליות חדות, השקל מתחזק",
+   "link": "https://www.ynet.co.il/economy/article/hyintvhy7g",
+   "summary": "מדד ת\"א 35 עלה ב-1.88%, ת\"א 125 ב-2.24% ות\"א 90 זינק ב-3.24%. מדד הבנקים התחזק ב-3.04%, וגם מניות הבנייה והביטוח בלטו בעליות במהלך היום. במקביל, הדולר ממשיך להיחלש ונסחר סביב 3.25 שקלים, והאירו סביב 3.53 שקלים",
    "source": "Ynet כלכלה",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2026-11-30T22:00:00+00:00"
+   "published": "2026-12-01T15:37:15+00:00"
+  },
+  {
+   "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
+   "link": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home",
+   "summary": "The United Kingdom summoned Russia's top diplomat after a Kyiv strike damaged the British ambassador's residence, as Moscow warned diplomats to leave.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-01T21:28:28+00:00"
+  },
+  {
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-01T18:19:26+00:00"
   }
  ]
 }
