@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T04:39:51.350227+00:00",
- "generated_display": "Friday, 04 December 2026 · 06:39",
+ "generated_at": "2026-12-04T21:43:07.274448+00:00",
+ "generated_display": "Friday, 04 December 2026 · 23:43",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,214 +23,134 @@
  },
  "stories": [
   {
-   "title": "T. Rowe Price raises $880M for late-stage startups",
-   "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-04T00:38:56+00:00"
-  },
-  {
-   "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-   "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-   "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-04T04:22:31+00:00"
-  },
-  {
-   "title": "Israel must give the US-led Gaza force a chance without compromising its security - editorial",
-   "link": "https://www.jpost.com/opinion/article-917068",
-   "summary": "The failures of UNIFIL in southern Lebanon should inform Israel's approach to Trump's Gaza stabilization force, without preventing it from giving the American initiative a chance.",
+   "title": "Eisenkot to bring national emergency government before Knesset if coalition talks fail",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917138",
+   "summary": "Yashar party chairman Gadi Eisenkot accused Prime Minister Benjamin Netanyahu of attempting to manipulate the Israeli public amid ongoing coalition negotiations.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-04T06:00:01+00:00"
+   "published": "2026-12-04T21:29:01+00:00"
   },
   {
-   "title": "לידיעת הממשלה החדשה: עזה לא מחכה",
-   "link": "https://www.ynet.co.il/news/article/yokra14978426",
-   "summary": "\"אחרי הבחירות\" הגיע, העולם מאבד סבלנות והמכבש בעיצומו: הכוח הרב–לאומי עומד להיפרס באזורים שבשליטת צה\"ל ברצועה, וישראל מותקפת על מדיניותה בעזה ומואשמת בעיכוב השיקום | חמאס, מצידו, מתמיד בסירוב להתפרק מנשקו ומאמין שהכוח לא יפריע לפעילות הארגון | הממשלה החדשה תקבל לידיה מיד עם הקמתה את תפוח האדמה הלוהט הזה",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-03T22:00:00+00:00"
-  },
-  {
-   "title": "From Jerusalem to Argentina: KKL-JNF unveils archival photos of Hanukkah celebrations",
-   "link": "https://www.jpost.com/history/article-917076",
-   "summary": "\"Looking at these photographs, we are reminded that although the world around us has changed, the traditions that unite us as a Jewish people have endured,\" said the KKL-JNF director of archives.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-04T02:12:52+00:00"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-04T00:35:52+00:00"
+   "published": "2026-12-04T21:02:42+00:00"
   },
   {
-   "title": "What we learned from Jensen Huang's tense Senate hearing",
-   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-   "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-   "source": "BBC World",
+   "title": "Gadi Eisenkot meets senior Israeli defense officials to discuss Iran amid fears of renewed conflict",
+   "link": "https://www.jpost.com/israel-news/article-917140",
+   "summary": "It is understood that the meeting focused on Iran, as Eisenkot sought to gain an understanding of the current situation directly from the defense establishment's leadership.",
+   "source": "Jerusalem Post",
    "lang": "en",
-   "topic": "world",
+   "topic": "israel",
    "rtl": false,
-   "published": "2026-12-03T22:57:43+00:00"
+   "published": "2026-12-04T21:19:12+00:00"
   },
   {
-   "title": "לתגמול המפקדים יש תקרה, לנטל עליהם אין",
-   "link": "https://www.ynet.co.il/news/article/b1sxxfjx7x",
-   "summary": "צה\"ל מזהה בעצמו את בעיית שימור המפקדים במערך המילואים הלוחם. התשובה היחידה שבידיו היא הרחבת מעטפת המענים והתגמולים. התגמול חשוב, ואולי המענה היחיד שיש כרגע, אבל הוא רק תחליף. הפתרון אינו בידי הצבא",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-04T20:51:06+00:00"
+  },
+  {
+   "title": "בצה\"ל הופתעו מדברי כ\"ץ: משתמש במודיעין על האיום הכימי לצרכים פוליטיים",
+   "link": "https://www.ynet.co.il/news/article/sj11uhwle7e",
+   "summary": "חשיפה: בכירים בצבא מתחו ביקורת חריפה על שר הביטחון שטען שאיראן מקדמת יכולות שיאפשרו לה לשגר לישראל טילים עם חומרי לחימה כימיים - כדי להצדיק ממשלת אחדות. \"יש פער בין האמירות למציאות. זה לא אחראי\", האשימו. בינתיים, אין מחלוקת בצמרת הביטחונית על הצורך לפעול נגד טהרן - אלא על העיתוי",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-04T03:54:00+00:00"
+   "published": "2026-12-04T17:26:29+00:00"
   },
   {
-   "title": "מתנה לחג: מצעד רבי המכר עם הספרים הכי נמכרים של חנוכה",
-   "link": "https://www.israelhayom.co.il/culture/books/article/21986696",
-   "summary": "ספרה החדש של מחברת 'עוזרת הבית' הולך בעקבות אחיו הגדול וכובש את הצמרת • אבינתן אור יורד, לראשונה מאז נחת במצעד רבי המכר, במקום השלישי • לצד 'יומנו של חנון' שנכנס בשבוע שעבר, ספר הילדים המקומי 'סיפורי סתיו ונאדה' תופס מקום במצעד • אשכול נבו, עדנה מזי\"א, דוד גרוסמן שומרים על מקומם • כל מה שקרה השבוע במצעד רבי המכר של ישראל",
+   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+   "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-04T20:54:46+00:00"
+  },
+  {
+   "title": "שרת החוץ השבדית והתמונה עם חולצת צה\"ל: \"ישראל עושה טובה לעולם\"",
+   "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21997989",
+   "summary": "אבה בוש, מנהיגת המפלגה הנוצרית-דמוקרטית, מונתה היום לשרת החוץ של שבדיה • בשמאל השבדי תקפו את המינוי בגלל תמיכתה בישראל, והיא הבהירה שכיום לא הייתה לובשת סמל של צבא של מדינה אחרת • השאלה כעת: האם שבדיה תמשיך לדחוף באירופה לסנקציות נגד ישראל",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-04T04:30:00+00:00"
+   "published": "2026-12-04T18:24:30+00:00"
   },
   {
-   "title": "אחרי ששרד מול המכשולים שהציבו לו בנט ונתניהו, איזנקוט צריך להתמודד עם אתגר מעשה ידיו",
-   "link": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/.highlight/000001a2-3d63-d399-a1fb-7defc84d0000",
-   "summary": "הסכנה ליו\"ר ישר אורבת בבתי הכנסת, ביישוביהם ובמשפחותיהם של הח\"כים במחנהו המוגדרים מתנודדים  בנט התאבד על אופציה לא ריאלית עם צבא שלא הלך אחריו  ומי מקבל את מרב הקרדיט על בחירתו של אלרון למבקר המדינה",
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-04T21:14:42+00:00"
+  },
+  {
+   "title": "לא כולל שירות: הפעם איזנקוט מחכה לרבנים | הפער בין הבטחות הגוש למציאות",
+   "link": "https://www.ynet.co.il/news/article/h1dot00lx7e",
+   "summary": "לפני הבחירות גוש השינוי תקף בחריפות את הניסיונות לעגן בחוק פטורים מגיוס לחרדים. כעת, בדרך להשבעת ממשלה, הם נשמעים אחרת בזמן שנבחן מול יהדות התורה מתווה שיעניק פטור לרבבות בחוק יסוד חדש. ממסמך עקרונות שמבטיח \"גיוס לכל ללא הבדלי דת\" - ועד ההבטחה לממשלת משרתים. מיטב הציטוטים",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-04T21:04:39+00:00"
+  },
+  {
+   "title": "בן שרף נפצע בקרסול בניצחון של לונג איילנד נטס, לא ברור לכמה זמן ייעדר",
+   "link": "https://www.haaretz.co.il/sport/nba/2026-12-04/ty-article/000001a2-42ed-df29-afbb-7fed78790000",
+   "summary": "הגארד הישראלי פתח היטב וקלע 3 מ-4 מהשדה לפני שנאלץ לנטוש ברבע השני את המשחק מול קפיטל סיטי גו-גו. בשלב זה טרם פורסם לכמה זמן ייעדר",
    "source": "הארץ",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-04T04:00:23+00:00"
+   "published": "2026-12-04T21:26:00+00:00"
   },
   {
-   "title": "בין טילים בליסטיים למחאות בטהרן: איראן מאיימת מתמיד - וחלון ההזדמנויות מצטמצם | תרחישי התקיפה",
-   "link": "https://www.walla.co.il/news/israel/383964355",
-   "summary": "אגף המודיעין יציג היום לשר הביטחון ישראל כ\"ץ הערכת מצב מקיפה על הזרמים המדיניים והכלכליים, וההשפעות הישירות והעקיפות של הסנקציות האמריקניות על המשטר. לדברי גורם ביטחוני, המשטר והציבור באיראן פועלים כעת מתוך \"סתגלנות\" למציאות הכלכלית המורכבת, אך תהליך כזה עלול להגיע לנקודת תפנית מסוכנת: מצב שבו בטהרן יעריכו כי הדרך היחידה לפרוץ את המצור הכלכלי והצבאי היא באמצעות פעולה צבאית רחבה.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-04T03:51:02+00:00"
-  },
-  {
-   "title": "\"מס יהודי\" של מיליארד דולר: כך נערכים בארה\"ב לחנוכה",
-   "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21995452",
-   "summary": "שנה אחרי הטבח בבונדי ביץ' ובצל אזהרת המל\"ל, הקהילות היהודיות נדרשות לתגבר שמירה על בתי הכנסת • \"שובר את הלב שבחג שחוגג חירות אנחנו נאלצים להקפיד על נוהלי אבטחה\", אומרת הרַבָּה ג'רי ניובורג ל\"היום\" • ומה עומד מאחורי התוכנית החדשה של הפדרציות",
+   "title": "בעקבות התרעת כץ: איזנקוט נפגש עם בכירי מערכת הביטחון לתדרוך על איראן",
+   "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998515",
+   "summary": "הפגישה התקיימה בהתאם לסיכום בין יו\"ר ישר לראש הממשלה, לפיה יתקיימו עדכונים בטחוניים חשובים בהתאם לתמונת המצב • ל\"היום\" נודע כי העדכון נבע מהחשש שהביע אתמול שר הביטחון לגבי שיגור של טילים כימיים לעבר ישראל • גורם המעורה בפרטים טוען כי לשאלת איראן השפעה מכרעת על ההחלטות הפוליטיות שיקבל איזנקוט",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-04T03:29:34+00:00"
+   "published": "2026-12-04T21:10:57+00:00"
   },
   {
-   "title": "9 big moments from Jensen Huang’s hearing",
-   "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-   "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-03T21:47:18+00:00"
-  },
-  {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-03T20:22:46+00:00"
-  },
-  {
-   "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-   "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-   "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-04T02:36:54+00:00"
-  },
-  {
-   "title": "נגמרו הבחירות מה עכשיו?",
-   "link": "https://www.ynet.co.il/economy/article/bkjyhvskqg",
-   "summary": "הכנסת הושבעה, אבל אי־הוודאות ממשיכה. עד שתקום ממשלה חדשה, ביקשנו מבכירי ענף הנדל\"ן לסייע לנבחרי הציבור החדשים להבין מה הכי בוער ומה צריך להיות סדר העדיפויות. מה צריכה הממשלה החדשה לעשות ב־100 ימיה הראשונים, ומה הדבר החשוב ביותר שיש לתקן במדיניות הדיור הלאומית",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-04T04:00:00+00:00"
-  },
-  {
-   "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-   "link": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-   "summary": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
+   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+   "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+   "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
    "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-04T03:27:17+00:00"
+   "published": "2026-12-04T20:05:19+00:00"
   },
   {
-   "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-   "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+   "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+   "summary": "The authorities said that the situation was under control.",
    "source": "NY Times World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-03T21:02:45+00:00"
-  },
-  {
-   "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-   "link": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-   "summary": "Salvadoran forces help local units to capture a power facility and coastguard headquarters in a gang-controlled area.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-04T02:23:24+00:00"
-  },
-  {
-   "title": "המהנדס שמאחורי השקעת הענק של אנבידיה בישראל: \"לישראל יש את כל התשתיות\"",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001566250#utm_source=RSS",
-   "summary": "אופיר זמיר, דירקטור בכיר לתשתיות AI בחברה, אחראי ליחסים הקרובים עם חברות בינה מלאכותית וחוות שרתים בארץ • בראיון בלעדי לגלובס לאחר הודעת אנבידיה, שתספק 200 אלף מעבדים גרפיים, הוא אופטימי שניתן יהיה להתמודד עם בעיות עומס החשמל: \"עובדים קשה כדי לייעל\"",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-03T19:00:00+00:00"
-  },
-  {
-   "title": "אל תפספסו את הרכבת:  כך תנצלו את הטבות  מס סוף השנה  עד השקל האחרון",
-   "link": "https://www.ynet.co.il/economy/article/sy32ki2cme",
-   "summary": "מדריך מעשי לשכירים, עצמאים ובעלי חברות למיצוי ההטבות וההחזרים המגיעים להם",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-04T04:00:00+00:00"
+   "published": "2026-12-04T18:14:41+00:00"
   },
   {
    "title": "המדען הישראלי שחתם על עסקת ענק עם אלי לילי: \"נרפא יותר מחלות עם AI, אבל לא נהפוך לבני אלמוות\"",
@@ -240,47 +160,127 @@
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2026-12-03T17:50:00+00:00"
+   "published": "2026-12-04T18:10:00+00:00"
   },
   {
-   "title": "Bitcoin at two-year low over AI encryption fears",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-   "source": "BBC Business",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "source": "The Verge",
    "lang": "en",
-   "topic": "business",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-12-04T04:33:50+00:00"
+   "published": "2026-12-04T18:45:03+00:00"
   },
   {
-   "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
-   "link": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
-   "summary": "The Kremlin claimed Thursday Britain and France are plotting a nuclear war with Russia, but London and Paris dismissed the purported transcript as a fake.",
+   "title": "Israel Says It Killed Armed Militants in Southern Syria",
+   "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+   "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-04T17:28:55+00:00"
+  },
+  {
+   "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+   "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+   "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-04T18:00:30+00:00"
+  },
+  {
+   "title": "המדינה העוינת לישראל באירופה עברה טלטלה: \"תמיכה חזקה בישראל - נגד מדינה פלסטינית\"",
+   "link": "https://www.maariv.co.il/breaking-news/article-1395454",
+   "summary": "",
+   "source": "מעריב",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-04T21:28:31+00:00"
+  },
+  {
+   "title": "וול סטריט ננעלה בירידות חדות ואנבידיה שוב במוקד; הביטקוין צלל",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566347#utm_source=RSS",
+   "summary": "הביטקוין ירד מתחת ל-50 אלף דולר בפעם הראשונה מזה שנתיים • דיווח בוול סטריט ג'ורנל לפיו OpenAI מתקשה להגדיל את מכירותיה מאז סוף הרבעון השלישי מפיל את נאסד\"ק • שוק העבודה האמריקאי איבד במפתיע 6,000 משרות בנובמבר • אנבידיה צנחה לאחר דיווח שפורסם באתר Semafor כי יצרנית השבבים צפויה לעכב את הגשת הדוח הרבעוני שלה",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-04T21:03:00+00:00"
+  },
+  {
+   "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-04T21:12:07+00:00"
+  },
+  {
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-04T20:37:49+00:00"
+  },
+  {
+   "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+   "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-04T17:45:22+00:00"
+  },
+  {
+   "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+   "link": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
+   "summary": "A jet with a Cuban flag painted on its tail flew low over Havana, prompting President Miguel Díaz-Canel to denounce the flight as a \"provocation.\"",
    "source": "Fox News World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-03T20:22:44+00:00"
+   "published": "2026-12-04T18:47:43+00:00"
   },
   {
-   "title": "לא רק טילים וכטב\"מים: איראן משדרגת את נשק הסייבר שלה באמצעות AI",
-   "link": "https://www.ynet.co.il/digital/technews/article/ryngrn0k7l",
-   "summary": "האקרים המזוהים עם משמרות המהפכה משלבים בינה מלאכותית ישירות במערך מתקפות הסייבר שלהם, וחוקרים חוששים כי הדבר יקל עליהם לפגוע בתשתיות חיוניות במערב. ניסוי שערכה חברת הסייבר הישראלית קלארוטי ממחיש את גודל האיום: באמצעות AI הצליחו החוקרים לשחזר בתוך 28 דקות בלבד עבודה מחקרית שנמשכה כחצי שנה",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-03T10:59:24+00:00"
-  },
-  {
-   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+   "title": "State pension and child maintenance sites back online after cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-04T00:09:49+00:00"
+   "published": "2026-12-04T19:29:18+00:00"
+  },
+  {
+   "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-04T12:17:21+00:00"
+  },
+  {
+   "title": "למרות המלחמה עם איראן: OECD צופה צמיחה של 5.9% לכלכלה הישראלית",
+   "link": "https://www.ynet.co.il/economy/article/r12qyxll7l",
+   "summary": "דוח חדש של ארגון המדינות המתקדמות קובע שהמשק מתאושש מהלחימה עם איראן, בעיקר בזכות הביקוש העולמי ל-AI והשקעות הון סיכון של 4 מיליארד דולר בתחום. האינפלציה צפויה לרדת ל-1.8% השנה, אבל יחס החוב-תוצר זינק ל-69%. הארגון ממליץ לממשלה הבאה לצמצם את הגירעון ולבטל הטבות מס לא יעילות",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-04T11:56:46+00:00"
   }
  ]
 }
