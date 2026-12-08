@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T13:57:41.213405+00:00",
- "generated_display": "Monday, 07 December 2026 · 15:57",
+ "generated_at": "2026-12-08T03:14:33.025090+00:00",
+ "generated_display": "Tuesday, 08 December 2026 · 05:14",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,134 +23,84 @@
  },
  "stories": [
   {
-   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-   "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-07T10:47:52+00:00"
-  },
-  {
-   "title": "Gadi Eisenkot, the general people mistake for a teddy bear - comment",
-   "link": "https://www.jpost.com/opinion/article-917389",
-   "summary": "During Israel’s election campaign, I interviewed Benjamin Netanyahu and the man who could replace him. Eisenkot told us why he urged Netanyahu to hold off against Hezbollah four days after October 7.",
+   "title": "US blockchain giant Chainalysis acquires Israeli startup Gen Labs in estimated $100m deal",
+   "link": "https://www.jpost.com/business-and-innovation/article-917449",
+   "summary": "Israeli blockchain startup Gen Labs was acquired before its public unveiling, marking Chainalysis's third Israeli acquisition in two years.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-07T12:55:42+00:00"
+   "published": "2026-12-07T22:56:10+00:00"
   },
   {
-   "title": "Who’s in Eisenkot’s cabinet? Meet the ministers joining Israel’s 38th government - explainer",
-   "link": "https://www.jpost.com/israel-news/article-917373",
-   "summary": "Under the signed coalition agreements, Avigdor Liberman is set to serve as defense minister, Yair Lapid as foreign minister, and Yair Golan as national security minister.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-07T11:28:43+00:00"
-  },
-  {
-   "title": "פרץ דורש בחירות אחרי ההשבעה, ישר לח\"כים: מי שלא יתמוך בממשלה - שיתפטר היום",
-   "link": "https://www.ynet.co.il/news/article/skcc0zngqg",
-   "summary": "פרסום ראשון: בישר העבירו מסר לח\"כים המתנדנדים - עזבו את הכנסת עוד היום כדי שההתפטרות תיכנס לתוקף לפני ההשבעה. אליסף פרץ מסרב לתמוך בממשלת מיעוט ארוכת טווח, ומאיים להצביע נגד. חילי טרופר, שמיועד לקבל את משרד החינוך, עדיין לא החליט - אבל לא יצביע נגד אלא יעזוב",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-07T10:51:47+00:00"
-  },
-  {
-   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+   "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+   "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-07T13:00:00+00:00"
+   "published": "2026-12-07T18:37:57+00:00"
   },
   {
-   "title": "\"במסווה של בדיקה רפואית\": רופא מהדרום נאשם במעשים מגונים בחיילת",
-   "link": "https://www.walla.co.il/news/israel/383964946",
-   "summary": "פרקליטות המדינה הגישה היום (שני) לבית משפט השלום בבאר שבע כתב אישום נגד אמין אל טלקאת, בן 39 מערערה בנגב, שעבד כרופא במרפאה באשקלון. לפי כתב האישום, אל טלקאת ביצע מעשים מגונים בחיילת שהגיעה למרפאה לקבלת טיפול, תוך שהציג את מעשיו כחלק מבדיקה רפואית. מכתב האישום, שהגישה עו\"ד הילה קלפר כהן מפרקליטות מחוז דרום, עולה כי במאי 2023 הגיעה המתלוננת, ששירתה באותה העת בצה\"ל, למרפאה בעקבות כאבים שמהם סבלה. במ",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-07T13:06:02+00:00"
-  },
-  {
-   "title": "הדולר יגיע ל-3.15 שקלים, והריבית לא תרד שנים: התחזית של בנק אוף אמריקה לישראל",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001566548#utm_source=RSS",
-   "summary": "בבנק אוף אמריקה מזהירים כי הרכבת הממשלה אינה מבטיחה יציבות פוליטית, אך מציינים כי הכלכלה הישראלית מפגינה חוסן יוצא דופן • ב־OECD, לעומת זאת, מעריכים כי ההתאוששות המהירה של המשק תחייב העלאה מתונה של הריבית",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-07T12:01:00+00:00"
-  },
-  {
-   "title": "בזכות \"פאודה\" ו\"שעת נעילה\": אמנים ישראלים יקבלו כסף מחו\"ל",
-   "link": "https://www.israelhayom.co.il/culture/tv/article/22014372",
-   "summary": "כ-900 אמנים ישראלים יהיו זכאים לתמלוגים על שידור הפקות ישראליות בספרד ובאיטליה • בחלוקה הנוכחית יועברו כ-12.75 מיליון שקלים ליותר מ-19 אלף אמנים, ובסך הכול צפויה חברת אשכולות לחלק השנה כ-34 מיליון שקלים",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-07T12:55:29+00:00"
-  },
-  {
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-   "source": "BBC World",
+   "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+   "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+   "source": "TechCrunch",
    "lang": "en",
-   "topic": "world",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-12-07T12:48:42+00:00"
+   "published": "2026-12-07T21:52:18+00:00"
   },
   {
-   "title": "ליברמן לא מוותר: תובע את יוסי כמיסה ב-770 אלף שקלים",
-   "link": "https://www.israelhayom.co.il/news/law/article/22014346",
-   "summary": "יו\"ר ישראל ביתנו הגיש לבית משפט השלום בפתח תקווה תביעה אזרחית נגד מי שטען כי הציע לו לשלם 100 אלף דולר תמורת רצח ניצב במשטרה • זאת לאחר שכמיסה הורשע בהליך פלילי ונדרש לשלם לליברמן ולמפלגתו 90 אלף שקלים",
-   "source": "ישראל היום",
-   "lang": "he",
+   "title": "Majority of Israelis dissatisfied with election results but hopeful about democratic future - poll",
+   "link": "https://www.jpost.com/israel-news/article-917455",
+   "summary": "A plurality of Israelis favor an Eisenkot-led government backed by Arab parties, while optimism about the future of Israeli democracy has risen to 51%.",
+   "source": "Jerusalem Post",
+   "lang": "en",
    "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-07T12:42:08+00:00"
+   "rtl": false,
+   "published": "2026-12-08T01:50:41+00:00"
   },
   {
-   "title": "איזה מדד הניב הכי הרבה תשואה: האם תצליחו לענות על חידון ההשקעות?",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001566447#utm_source=RSS",
-   "summary": "גיא נתן, מייסד \"הבית הפיננסי\", חתם את ועידת ישראל לעסקים בשבוע שעבר עם משחק השקעות אינטראקטיבי • איזו בורסה איבדה הכי הרבה וכמה פעמים הנגיד הפחית את הריבית בשנתיים האחרונות? • חידון ההשקעות",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-07T11:15:00+00:00"
-  },
-  {
-   "title": "מה עובר בראש של גדי",
-   "link": "https://www.ynet.co.il/news/article/rkafp7vgql",
-   "summary": "כל התסריטים שהיו על השולחן בליל המדגמים עדיין נוכחים איתנו - ממשלה בתמיכת החרדים, ממשלת אחדות, ממשלה בתמיכת המפלגות הערביות ויציאה לבחירות. אז למה ״עלה בידי״ ומה הלאה?",
+   "title": "איזנקוט הכריז \"עלה בידי\" - אבל הדרך לממשלה עוד ארוכה | עם מורן אזולאי",
+   "link": "https://www.ynet.co.il/news/theheadline/article/i5i6bflu6",
+   "summary": "גדי איזנקוט הודיע לנשיא כי \"עלה בידו\" להרכיב ממשלה, ועכשיו נותר לו שבוע להשביע אותה. יהדות התורה עוד לא חתמה על הסכם קואליציוני, ובגוש השינוי יש חברי כנסת שמאיימים למרוד. הכתבת הפוליטית של ynet מורן אזולאי מסבירה מה עוד יכול להשתבש עד ההשבעה ביום חמישי",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-07T13:08:28+00:00"
+   "published": "2026-12-08T03:00:00+00:00"
   },
   {
-   "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-   "summary": "Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-07T21:16:30+00:00"
+  },
+  {
+   "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+   "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+   "summary": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.",
    "source": "NY Times World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-07T13:38:42+00:00"
+   "published": "2026-12-08T00:52:05+00:00"
+  },
+  {
+   "title": "אם יהיו שוב בחירות: 6 הפורשים מביחד ישוריינו ברשימת איזנקוט | אלו המיקומים",
+   "link": "https://www.ynet.co.il/news/article/sjdq8uve7x",
+   "summary": "פרסום ראשון: אם ישראל תלך שוב לבחירות, טרנר, אבישר בן חורין, גינזבורג, נגרי, שלו ונעים ארמן ישוריינו ב-27 המקומות הראשונים של ישר - שניים בכל עשירייה",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-07T18:17:13+00:00"
   },
   {
    "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
@@ -160,127 +110,177 @@
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-07T13:32:46+00:00"
+   "published": "2026-12-07T23:10:09+00:00"
   },
   {
-   "title": "מחכים עד המוות: המחאה החריגה בפתח קופות החולים",
-   "link": "https://www.walla.co.il/news/israel/383964951",
-   "summary": "אם עברתם לאחרונה ליד קופת חולים ונתקלתם בשלד שממתין לתור לרופא, לא מדובר בקישוט שנשאר מחג ההאלווין. מדובר במהלך פרסום חברתי המבקש להציף את אחת הבעיות המתסכלות ביותר במערכת הבריאות בישראל: זמני ההמתנה הממושכים לרופאים מומחים. מאחורי המהלך עומדת קבוצת סטודנטים בשנה ג' לתקשורת וניהול במסלול האקדמי המכללה למנהל, במסגרת פרויקט גמר בפרסום חברתי. הסטודנטים בחרו להפוך את האמירה הצינית \"עד שיגיע התור אני כ",
+   "title": "ג'יי-קיי רולינג חוזרת למסך עם תעלומת מתח מצמררת",
+   "link": "https://www.israelhayom.co.il/culture/tv/article/22013128",
+   "summary": "טום בורק והולידיי גריינג'ר חוזרים בעונה השביעית של \"סטרייק\" על פי הספר \"קבר דוהר\" • סטיב מרטין, מרטין שורט וסלינה גומז עוברים ללונדון בעונה החדשה של \"רק רוצחים בבניין\" • סדרת התעודה ההיסטורית \"70 אפ\" מגיעה לסיומה אחרי 62 שנה, ועוד תכנים שעולים היום (שלישי) בטלוויזיה בישראל",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-08T01:00:00+00:00"
+  },
+  {
+   "title": "דרוש שינוי גם בעזה — לא רק למען העזתים. אלא, גם למעננו, הישראלים",
+   "link": "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-08/ty-article-opinion/000001a2-5174-dee8-a5be-f5fc26560000",
+   "summary": "",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-07T22:01:00+00:00"
+  },
+  {
+   "title": "אחרי מערכת הגשם החריגה: כמויות המשקעים הגיעו ל-160% מהממוצע - וגל קור בדרך | התחזית",
+   "link": "https://www.walla.co.il/news/israel/383964988",
+   "summary": "מערכת הגשם הממושכת והחריגה שפקדה את ישראל בימים האחרונים שיפרה משמעותית את מאזן המשקעים הארצי, כך מסר היום (שני) מנהל השירות המטאורולוגי, ד\"ר עמיר גבעתי. מניתוח עדכני של אגף האקלים בשירות המטאורולוגי עולה כי כמויות המשקעים שירדו מתחילת עונת הגשמים עומדות בשקלול ארצי על 160% מהממוצע הרב-שנתי לתקופה זו.",
    "source": "וואלה",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-07T13:32:26+00:00"
+   "published": "2026-12-07T17:54:22+00:00"
   },
   {
-   "title": "אחרי הודעת \"עלה בידי\" של איזנקוט: ירידות של יותר מ-2% בבורסת ת\"א",
-   "link": "https://www.ynet.co.il/economy/article/syapcaxxxe",
-   "summary": "הירידות בבורסה מתרחבות לאחר שהמסחר נפתח בעליות מתונות: ת\"א 35 יורד ב-0.8%, ת\"א 125 ב-1.1% ות\"א 90 מאבד 2.2%. מדד הבנייה צונח ב-2.8%, הביטחוניות ב-2.5% והנדל\"ן ב-2.1%, בעוד הבנקים עולים ב-0.6%. במקביל, השקל ממשיך להיחלש: הדולר נסחר סביב 3.29 שקלים והאירו סביב 3.57 שקלים",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-07T13:17:07+00:00"
-  },
-  {
-   "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-   "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-   "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-07T13:51:42+00:00"
-  },
-  {
-   "title": "ה-NSA שוקלת הגבלות חסרות תקדים על מחקר מבוסס AI",
-   "link": "https://www.ynet.co.il/digital/technews/article/bj11vvf4xqx",
-   "summary": "בעקבות חולשות שאיתרו OpenAI ואנתרופיק במנגנוני הצפנה, הסוכנות לביטחון לאומי בוחנת דרישת סיווג ביטחוני לחוקרים וקבלת גישה ראשונית לממצאים. בתעשייה מזהירים מפגיעה בתחרותיות מול מעבדות בסין",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-07T11:25:50+00:00"
-  },
-  {
-   "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-   "link": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
-   "summary": "Of Iran's nearly 88 million people, approximately 3.5 million are university students.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-07T13:29:16+00:00"
-  },
-  {
-   "title": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
-   "link": "https://www.foxnews.com/world/search-malaysia-airlines-jet-restarts-12-years-after-airliner-disappeared-239-board",
-   "summary": "Malaysia's renewed MH370 search deploys the Armada 86-05 in the southern Indian Ocean under a $70 million no-find, no-fee deal with Ocean Infinity.",
+   "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+   "link": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
+   "summary": "Transnet Port Terminals began restoring operations at Durban's five container terminals after a cyberattack shut down South Africa's busiest port.",
    "source": "Fox News World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-07T12:35:26+00:00"
+   "published": "2026-12-08T02:26:11+00:00"
   },
   {
-   "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-   "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-   "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-   "source": "NPR News",
+   "title": "\"לא ניוואש. כי נוסיף הילחם\": שיר החנוכה של חנה סנש בגיל 12",
+   "link": "https://www.israelhayom.co.il/news/local/article/22017486",
+   "summary": "בדצמבר 1933, כתלמידה ממשפחה מתבוללת בבית ספר נוצרי בבודפשט בצל עליית הנאצים, היא חתמה במילים \"אל תירא ישראל, עוד חזון למועד\" • שנים לפני \"הליכה לקיסריה\" כבר ניכרה הנחישות שעיצבה את דרכה • כך שרדו המחברות והגיעו לירושלים",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-07T21:03:50+00:00"
+  },
+  {
+   "title": "Former South African football star found murdered in Johannesburg",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+   "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+   "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-07T12:09:08+00:00"
+   "published": "2026-12-07T17:16:57+00:00"
   },
   {
-   "title": "2026 was the make-or-break year for foldable phones",
-   "link": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-   "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we'll point to […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-07T13:00:00+00:00"
-  },
-  {
-   "title": "Welcome to the age of AI paranoia",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-07T12:30:00+00:00"
-  },
-  {
-   "title": "היום שאחרי הטילים: כך הופכים מתחמי ההרס לפרויקטים של פינוי בינוי",
-   "link": "https://www.ynet.co.il/economy/article/hyumv7vlxg",
-   "summary": "חוק שיקום נזקי המלחמה מתחיל להתממש: בערד אושר יזם השיקום למתחם שבו מתוכננות כ-360 דירות חדשות בהשקעה של כחצי מיליארד שקל, ובבני ברק הגיעה לדיון ראשון תוכנית שתשלש את מספר הדירות במתחם שנפגע. כל הפרטים",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-07T12:37:05+00:00"
-  },
-  {
-   "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-   "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-   "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-07T12:18:49+00:00"
-  },
-  {
-   "title": "What this remote location reveals about your energy bills",
-   "link": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe.",
+   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-07T13:11:04+00:00"
+   "published": "2026-12-08T01:09:29+00:00"
+  },
+  {
+   "title": "German parties back unified candidate in state vote to block far-right AfD",
+   "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+   "summary": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-08T01:27:35+00:00"
+  },
+  {
+   "title": "Amazon’s Echo Time is back down to its Black Friday price",
+   "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+   "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-07T20:22:14+00:00"
+  },
+  {
+   "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+   "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+   "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-08T00:40:03+00:00"
+  },
+  {
+   "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
+   "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+   "summary": "The 76-year-old's announcement comes weeks after he helped lead a historic victory in congressional elections.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-07T22:33:06+00:00"
+  },
+  {
+   "title": "וול סטריט ננעלה בירידות שערים; טסלה ואנבידיה צנחו",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566508#utm_source=RSS",
+   "summary": "הנאסד\"ק נפל בכ-1.5%, ה-S&P 500 ירד ב-1% • טסלה צנחת בחדות אחרי הפיצוץ במגעים למיזוג עם SpaceX • מניות השבבים נפלו בהובלת אנבידיה • הדולר נחלש מול המטבעות המרכזיים בעולם • הביטקוין Vתאושש לאחר שאנתרופיק ו-OpenAI הודיעו כי יאיצו את המעבר לתקני הצפנה עמידים",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-07T21:09:00+00:00"
+  },
+  {
+   "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+   "link": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+   "summary": "Germany's BND plans to give Ukraine targeting intel for military strikes deep inside Russia, as its spy chief vows Moscow's side will feel the pain.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-07T21:11:43+00:00"
+  },
+  {
+   "title": "שינוי כיוון ב-Team8: הפינטק מפנה מקום לתשתיות תוכנה ובינה מלאכותית",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566624#utm_source=RSS",
+   "summary": "הקרן, שהתמקדה בשנים האחרונות בסייבר ובפינטק, מגדירה מחדש את תחומי הפעילות שלה. הקרן החדשה תשקיע בין היתר בטכנולוגיות שיסייעו לבנקים, לחברות ביטוח ולמנהלי נכסים בארה\"ב להפעיל יישומי AI על גבי מערכות מחשוב ותיקות • כל שותפי הפינטק יישארו בקבוצה",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-07T16:20:00+00:00"
+  },
+  {
+   "title": "Moment French billionaire is slapped in the face as he arrives at court",
+   "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+   "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-08T02:05:35+00:00"
+  },
+  {
+   "title": "אחרי הודעת \"עלה בידי\" של איזנקוט: הבורסה בת\"א ננעלה בירידות חדות",
+   "link": "https://www.ynet.co.il/economy/article/syapcaxxxe",
+   "summary": "ת\"א 35 ירד ב-1.75%, ת\"א 125 ב-2% ות\"א 90 איבד 2.9%. מדד הבנייה צנח ב-3.9%, הביטחוניות ב-3.1% והנדל\"ן ב-2.8%, הבנקים ירדו ב-0.8%. במקביל, השקל ממשיך להיחלש: הדולר נסחר סביב 3.29 שקלים והאירו סביב 3.57 שקלים",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-07T15:34:02+00:00"
+  },
+  {
+   "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+   "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+   "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-08T02:25:21+00:00"
   }
  ]
 }
