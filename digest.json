@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T06:51:24.738328+00:00",
- "generated_display": "Friday, 11 December 2026 · 08:51",
+ "generated_at": "2026-12-11T19:56:12.579980+00:00",
+ "generated_display": "Friday, 11 December 2026 · 21:56",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,149 +23,249 @@
  },
  "stories": [
   {
-   "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T06:29:27+00:00"
-  },
-  {
-   "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-   "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-   "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-11T06:13:00+00:00"
-  },
-  {
-   "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T04:22:31+00:00"
-  },
-  {
-   "title": "הזעם של משרתי המילואים ושתיקת הרמטכ\"ל",
-   "link": "https://www.ynet.co.il/news/article/yokra14986572",
-   "summary": "לנוכח חוק ההשתמטות שמקדמת הממשלה הנכנסת, כשצה\"ל סובל ממחסור של 7,500 לוחמים ו-5,000 תומכי לחימה, חובתו של זמיר לומר פומבית: \"אינני מוותר על הדרישה להגדיל את כוח האדם\"",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-11T03:27:56+00:00"
-  },
-  {
-   "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-   "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T03:11:04+00:00"
-  },
-  {
-   "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-   "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T05:01:08+00:00"
-  },
-  {
-   "title": "על הכתפיים שלו: להבריא את החברה הישראלית",
-   "link": "https://www.ynet.co.il/news/article/z36rgv2dw",
-   "summary": "גדי, מטאור: רק שני ראשי ממשלה הגיעו לתפקיד זמן כה קצר אחרי שנבחרו לכנסת. אבל זה נגמר רע | היסטורי: גוש נתניהו–חרדים פורק, דרעי שבור מכך שיהדות התורה במשרד הפנים | האכזבה: מצביעי השינוי העדיפו לפני הבחירות לשבת עם נתניהו, או ללכת שוב לבוחר, על פני ממשלה עם חרדים | בכיר בליכוד: \"המדינה תבער\"",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-10T22:00:00+00:00"
-  },
-  {
-   "title": "מי יחקור את 8.10? הציבור הישראלי צריך לדעת מה עשה צה\"ל בשליחותו ומטעמו",
-   "link": "https://www.haaretz.co.il/opinions/2026-12-11/ty-article-opinion/.premium/000001a2-6176-d148-a9b7-e3fe641c0000",
-   "summary": "",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-11T04:00:00+00:00"
-  },
-  {
-   "title": "Security, conscription, and accountability: What Israelis need from Eisenkot - editorial",
-   "link": "https://www.jpost.com/opinion/article-917829",
-   "summary": "From restoring security and easing the burden on reservists to investigating October 7, Eisenkot must demonstrate that his government can deliver tangible results for Israelis.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-11T04:00:09+00:00"
-  },
-  {
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
    "source": "The Verge",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-10T21:59:56+00:00"
+   "published": "2026-12-11T19:00:00+00:00"
   },
   {
-   "title": "המדינה משקיעה מיליארדים בחדשנות - אבל לא בזו שעוזרת לישראלים",
-   "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22042924",
-   "summary": "כשזה מחזק את החזקים, ישראל יודעת למצוא ממון בקלות • אבל כשהאזרח הפשוט מבקש גישה לצדק או שירות ציבורי מינימלי, הסייבר ניישן נראית כמו מדינה מזרח אירופית נחשלת • באיזה תחום זה ניכר בצורה בולטת (וכואבת) - ואיך נצא מהבוץ?",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-11T02:48:03+00:00"
-  },
-  {
-   "title": "US warns China's expanding arsenal poses 'evolving challenge' to global stability after air show",
-   "link": "https://www.jpost.com/international/article-917846",
-   "summary": "China unveiled upgraded anti-submarine aircraft, new drone weapons, humanoid robot soldiers and AI-powered military systems during the four trade days that ended on Thursday.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-11T04:23:08+00:00"
-  },
-  {
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-11T00:55:42+00:00"
+   "published": "2026-12-11T18:35:40+00:00"
   },
   {
-   "title": "שטרן על הח\"כים המורדים: לא נוכל להתעלם",
-   "link": "https://www.inn.co.il/flashes/1145176",
-   "summary": "<p>שר החקלאות הנכנס אלעזר שטרן ממפלגת ישר התייחס בריאיון לגלי צה\"ל לאפשרות של הטלת סנקציות על חברי הכנסת שהתנגדו להקמת הממשלה.</p><p>\"אליסף פרץ מעולם לא אמר שהוא מתכנן להתנגד, הייתי מצפה להתנהגות אחרת - לא נוכל להתעלם\", אמר שטרן.</p>",
-   "source": "ערוץ 7",
+   "title": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870",
+   "summary": "A former IDF chief, Eisenkot began his official political career in August 2022, joining Benny Gantz's former National Unity party as its number three on the electoral list.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-11T14:51:16+00:00"
+  },
+  {
+   "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+   "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+   "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC. In a post on his blog, researcher Eaton Zveare writes that […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-11T16:40:45+00:00"
+  },
+  {
+   "title": "A long way home: Bondi Beach hero Ruvien Morrison reburied on Jerusalem's Mount of Olives",
+   "link": "https://www.jpost.com/diaspora/article-917724",
+   "summary": "A year after he charged the gunmen at Bondi Beach, Morrison was laid to rest on the Mount of Olives, just as he imagined. Shanna Fuld stood in the rain with the people who brought him there.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-11T17:22:54+00:00"
+  },
+  {
+   "title": "Eritreans flee to the mountains as military call-up intensifies",
+   "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+   "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T18:56:18+00:00"
+  },
+  {
+   "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T18:47:24+00:00"
+  },
+  {
+   "title": "מה\"כנפיים של קרמבו\" למשרד החינוך: המשימות של אלטשולר - וה\"ירושה\" מקיש",
+   "link": "https://www.ynet.co.il/news/article/byy5ddyx7e",
+   "summary": "לפני כשמונה חודשים בחר בה יואב קיש לכלת פרס ישראל, ועכשיו עדי אלטשולר מחליפה אותו: השרה החדשה תתמודד עם אתגרים כמו מחסור במורים, כיתות עמוסות, אלימות, ומשבר בחינוך המיוחד. היא כבר הודיעה על תוכנית לאומית לחינוך - ותצטרך להחליט אם להמשיך עם הרפורמות אותן התחיל קודמה בתפקיד",
+   "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-11T05:58:12+00:00"
+   "published": "2026-12-11T19:37:41+00:00"
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-11T16:10:27+00:00"
+  },
+  {
+   "title": "תגובת ממדאני להשבעת איזנקוט, והברכה ממלך מרוקו: \"שמח לשמוע שרה\"מ מרוקאי\"",
+   "link": "https://www.ynet.co.il/news/article/bkbfq6fgmg",
+   "summary": "שר החוץ לפיד שוחח עם מקבילו ממרוקו, שסיפר: \"המלך ואני שמחנו מאוד לשמוע שראש הממשלה החדש מרוקאי\". בהמשך דיבר גם עם ראש המודיעין של מצרים - שטרם התייחסה רשמית לחילופי השלטון. באיחוד האמירויות בירכו את איזנקוט, ראש העיר ניו יורק התרצה מהחלפת נתניהו אך האשים את ישראל בביצוע \"רצח עם\" בעזה. כך הגיבו סנדרס ואל-סייד",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-11T18:49:18+00:00"
+  },
+  {
+   "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+   "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T19:37:14+00:00"
+  },
+  {
+   "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+   "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T19:06:10+00:00"
+  },
+  {
+   "title": "ברכה מהמפרץ ודרישת נסיגה מסוריה: קבלת הפנים לאיזנקוט",
+   "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046449",
+   "summary": "נשיא איחוד האמירויות ואמיר דובאי בירכו את ראש הממשלה החדש • סוריה גינתה את פעילות צה\"ל באזור קוניטרה ודרשה נסיגה • בכיר הרשות הפלסטינית לשעבר מוחמד דחלאן תיאר את סיום שלטונם של נתניהו, בן גביר וסמוטריץ' כ\"הסרת סכנה קיומית משולשת\"",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-11T18:52:48+00:00"
+  },
+  {
+   "title": "מגמה חיובית בוול סטריט; הנפט בשפל של 4 חודשים",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567145#utm_source=RSS",
+   "summary": "הנאסד\"ק מובל מעלה ע\"י מניות הטכנולוגיה, כשמיקרון מזנקת ביותר מ-6%, ושתיים משבע המופלאות - מטא ואמזון, עולות • וול סטריט ננעלה אתמול בירידות חדות בשל חששות המימון של תשתיות ה-AI ונתוני האינפלציה בארה\"ב • הנפט נסחר מתחת ל-85 דולר • הביטקוין יורד מתחת ל-50 אלף דולר • המסחר באירופה מתנהל בירידות",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-11T19:33:00+00:00"
+  },
+  {
+   "title": "ממדאני: \"אסיר תודה על כל ממשלה שאינה בראשות נתניהו\" | צפו",
+   "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22046468",
+   "summary": "ראש עיריית ניו יורק התייחס לראשונה להשבעת הממשלה החדשה בישראל • \"הדבר החשוב ביותר הוא סיום רצח העם המחריד והמתמשך וציות לחוק הבינלאומי\" אמר",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-11T18:23:14+00:00"
+  },
+  {
+   "title": "ליברמן: נחזיר את השימוש בצווי מעצר מינהליים נגד יהודים בגדה, נקים חיל טילים",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-64f4-d148-a9b7-e6feb0a80000",
+   "summary": "שר הביטחון הבהיר כי ישראל מחויבת לתוכנית 20 הנקודות, אך לדבריו, שיקום עזה יכול לקרות רק במקביל לפירוק חמאס מנשקו על ידי צה\"ל. \"אנחנו לא מתכוונים לספח אפילו מ\"ר אחד, אך לא נשאיר חלל ריק שאליו ייכנס טרור\", הוסיף",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-11T12:17:11+00:00"
+  },
+  {
+   "title": "מדענים הכריזו על מותה של השנייה המעוברת. עכשיו הם בדרך למהפכה נוספת בזמן",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567104#utm_source=RSS",
+   "summary": "עד 2030 צפויים להתרחש שני שינויים גדולים בהגדרת הזמן, ויש להם השלכות מרחיקות לכת על המדע ועל הטכנולוגיה שכולנו משתמשים בה - ממערכות ניווט ועד מסחר בבורסה • פיזיקאים ישראלים שבונים את הדור הבא של השעונים מסבירים איך נקבע הזמן הבינלאומי, מה הקשר בינו לחתיכת פלטינום ששמורה במרתף בצרפת ולמה השינוי בכלל נדרש",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-11T18:01:00+00:00"
+  },
+  {
+   "title": "עדויות: פלסטיני נורה למוות בלי להתעמת עם חיילים; צה\"ל: ניסה לחטוף נשק",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-64c5-dae2-a9af-6cef02630000",
+   "summary": "משפחתו של ההרוג, מוניר ראמי קדח, סיפרה כי התארס יום קודם לכן. לדברי עדים, כוחות פשטו על הבית שבו שהה לאחר מסיבת האירוסין, הפרידו אותו משאר הנוכחים, ומנעו את הגישה אליו אחרי שנורה. צה\"ל: הוא נורה לאחר עימות",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-11T15:43:56+00:00"
+  },
+  {
+   "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
+   "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+   "summary": "The ruling reinforces free-speech protections for retired US military personnel who criticise government policy.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T17:28:49+00:00"
+  },
+  {
+   "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+   "summary": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T16:22:34+00:00"
+  },
+  {
+   "title": "מהשב\"כ ועד רפאל: משרד האדריכלים שעובד עם גופי הביטחון ונקלע לחובות עתק",
+   "link": "https://www.ynet.co.il/economy/article/ryki6ufexe",
+   "summary": "בית המשפט הוציא אתמול צו הקפאת הליכים זמני למשרד ב. פלג אדריכלים ומתכנני ערים, שלפי הבקשה צבר חובות של יותר מ-30 מיליון שקל. המשרד מעסיק 58 עובדים, ועל לקוחותיו נמנים גם משרד הביטחון, הכנסת ורכבת ישראל. לטענת החברה, השב\"כ חייב לה כ-5 מיליון שקל, והיא הגישה נגדו תביעה כספית",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-11T11:29:44+00:00"
+  },
+  {
+   "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+   "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+   "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-11T19:25:36+00:00"
+  },
+  {
+   "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+   "link": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+   "summary": "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-11T18:45:43+00:00"
+  },
+  {
+   "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+   "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+   "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-11T18:41:06+00:00"
   },
   {
    "title": "\"לעשות כסף זה לא המטרה\": התוכנית של אסף רפפורט למקדונלד'ס אחרי הרכישה",
    "link": "https://www.ynet.co.il/economy/article/yokra14971128",
-   "summary": "הכניסה של מייסד Wiz וחבריו לרשת ההמבורגרים מפתיעה את שוק המסעדנות, אבל המתחרים דווקא רואים בה הזדמנות. עם רכישה בכ-500 מיליון שקל פעילות שמגלגלת לפי ההערכות עד 1.8 מיליארד שקל בשנה, רפפורט מתכנן לשלב חדשנות, דאטה ובינה מלאכותית ברשת - ולנסות להפוך את ישראל למעבדת ניסויים עבור מקדונלד'ס העולמית",
+   "summary": "הכניסה של מייסד Wiz וחבריו לרשת ההמבורגרים הפתיעה את שוק המסעדנות, אבל המתחרים דווקא רואים בה הזדמנות ויחסי ציבור טובים לענף. עם רכישה בכ-500 מיליון שקל של פעילות שמגלגלת לפי ההערכות עד 1.8 מיליארד שקל בשנה, רפפורט מתכנן לשלב חדשנות, דאטה ובינה מלאכותית ברשת - ולנסות להפוך את ישראל למעבדת ניסויים עבור מקדונלד'ס העולמית",
    "source": "Ynet כלכלה",
    "lang": "he",
    "topic": "business",
@@ -173,114 +273,14 @@
    "published": "2026-12-11T05:11:28+00:00"
   },
   {
-   "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567072#utm_source=RSS",
-   "summary": "המסחר בת\"א יפתח הבוקר על רקע השבעת הממשלה החדשה • הירידות בשווקים בעולם אתמול בוול סטריט והבוקר באסיה יעיבו על הפתיחה • המניות הדואליות חוזרות בפערי ארביטראז' שליליים • הדולר מתחזק במעל 1% מול השקל, 3.33 שקלים • וגם: אילו שווקים טומנים אפסייד להערכת מיטב • גלובס עושה סדר לקראת פתיחת המסחר",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-11T05:14:00+00:00"
-  },
-  {
-   "title": "הסדקים במהפכת ה-AI מתרחבים: מי ישלם את החשבון?",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567136#utm_source=RSS",
-   "summary": "מניות חברות הניאו־קלאוד שוב במוקד הירידות בוול סטריט, לאחר שחברת אנסקייל הודיעה על קשיי מימון • גם אנבידיה מזהירה מפני הקשיים של שותפותיה העסקיות, ועליית הריבית בארה\"ב מאיימת להחריף אותם • מדוע דווקא החברות שנהנות מהביקוש האדיר לכוח מחשוב הפכו לאחת מנקודות התורפה של השוק?",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-11T06:17:00+00:00"
-  },
-  {
-   "title": "הטירוף בתאילנד מתחיל: אלפי ישראלים בפסטיבל הגדול בעולם",
-   "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22041150",
-   "summary": "פסטיבל המוזיקה האלקטרונית הגדול בעולם נפתח היום לראשונה בתאילנד, עם כ־50 אלף משתתפים מדי יום, נוכחות ישראלית בולטת בקהל ועל הבמות וזוג מחולון שבחר לחגוג שם את ירח הדבש • אלא שלצד ההתרגשות וביקושי השיא, גובר החשש מהיקף מכירת הכרטיסים המזויפים",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-11T05:21:00+00:00"
-  },
-  {
-   "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-   "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
-   "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka'ak al-Quds bakers.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T05:04:08+00:00"
-  },
-  {
-   "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-   "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
-   "summary": "Claude creator says cataclysmic risks from misalignment and automated AI development have risen since August.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T04:18:58+00:00"
-  },
-  {
-   "title": "The next BioShock is a new shooter called Memento Mori",
-   "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-   "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-11T01:29:29+00:00"
-  },
-  {
-   "title": "Trump eyes bringing back ‘tremendously talented’ Republican from election loss with vacant UN role",
-   "link": "https://www.foxnews.com/world/trump-eyes-bringing-back-tremendously-talented-republican-from-election-loss-vacant-un-role",
-   "summary": "Donald Trump floated Mike Lawler as a possible U.N. ambassador pick, but Senate confirmation may prove tricky with Democrats set to hold 56 seats in January.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-11T00:20:19+00:00"
-  },
-  {
-   "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
-   "link": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
-   "summary": "Gadi Eisenkot's coalition has ended Benjamin Netanyahu's tenure as Israel prime minister, and United Torah Judaism concession tested his fragile alliance.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-10T20:15:51+00:00"
-  },
-  {
-   "title": "Mice destroy £10k of donated toys before Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
-   "summary": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-11T06:19:42+00:00"
-  },
-  {
-   "title": "בדרך לדירה עוצרים אצל ההורים: המשכורת לא מספיקה לקנות בית, והפער מתחיל בדור הקודם",
-   "link": "https://www.ynet.co.il/economy/article/yokra14983439",
-   "summary": "החברה הישראלית מתחלקת לשני מעמדות: אלה שיש להם דירה ואלה שלא. הפערים בתחום הנדל\"ן לא פעם סמויים מהעין וממדידות הלמ\"ס. קחו, למשל, שני חברים לעבודה שמרוויחים שכר זהה: אחד גר בשכירות כי הוא לא יכול להרשות לעצמו משכנתה והשני גר בדירה משלו אחרי שקיבל עזרה מהוריו האמידים. כך נבנים הפערים העמוקים בחברה | כתבה שנייה בסדרה",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-11T05:14:33+00:00"
-  },
-  {
-   "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-   "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-   "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-10T18:41:42+00:00"
+   "published": "2026-12-11T13:53:36+00:00"
   }
  ]
 }
