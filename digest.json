@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T06:50:05.908189+00:00",
- "generated_display": "Wednesday, 16 December 2026 · 08:50",
+ "generated_at": "2026-12-16T14:42:26.589186+00:00",
+ "generated_display": "Wednesday, 16 December 2026 · 16:42",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,24 +23,214 @@
  },
  "stories": [
   {
-   "title": "IDF rescues Israeli civilian who crossed into Lebanon via Rosh Hanikra border crossing",
-   "link": "https://www.jpost.com/israel-news/article-918357",
-   "summary": "The citizen was located by a UN force near the border area soon thereafter and was transferred to the IDF and returned to Israeli territory.",
-   "source": "Jerusalem Post",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+   "source": "The Verge",
    "lang": "en",
-   "topic": "israel",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-12-16T04:58:27+00:00"
+   "published": "2026-12-16T13:13:06+00:00"
   },
   {
-   "title": "בניסיון לעודד מרד בליכוד: החוק שעשוי לשנות את כללי המשחק בכנסת",
-   "link": "https://www.ynet.co.il/news/article/skyzvckz7x",
-   "summary": "פרסום ראשון: בצל קריאותיו של ליברמן למרד בליכוד, 5 חברי כנסת מישראל ביתנו יזמו תיקון לחוק שיאפשר התפצלות של שני חברי כנסת ממפלגה - גם אם אינם מהווים שליש מהסיעה. המטרה: להשיג מורד נוסף מלבד ברקת. עם זאת, החוק עלול לסכן גם את הקואליציה. וגם: הסעיף שנועד להקל על הח\"כים שעזבו את בנט",
+   "title": "כך נערכים בבתי ההשקעות בישראל להמשך הטלטלות בשוק",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567640#utm_source=RSS",
+   "summary": "אחרי נובמבר \"החלש מאז 2008\", שחתך 0.8% מהמסלולים הכלליים בגמל ו–2.8% מהמנייתיים, בבתי ההשקעות מעריכים כי הקמת הממשלה תתמוך בבורסה בת\"א • מנגד, מדיניות הריבית בארה\"ב והספקות סביב ה–AI צפויים להמשיך לטלטל את וול סטריט • ומי בלטו בחודש שעבר",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-16T13:20:00+00:00"
+  },
+  {
+   "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
+   "link": "https://www.ynet.co.il/news/article/bkkxjgezqx",
+   "summary": "שגריר אוקראינה בישראל ייבגן קורניצ'וק מסכם בריאיון מיוחד ל-ynet שלושה עשורים וחצי של קשרים דיפלומטיים - מהאכזבה מהסיוע הביטחוני וסיכול ביקור זלנסקי בעקבות הדלפות, ועד העברת רחפן סילוני לצה\"ל וידע ביירוט כטב\"מים וטילים. על הציפייה מאיזנקוט: \"מקווה שנוכל לשדרג את היחסים הביטחוניים\"",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-16T06:10:50+00:00"
+   "published": "2026-12-16T12:50:22+00:00"
+  },
+  {
+   "title": "Israeli court bars Meta, WhatsApp from imposing further restrictions on AI agents",
+   "link": "https://www.jpost.com/israel-news/article-918405",
+   "summary": "The injunction followed an urgent petition filed by the Israel Competition Authority against the two companies and Facebook Israel.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-16T12:07:45+00:00"
+  },
+  {
+   "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+   "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+   "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T14:21:56+00:00"
+  },
+  {
+   "title": "IDF introduces new medical profile, expanding combat support roles amid soldier shortage",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918389",
+   "summary": "Draftees with a profile of 70 might serve in air defense, including as guards, in the navy, in artillery units, in air force logistical units, and other combat support roles.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-16T10:14:03+00:00"
+  },
+  {
+   "title": "בית הדין הוציא צו ארעי - פייסבוק ישראל מתעלמים ולא מקיימים אותו",
+   "link": "https://www.israelhayom.co.il/business/article/22080485",
+   "summary": "בית הדין לתחרות הוציא צו ארעי שמונע מפייסבוק לחסום סוכני AI חיצוניים מלעבוד באפליקציית וואטסאפ • עד כה הצו לא קוים והחסימה עדיין פעילה • פייסבוק ישראל: \"לא היתה לבית הדין סיבה להתערב\"",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T13:49:03+00:00"
+  },
+  {
+   "title": "עוד לפני השריפה במגדל העיר: מסמך הכנסת חשף את הכשלים במערך הכיבוי בישראל",
+   "link": "https://www.walla.co.il/news/israel/383966310",
+   "summary": "השריפה שפרצה במגדל העיר בירושלים וכמעט הסתיימה באסון כבד, הציפה מחדש את סימני השאלה סביב תקינותן של מערכות כיבוי האש במבנים רבי-קומות. אלא שעיון במסמך של מרכז המחקר והמידע של הכנסת, שנכתב כבר ביוני 2022 לבקשת חברת הכנסת לשעבר רות וסרמן לנדה , מגלה כי ברשות הארצית לכבאות והצלה התריעו כבר לפני יותר מארבע שנים מפני דפוס קבוע של ליקויים מסכני חיים בהתקנת מערכות כיבוי אש בבניינים חדשים.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T12:00:14+00:00"
+  },
+  {
+   "title": "מי משקר \"בשם גדולי התורה\"? מאחורי המרד של פרוש ושטארק",
+   "link": "https://www.israelhayom.co.il/news/politics/article/22080084",
+   "summary": "המאבק הייצרי בחדרים הסגורים של יהדות התורה יצא לאור בפנים גלויות לאחר סירובם של שני ח\"כ לתמוך בהקמת הממשלה • לראשונה מאז 1992 מדברים על אפשרות של פיצול כבר בבחירות המקומיות, ופיתרון לא נראה באופק • מאחורי הקלעים של אחד המאבקים הגדולים בפוליטיקה הישראלית",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T13:28:59+00:00"
+  },
+  {
+   "title": "הקרב על יהדות התורה: האיום שהועבר לפרוש ולשטארק, הפתרון שנשקל - וההכחשה",
+   "link": "https://www.walla.co.il/news/israel/383966315",
+   "summary": "אנשי ראש הממשלה גדי איזנקוט העבירו מסרים לאנשיהם של חברי הכנסת מאיר פרוש ואליקים שטארק, שלפיהם אם השניים לא יצטרפו לקואליציה - היא עלולה שלא לעמוד בהתחייבויות שניתנו ליהדות התורה במסגרת ההסכם הקואליציוני, שנחתם עם מפלגה בת שבעה מנדטים. כך לפי גורמים המעורים בפרטים.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T13:17:32+00:00"
+  },
+  {
+   "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+   "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+   "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T14:33:42+00:00"
+  },
+  {
+   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+   "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T14:13:20+00:00"
+  },
+  {
+   "title": "השגרירה היא רק ההתחלה: \"ירח הדבש\" של ישראל ומרוקו - והאינטרסים שמאחוריו",
+   "link": "https://www.ynet.co.il/news/article/hyb9oik11xl",
+   "summary": "6 שנים אחרי חידוש היחסים, הקשרים בין י-ם לרבאט מקבלים תנופה מחודשת: המלך מוחמד השישי בירך בחום על השבעת איזנקוט, הטיסות הישירות למרקש מתחדשות, הסחר בין המדינות מזנק - ושיתוף הפעולה הביטחוני מתהדק. ברקע: היריבות עם אלג'יריה, המאבק על סהרה המערבית והשאיפה להחיות פסגה אזורית. אלא שבזמן שהארמון מתקרב לישראל, רוב מוחלט מתושבי מרוקו כלל לא מכיר בה",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T07:50:41+00:00"
+  },
+  {
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-16T12:15:53+00:00"
+  },
+  {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T10:02:36+00:00"
+  },
+  {
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-16T13:00:00+00:00"
+  },
+  {
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "title": "סוף עידן העכבר והמקלדת? החידוש של ChatGPT מסעיר את הרשת",
+   "link": "https://www.ynet.co.il/digital/technews/article/hjriapk11xx",
+   "summary": "סרטוני ההדגמה של Skydive, ממשק השליטה החדש של OpenAI, צוברים מיליוני צפיות ומספקים הצצה לעתיד שבו נוכל לתפעל את המחשב באמצעות שיחה בלבד. במקביל, החברה משיקה מודל AI מתקדם שמסוגל לעבוד באופן עצמאי במשך שעות, ומזהירה מפני הסכנה שבאובדן השליטה",
+   "source": "Ynet טכנולוגיה",
+   "lang": "he",
+   "topic": "tech",
+   "rtl": true,
+   "published": "2026-12-16T09:13:25+00:00"
+  },
+  {
+   "title": "הדולר מזנק לשיא של 15 חודשים מול השקל. אלו הסיבות",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567703#utm_source=RSS",
+   "summary": "הדולר מתחזק מול השקל ומתקרב לרף 3.4 שקלים, על רקע מגמה עולמית של התחזקותו והתרחבות פערי הריבית בין ישראל לארה\"ב • היחלשות המטבע המקומי מושפעת גם מעלויות גידור גבוהות, מפעילות המשקיעים המוסדיים ומחוסר הוודאות סביב המדיניות הכלכלית ותקציב המדינה • כלכלנים מעריכים כי המשך המגמה תלוי בהתפתחויות הפיסקליות והגאו-פוליטיות",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-16T08:31:00+00:00"
+  },
+  {
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-16T12:01:59+00:00"
+  },
+  {
+   "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
+   "link": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+   "summary": "Iran's oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T14:15:48+00:00"
   },
   {
    "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
@@ -53,234 +243,44 @@
    "published": "2026-12-16T06:45:18+00:00"
   },
   {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T05:53:15+00:00"
-  },
-  {
-   "title": "זינוק במספר החרדים בישראל - אבל נתון אחד דווקא נמצא בירידה",
-   "link": "https://www.israelhayom.co.il/news/local/article/22075107",
-   "summary": "מספר החרדים גדל פי שניים לעומת 2009, אך שיעור הפריון נמצא בירידה • שיעור הגברים החרדים העובדים עלה, אך שכרם הממוצע עדיין נמוך ממחצית שכרם של גברים יהודים לא-חרדים • מספר בוגרי החינוך החרדי שהתגייסו לצה\"ל זינק ב-240% בתוך שלוש שנים",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T03:18:26+00:00"
-  },
-  {
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-15T23:35:00+00:00"
-  },
-  {
-   "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T06:32:18+00:00"
-  },
-  {
-   "title": "Eisenkot's Moroccan roots present unique diplomatic opportunity with African nation - editorial",
-   "link": "https://www.jpost.com/opinion/article-918323",
-   "summary": "The State of Israel is often portrayed abroad as an outsider in the Middle East. But the history of millions of Israelis is more complicated.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-16T03:58:51+00:00"
-  },
-  {
-   "title": "ישראל כ\"ץ מזהיר את איזנקוט: נסיגה בסוריה תסכן את תושבי הצפון",
-   "link": "https://www.inn.co.il/flashes/1146081",
-   "summary": "<p>שר הביטחון לשעבר, ח\"כ ישראל כ\"ץ, הזהיר מפני נסיגת כוחות צה\"ל מכתר החרמון ומאזור הביטחון בסוריה. לדבריו, הנוכחות הישראלית מעניקה עומק ביטחוני והגנה ליישובי הגולן והגליל מול כוחות ג'יהאדיסטיים ומשמשת מנוף להשגת הסכם שלום עתידי, תוך שמירה על נכסים אסטרטגיים בידי ישראל.</p><p>\"אני רואה את התדרוכים ומזהיר: כל הסכמה של ממשלת איזנקוט להתקפל ולסגת לקווי 1974, בכסות של 'הסדר ביטחוני' - בניגוד למדיניות ה",
-   "source": "ערוץ 7",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T06:49:28+00:00"
-  },
-  {
-   "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567620#utm_source=RSS",
-   "summary": "ת\"א תגיב הבוקר לפרסום מדד המחירים לצרכן והירידות אתמול בוול סטריט • המניות הדואליות: טאואר ונייס ירדו בכ-2%, נובה תאזן מעט • הבוקר בעולם: מגמה מעורבת באסיה ועליות בחוזים בוול סטריט • הדולר ממשיך להתחזק מול השקל, 3.39 שקלים ושיא של כ-15 חודשים • מניית אנבידיה איבדה בתוך 50 ימים 50% מהשווי שלה • ג'יי.פי מורגן וג'פריס חותכים את יעדי ה-S&P 500 ל-2027: \"המדיניות של וורש מעיבה על התחזית\"",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T06:15:00+00:00"
-  },
-  {
-   "title": "בריחת המוחות בהייטק: יותר מרבע מהיזמים עזבו לחו\"ל | המספרים נחשפים",
-   "link": "https://www.israelhayom.co.il/tech/tech-news/article/22067939",
-   "summary": "מחקר חדש של רשות החדשנות חושף זינוק של 58% בשיעור יזמי ההייטק שעברו לחו\"ל בתוך שנתיים: ב-71% מהחברות שכל מייסדיהן עזבו אין ולו עובד אחד בישראל, ורובם ממשיכים להקים שם גם את החברות הבאות • הנתון המפתיע: הסיכוי לאקזיט דווקא נמוך יותר",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T03:01:00+00:00"
-  },
-  {
-   "title": "רה\"מ איזנקוט גינה את האלימות בהפגנה בירושלים: \"אירועים גזעניים - חציית קן אדום\"",
-   "link": "https://www.walla.co.il/news/israel/383966245",
-   "summary": "ראש הממשלה, גדי איזנקוט, גינה הבוקר (רביעי) את אירועי האלימות כלפי אזרחים ערבים במהלך הפגנת הימין נגד הממשלה אמש בירושלים. \"האירועים הקשים והגזעניים אמש בירושלים, הם חציית קו אדום שאין לו מקום בחברה הישראלית\", מסר ראש הממשלה. איזנקוט הוסיף, כי \"זוהי תוצאה ישירה של רעל ההסתה, השיסוי והפילוג העמוק שהשתרשו בשנים האחרונות - ואנחנו נחושים לעקור את הנגע הזה מן השורש\".",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T06:26:14+00:00"
-  },
-  {
-   "title": "5 Takeaways From the G20 Summit",
-   "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-   "summary": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T02:13:49+00:00"
-  },
-  {
-   "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-   "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-   "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T04:54:22+00:00"
-  },
-  {
-   "title": "הקמפיין הקטארי של מקורבי נתניהו היה נרחב משפורסם, וקידם נורמליזציה עם ישראל",
-   "link": "https://www.haaretz.co.il/news/security/2026-12-16/ty-article/.premium/000001a2-02ae-d381-ade7-6bef88260000",
-   "summary": "ניתוח מקיף חושף כי קמפיין הרשת שהגו אוריך ואיינהורן כלל מאות אווטארים ואתרים מזויפים, ונמשך עד 2025 ■ מייסדי קויוס מודים בפעם הראשונה במעורבותם בקמפיין לקראת המונדיאל בקטאר",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T04:00:29+00:00"
-  },
-  {
-   "title": "הבוקר בתל אביב: גלובס פותח לראשונה את המסחר בבורסה",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567329#utm_source=RSS",
-   "summary": "כנס ההשקעות \"מנצחים על העתיד הפיננסי\", שמתקיים זו השנה השלישית, עוסק בכוחות הכלכליים, הטכנולוגיים והגאו-פוליטיים המעצבים מחדש את עולם ההשקעות, בהשתתפות בכירי שוק ההון • במהלך הכנס ייחשפו ממצאי סקר הפיננסים הגדול, שיציג תמונת מצב על הרגלי הצריכה הפיננסית בישראל • בשעה 10:00 יפתחו משתתפי הכנס והנהלת גלובס את המסחר בבורסה",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T03:56:00+00:00"
-  },
-  {
-   "title": "Gemini’s computer use is now free on Mac",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-15T21:45:14+00:00"
-  },
-  {
-   "title": "סוף האינסטינקט? דברו עם הסוכן שלי",
-   "link": "https://www.ynet.co.il/digital/article/uc28czi7f",
-   "summary": "עבור אלפי המשתמשים בישראל שכבר התמכרו לסוכן ה–AI אינסטינקט שמנהל להם דרך הווטסאפ כל צעד בחיי היומיום — ההודעה שקיבלו על הניתוק שלו הייתה סוג של הלם • עכשיו הם מספרים למה הם כבר לא יכולים לחזור אחורה ולהזמין תור לרופא מומחה או כרטיס טיסה לחו\"ל בעצמם והאם הם מתכוונים להישאר נאמנים לאינסטינקט שלהם או לחפש סוכן חדש",
+   "title": "ישראל נגד מטא: צו מניעה להגנה על סוכני ה-AI בוואטסאפ",
+   "link": "https://www.ynet.co.il/digital/technews/article/sk0rytjz7l",
+   "summary": "בעקבות פניית רשות התחרות, בית הדין אסר על מטא ו-וואטסאפ להטיל מגבלות נוספות על פעילותם של סוכני בינה מלאכותית בישראל. ההחלטה התקבלה על רקע חסימתו של אינסטינקט, אך חלה על כלל הסוכנים הפועלים באפליקציה. האם הצו יחייב את מטא גם לבטל מגבלות שכבר הוטלו?",
    "source": "Ynet טכנולוגיה",
    "lang": "he",
    "topic": "tech",
    "rtl": true,
-   "published": "2026-12-16T04:47:00+00:00"
+   "published": "2026-12-16T07:42:51+00:00"
   },
   {
-   "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-   "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-   "summary": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
+   "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+   "summary": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
    "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T04:21:37+00:00"
+   "published": "2026-12-16T10:50:06+00:00"
   },
   {
-   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-   "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-   "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T04:49:01+00:00"
-  },
-  {
-   "title": "Hungary and Slovakia block Ukraine, Moldova EU membership bids in last-minute standoff",
-   "link": "https://www.foxnews.com/world/hungary-slovakia-block-ukraine-moldova-eu-membership-bids-last-minute-standoff",
-   "summary": "Hungary and Slovakia blocked Ukraine and Moldova's European Union accession bids, stalling final negotiating clusters. EU experts reconvene Thursday.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T01:53:29+00:00"
-  },
-  {
-   "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of ‘failed nation’",
-   "link": "https://www.foxnews.com/world/colombia-expels-cuban-nicaraguan-diplomats-deadline-trump-warns-failed-nation",
-   "summary": "Colombian President Abelardo de la Espriella cut ties with Cuba and Nicaragua, giving diplomats 24 hours to leave as he denounces \"tyrants\".",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T00:11:30+00:00"
-  },
-  {
-   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-   "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-   "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-15T23:33:33+00:00"
-  },
-  {
-   "title": "Government to propose £150 fee on all households to fund BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-   "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-16T05:59:53+00:00"
+   "published": "2026-12-16T09:11:30+00:00"
   },
   {
-   "title": "The key questions Lutnick could face over Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-16T05:55:59+00:00"
-  },
-  {
-   "title": "זינוק מדאיג: יותר מרבע מיזמי ההייטק שהקימו חברה בישראל עברו לחו\"ל",
-   "link": "https://www.ynet.co.il/economy/article/rkwjgcceql",
-   "summary": "מחקר של רשות החדשנות מצא עלייה של 58% בשנת 2024 לעומת 2022. בחברות שכל יזמיהן עזבו, רק 9% מהעובדים מועסקים בישראל, ו-71% מהן לא מעסיקות כלל עובדים בארץ",
+   "title": "אחרי ACE וביתילי: איש העסקים החרדי שרוכש את כפר השעשועים ועידן 2000",
+   "link": "https://www.ynet.co.il/economy/article/rjehra1w7x",
+   "summary": "הקבוצה של רונן גנון רוכשת ב-100 מיליון שקל את שתי הרשתות הגדולות בישראל בענף הצעצועים, המונות יחד 96 סניפים עם מחזור מכירות של כ-500 מיליון שקל בשנה. זאת לאחר שהשלים את רכישת השליטה בקבוצת מולטי ריטייל המחזיקה ב-ACE, אוטודיפו, ביתילי ואורבן",
    "source": "Ynet כלכלה",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2026-12-16T05:06:57+00:00"
+   "published": "2026-12-16T08:33:59+00:00"
   }
  ]
 }
