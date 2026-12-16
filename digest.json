@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T14:42:26.589186+00:00",
- "generated_display": "Wednesday, 16 December 2026 · 16:42",
+ "generated_at": "2026-12-16T21:57:55.466563+00:00",
+ "generated_display": "Wednesday, 16 December 2026 · 23:57",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,114 +23,94 @@
  },
  "stories": [
   {
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-   "source": "The Verge",
+   "title": "After deadly strike on UN force, Israel fears Trump will push to wind down Syria front",
+   "link": "https://www.jpost.com/israel-news/article-918455",
+   "summary": "After an errant IDF shell hit a UN facility near Mount Hermon on Wednesday, Jerusalem is watching whether Washington sticks to calls for calm or presses for a security deal with Damascus.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-16T20:37:08+00:00"
+  },
+  {
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-16T13:13:06+00:00"
+   "published": "2026-12-16T19:13:34+00:00"
   },
   {
-   "title": "כך נערכים בבתי ההשקעות בישראל להמשך הטלטלות בשוק",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567640#utm_source=RSS",
-   "summary": "אחרי נובמבר \"החלש מאז 2008\", שחתך 0.8% מהמסלולים הכלליים בגמל ו–2.8% מהמנייתיים, בבתי ההשקעות מעריכים כי הקמת הממשלה תתמוך בבורסה בת\"א • מנגד, מדיניות הריבית בארה\"ב והספקות סביב ה–AI צפויים להמשיך לטלטל את וול סטריט • ומי בלטו בחודש שעבר",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T13:20:00+00:00"
+   "title": "Finance minister, Eisenkot meet UAE ambassador, pledge to revive joint Mideast economic initiatives",
+   "link": "https://www.jpost.com/israel-news/article-918452",
+   "summary": "\"We will get regional projects between Israel and our partners in the Middle East unstuck,\" Ben-Horin told UAE Ambassador to Israel Mohamed Al Khaja during a meeting in Jerusalem.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-16T19:54:44+00:00"
   },
   {
-   "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
-   "link": "https://www.ynet.co.il/news/article/bkkxjgezqx",
-   "summary": "שגריר אוקראינה בישראל ייבגן קורניצ'וק מסכם בריאיון מיוחד ל-ynet שלושה עשורים וחצי של קשרים דיפלומטיים - מהאכזבה מהסיוע הביטחוני וסיכול ביקור זלנסקי בעקבות הדלפות, ועד העברת רחפן סילוני לצה\"ל וידע ביירוט כטב\"מים וטילים. על הציפייה מאיזנקוט: \"מקווה שנוכל לשדרג את היחסים הביטחוניים\"",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-16T18:00:00+00:00"
+  },
+  {
+   "title": "ה\"דף החדש\" עם אירופה - והחיבוק מהאמירויות: איזנקוט יבקר באבו דאבי?",
+   "link": "https://www.ynet.co.il/news/article/syrktvgzxe",
+   "summary": "במהלך קמפיין הבחירות, באמירויות נמנעו מלהתערב בפוליטיקה הישראלית. עם הקמת הממשלה, באבו דאבי נחושים לעבוד ביחד - השגריר נועד עם איזנקוט, לפיד ושרת האוצר: \"קידום אינטרסים משותפים\". הערכה: לפיד יגיע לביקור, ואין לשלול גם נסיעה של רה\"מ. וגם: הסיקור החיובי באירופה סביב ביקור שרת החוץ קאלאס",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-16T12:50:22+00:00"
+   "published": "2026-12-16T17:28:43+00:00"
   },
   {
-   "title": "Israeli court bars Meta, WhatsApp from imposing further restrictions on AI agents",
-   "link": "https://www.jpost.com/israel-news/article-918405",
-   "summary": "The injunction followed an urgent petition filed by the Israel Competition Authority against the two companies and Facebook Israel.",
-   "source": "Jerusalem Post",
-   "lang": "en",
+   "title": "הפגז סטה 1.3 ק\"מ, 4 נפאלים נהרגו בחרמון הסורי: התקרית החריגה, והחשש מלחץ אמריקני לנסיגה",
+   "link": "https://www.ynet.co.il/news/article/rylwnhebqe",
+   "summary": "ירו ל\"הפגנת נוכחות ושיבוש תוכניות\" - ופגעו במוצב האו\"ם: בצה\"ל בודקים מה הוביל לסטיית הפגז שירו תותחנים במילואים, הרמטכ\"ל הורה על הקמת ועדת חקירה. 4 פצועים פונו לישראל, בהם שתי נשים. מזכ\"ל האו\"ם לא גינה את ישראל, שליח ארה\"ב שיבח את תגובת דמשק - אך בירושלים חוששים שיגבר הלחץ לנסיגה",
+   "source": "Ynet חדשות",
+   "lang": "he",
    "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-16T12:07:45+00:00"
+   "rtl": true,
+   "published": "2026-12-16T17:21:40+00:00"
   },
   {
-   "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
-   "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+   "title": "מחכים יותר משנה לטיפול: הרפורמה שמדאיגה את קלינאי התקשורת",
+   "link": "https://www.walla.co.il/news/israel/383966400",
+   "summary": "האגודה הישראלית של קלינאי התקשורת דורשת משר הבריאות החדש, איתן גינזבורג, להקפיא את הפעימה השלישית ברפורמת התפתחות הילד, שנכנסת כבר ב-1 בינואר. באגודה מזהירים כי ביטול ההחזרים עבור מטופלים חדשים מתקדם בלי שנבנתה במערכת הציבורית חלופה מספקת לילדים הזקוקים לאבחון ולטיפול, ובהם ילדים על הרצף האוטיסטי וילדים עם הפרעות התפתחות סומטיות עד גיל שש.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T19:38:45+00:00"
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T14:21:56+00:00"
+   "published": "2026-12-16T20:46:34+00:00"
   },
   {
-   "title": "IDF introduces new medical profile, expanding combat support roles amid soldier shortage",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918389",
-   "summary": "Draftees with a profile of 70 might serve in air defense, including as guards, in the navy, in artillery units, in air force logistical units, and other combat support roles.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-16T10:14:03+00:00"
-  },
-  {
-   "title": "בית הדין הוציא צו ארעי - פייסבוק ישראל מתעלמים ולא מקיימים אותו",
-   "link": "https://www.israelhayom.co.il/business/article/22080485",
-   "summary": "בית הדין לתחרות הוציא צו ארעי שמונע מפייסבוק לחסום סוכני AI חיצוניים מלעבוד באפליקציית וואטסאפ • עד כה הצו לא קוים והחסימה עדיין פעילה • פייסבוק ישראל: \"לא היתה לבית הדין סיבה להתערב\"",
+   "title": "בכיר חמאס מודה: איראן ממשיכה לממן את ארגון הטרור",
+   "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22083189",
+   "summary": "באסם נעים אמר בריאיון לערוץ הסעודי \"אל-ערביה\" כי הארגון שואף להדק את קשריו האסטרטגיים עם טהרן • הוא התנה את מסירת הנשק במילוי התחייבויותיה של ישראל במסגרת תוכנית טראמפ, והבהיר כי חמאס מתכוון להתמודד בבחירות ברשות הפלסטינית",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-16T13:49:03+00:00"
-  },
-  {
-   "title": "עוד לפני השריפה במגדל העיר: מסמך הכנסת חשף את הכשלים במערך הכיבוי בישראל",
-   "link": "https://www.walla.co.il/news/israel/383966310",
-   "summary": "השריפה שפרצה במגדל העיר בירושלים וכמעט הסתיימה באסון כבד, הציפה מחדש את סימני השאלה סביב תקינותן של מערכות כיבוי האש במבנים רבי-קומות. אלא שעיון במסמך של מרכז המחקר והמידע של הכנסת, שנכתב כבר ביוני 2022 לבקשת חברת הכנסת לשעבר רות וסרמן לנדה , מגלה כי ברשות הארצית לכבאות והצלה התריעו כבר לפני יותר מארבע שנים מפני דפוס קבוע של ליקויים מסכני חיים בהתקנת מערכות כיבוי אש בבניינים חדשים.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T12:00:14+00:00"
-  },
-  {
-   "title": "מי משקר \"בשם גדולי התורה\"? מאחורי המרד של פרוש ושטארק",
-   "link": "https://www.israelhayom.co.il/news/politics/article/22080084",
-   "summary": "המאבק הייצרי בחדרים הסגורים של יהדות התורה יצא לאור בפנים גלויות לאחר סירובם של שני ח\"כ לתמוך בהקמת הממשלה • לראשונה מאז 1992 מדברים על אפשרות של פיצול כבר בבחירות המקומיות, ופיתרון לא נראה באופק • מאחורי הקלעים של אחד המאבקים הגדולים בפוליטיקה הישראלית",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T13:28:59+00:00"
-  },
-  {
-   "title": "הקרב על יהדות התורה: האיום שהועבר לפרוש ולשטארק, הפתרון שנשקל - וההכחשה",
-   "link": "https://www.walla.co.il/news/israel/383966315",
-   "summary": "אנשי ראש הממשלה גדי איזנקוט העבירו מסרים לאנשיהם של חברי הכנסת מאיר פרוש ואליקים שטארק, שלפיהם אם השניים לא יצטרפו לקואליציה - היא עלולה שלא לעמוד בהתחייבויות שניתנו ליהדות התורה במסגרת ההסכם הקואליציוני, שנחתם עם מפלגה בת שבעה מנדטים. כך לפי גורמים המעורים בפרטים.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T13:17:32+00:00"
-  },
-  {
-   "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-   "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-   "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T14:33:42+00:00"
+   "published": "2026-12-16T19:07:03+00:00"
   },
   {
    "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
@@ -140,57 +120,147 @@
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T14:13:20+00:00"
+   "published": "2026-12-16T20:51:12+00:00"
   },
   {
-   "title": "השגרירה היא רק ההתחלה: \"ירח הדבש\" של ישראל ומרוקו - והאינטרסים שמאחוריו",
-   "link": "https://www.ynet.co.il/news/article/hyb9oik11xl",
-   "summary": "6 שנים אחרי חידוש היחסים, הקשרים בין י-ם לרבאט מקבלים תנופה מחודשת: המלך מוחמד השישי בירך בחום על השבעת איזנקוט, הטיסות הישירות למרקש מתחדשות, הסחר בין המדינות מזנק - ושיתוף הפעולה הביטחוני מתהדק. ברקע: היריבות עם אלג'יריה, המאבק על סהרה המערבית והשאיפה להחיות פסגה אזורית. אלא שבזמן שהארמון מתקרב לישראל, רוב מוחלט מתושבי מרוקו כלל לא מכיר בה",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T07:50:41+00:00"
-  },
-  {
-   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T12:15:53+00:00"
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-   "source": "BBC World",
+   "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+   "summary": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+   "source": "NY Times World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T10:02:36+00:00"
+   "published": "2026-12-16T20:51:08+00:00"
   },
   {
-   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
    "source": "The Verge",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-16T13:00:00+00:00"
+   "published": "2026-12-16T16:33:19+00:00"
   },
   {
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-   "source": "TechCrunch",
+   "title": "\"טרור יהודי בתוך ישראל\": בממשלה תוקפים - ומאשימים את נתניהו בגל האלימות",
+   "link": "https://www.israelhayom.co.il/news/local/article/22084075",
+   "summary": "שר התרבות גלעד קריב קרא לאיזנקוט לגבש צעדי אכיפה, ענישה והרתעה בעקבות תקיפות הנהגים הערבים • השר לביטחון הפנים יאיר גולן הבהיר למפכ\"ל: מדיניות הממשלה היא אפס סובלנות לגזענות ולאלימות • שרת התחבורה קרן טרנר התחייבה לפעול לחיזוק ההגנה על נהגי התחבורה הציבורית",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T21:27:37+00:00"
+  },
+  {
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-16T21:48:51+00:00"
+  },
+  {
+   "title": "ארבעה חיילים של האו\"ם נהרגו ועוד כמה נפצעו מירי ארטילרי של צה\"ל בסוריה",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000",
+   "summary": "צה\"ל הודיע כי פגז סטה מהמטרה ופגע במוצב של האו\"ם. בתקרית נפצעו כעשרה חיילים. מתחקיר ראשוני עולה שהירי בוצע במסגרת \"הפגנת נוכחות\" – ולא כוון ליעד מסוים. סוריה: ישראל מערערת את יציבות האזור",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-16T14:35:44+00:00"
+  },
+  {
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T21:50:42+00:00"
+  },
+  {
+   "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+   "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+   "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
+   "source": "The Verge",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-16T14:00:00+00:00"
+   "published": "2026-12-16T20:21:56+00:00"
+  },
+  {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-16T19:05:16+00:00"
+  },
+  {
+   "title": "4 חיילים זרים מהגדוד הנפאלי נהרגו מפגיעת פגז צה\"ל במתקן או\"ם בסוריה",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567687#utm_source=RSS",
+   "summary": "צה\"ל אישר שפגז ארטילרי פגע בשוגג במתקן, הציע סיוע רפואי ובפינוי והודיע כי יתחקר את התקרית • לאחר בקשתה מההמשלה להפשיר מיליארד דולר לטובת שיקום עזה, מועצת השלום בתגובה להודעת הליכוד: \"התוכנית והמתווה הוסכמו ע\"י ישראל בהנהגת נתניהו\". עוד צוין כי \"פירוק מלא של חמאס מנשקו הוא דרישה יסודית של התוכנית\" • עדכונים שוטפים",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-16T20:46:00+00:00"
+  },
+  {
+   "title": "הנשק החדש של גוגל במלחמת ה־AI: המיילים והמסמכים של מיליארדי משתמשים",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567838#utm_source=RSS",
+   "summary": "גוגל משנה את תנאי השימוש בשירותים שלה ותגביל את יכולתם של סוכני בינה מלאכותית חיצוניים לשמור מידע שהפיקו מהמיילים, מהמסמכים ומהיומנים של המשתמשים • בהמשך תחל החברה לגבות תשלום גם על גישה בהיקף נרחב למידע • המהלך עלול לייקר את פעילותן של OpenAI ואנתרופיק ולהעניק לג'מיני יתרון תחרותי משמעותי",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-16T16:08:00+00:00"
+  },
+  {
+   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+   "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+   "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-16T19:46:55+00:00"
+  },
+  {
+   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-16T18:47:34+00:00"
+  },
+  {
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+   "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T20:08:52+00:00"
+  },
+  {
+   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+   "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-16T16:15:23+00:00"
   },
   {
    "title": "סוף עידן העכבר והמקלדת? החידוש של ChatGPT מסעיר את הרשת",
@@ -203,84 +273,14 @@
    "published": "2026-12-16T09:13:25+00:00"
   },
   {
-   "title": "הדולר מזנק לשיא של 15 חודשים מול השקל. אלו הסיבות",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567703#utm_source=RSS",
-   "summary": "הדולר מתחזק מול השקל ומתקרב לרף 3.4 שקלים, על רקע מגמה עולמית של התחזקותו והתרחבות פערי הריבית בין ישראל לארה\"ב • היחלשות המטבע המקומי מושפעת גם מעלויות גידור גבוהות, מפעילות המשקיעים המוסדיים ומחוסר הוודאות סביב המדיניות הכלכלית ותקציב המדינה • כלכלנים מעריכים כי המשך המגמה תלוי בהתפתחויות הפיסקליות והגאו-פוליטיות",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T08:31:00+00:00"
-  },
-  {
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-16T12:01:59+00:00"
-  },
-  {
-   "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-   "link": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
-   "summary": "Iran's oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T14:15:48+00:00"
-  },
-  {
-   "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-   "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-   "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T06:45:18+00:00"
-  },
-  {
-   "title": "ישראל נגד מטא: צו מניעה להגנה על סוכני ה-AI בוואטסאפ",
-   "link": "https://www.ynet.co.il/digital/technews/article/sk0rytjz7l",
-   "summary": "בעקבות פניית רשות התחרות, בית הדין אסר על מטא ו-וואטסאפ להטיל מגבלות נוספות על פעילותם של סוכני בינה מלאכותית בישראל. ההחלטה התקבלה על רקע חסימתו של אינסטינקט, אך חלה על כלל הסוכנים הפועלים באפליקציה. האם הצו יחייב את מטא גם לבטל מגבלות שכבר הוטלו?",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-16T07:42:51+00:00"
-  },
-  {
-   "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
-   "link": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
-   "summary": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T10:50:06+00:00"
-  },
-  {
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-16T09:11:30+00:00"
-  },
-  {
-   "title": "אחרי ACE וביתילי: איש העסקים החרדי שרוכש את כפר השעשועים ועידן 2000",
-   "link": "https://www.ynet.co.il/economy/article/rjehra1w7x",
-   "summary": "הקבוצה של רונן גנון רוכשת ב-100 מיליון שקל את שתי הרשתות הגדולות בישראל בענף הצעצועים, המונות יחד 96 סניפים עם מחזור מכירות של כ-500 מיליון שקל בשנה. זאת לאחר שהשלים את רכישת השליטה בקבוצת מולטי ריטייל המחזיקה ב-ACE, אוטודיפו, ביתילי ואורבן",
+   "title": "הממשלה החליטה לבטל קיצוץ של 300 מיליון שקל מתקציבי שיקום העוטף והצפון",
+   "link": "https://www.ynet.co.il/economy/article/hjcninewql",
+   "summary": "ממשלת איזנקוט הופכת את ההחלטה מהחודש שעבר: בתום דיון משותף של רוה\"מ, שרת האוצר ושרת ההתיישבות ומנהלות תקומה ותנופה, הוחלט לבטל לאלתר את הגריעה מתקציבי שיקום העוטף והצפון. המשמעות: יישמרו במלואם תקציבי החינוך, הבריאות, הדיור וההשכלה הגבוהה",
    "source": "Ynet כלכלה",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2026-12-16T08:33:59+00:00"
+   "published": "2026-12-16T16:10:16+00:00"
   }
  ]
 }
