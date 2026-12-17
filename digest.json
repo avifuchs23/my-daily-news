@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T21:57:55.466563+00:00",
- "generated_display": "Wednesday, 16 December 2026 · 23:57",
+ "generated_at": "2026-12-17T10:15:52.586888+00:00",
+ "generated_display": "Thursday, 17 December 2026 · 12:15",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,114 +23,254 @@
  },
  "stories": [
   {
-   "title": "After deadly strike on UN force, Israel fears Trump will push to wind down Syria front",
-   "link": "https://www.jpost.com/israel-news/article-918455",
-   "summary": "After an errant IDF shell hit a UN facility near Mount Hermon on Wednesday, Jerusalem is watching whether Washington sticks to calls for calm or presses for a security deal with Damascus.",
+   "title": "Israel eases defense export licenses to Ukraine",
+   "link": "https://www.jpost.com/defense-and-tech/article-918497",
+   "summary": "Israel is approving more defense exports to Ukraine, mainly counter-drone systems, opening new opportunities for Israeli firms across European market.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-16T20:37:08+00:00"
+   "published": "2026-12-17T09:04:45+00:00"
   },
   {
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T19:13:34+00:00"
-  },
-  {
-   "title": "Finance minister, Eisenkot meet UAE ambassador, pledge to revive joint Mideast economic initiatives",
-   "link": "https://www.jpost.com/israel-news/article-918452",
-   "summary": "\"We will get regional projects between Israel and our partners in the Middle East unstuck,\" Ben-Horin told UAE Ambassador to Israel Mohamed Al Khaja during a meeting in Jerusalem.",
+   "title": "Hezbollah ordered to pay NIS 115 million to wounded Majdal Shams attack victims",
+   "link": "https://www.jpost.com/israel-news/article-918495",
+   "summary": "The Jerusalem District Court awarded NIS 5 million to each of the 23 victims who sustained permanent disabilities, including 19 minors.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-16T19:54:44+00:00"
+   "published": "2026-12-17T08:57:11+00:00"
   },
   {
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "title": "תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון",
+   "link": "https://www.ynet.co.il/news/article/hksbvw11117l",
+   "summary": "4 שנים אחרי שלא עברה את אחוז החסימה, השרה לשעבר חוזרת למוקד קבלת ההחלטות - הפעם בתפקיד מקצועי. הפער התקציבי של 25 מיליארד שקל, שיקום צה\"ל אחרי 3 שנות מלחמה, גיוס החרדים, הסיוע האמריקני, משבר אנשי הקבע - והיערכות להתלקחות מחודשת מול איראן: אלה המבחנים של המנכ\"לית המיועדת",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T09:22:02+00:00"
+  },
+  {
+   "title": "פורעים הציתו מסגד, שרפו משאית - וריססו כתובות בכפר הפלסטיני. צה\"ל: \"פוגעים בישראל\"",
+   "link": "https://www.ynet.co.il/news/article/hyxqobb117l",
+   "summary": "פורעים יהודים פגעו בכפר כור שבין שכם לטול כרם, וריססו כתובות גרפיטי שבהן נכתב \"נקמה\", ו\"רבנים התרתם את דמה של ארץ ישראל\". בכפר טייבה רוססה הכתובת \"ד\"ש מהטרור היהודי\". המשטרה: עצרנו \"10 חשודים צעירים\" בהצתת בית של פלסטיני בדרום הר חברון. הגינוי של צה\"ל לפרעות - והפגישה שזימן השר גולן",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T07:04:49+00:00"
+  },
+  {
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-16T18:00:00+00:00"
+   "published": "2026-12-17T04:53:24+00:00"
   },
   {
-   "title": "ה\"דף החדש\" עם אירופה - והחיבוק מהאמירויות: איזנקוט יבקר באבו דאבי?",
-   "link": "https://www.ynet.co.il/news/article/syrktvgzxe",
-   "summary": "במהלך קמפיין הבחירות, באמירויות נמנעו מלהתערב בפוליטיקה הישראלית. עם הקמת הממשלה, באבו דאבי נחושים לעבוד ביחד - השגריר נועד עם איזנקוט, לפיד ושרת האוצר: \"קידום אינטרסים משותפים\". הערכה: לפיד יגיע לביקור, ואין לשלול גם נסיעה של רה\"מ. וגם: הסיקור החיובי באירופה סביב ביקור שרת החוץ קאלאס",
-   "source": "Ynet חדשות",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-17T00:21:58+00:00"
+  },
+  {
+   "title": "הענף שכיכב הכי הרבה על שלטי חוצות בישראל ב-2026: נדל\"ן",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567614#utm_source=RSS",
+   "summary": "למרות הקשיים במכירת דירות חדשות, ענף הנדל\"ן הוביל השנה את הפרסום בשלטי החוצות, לפי נתוני שתיים מחברות השילוט בישראל • גם שנת הבחירות נתנה את אותותיה, כשהמפלגות והפוליטיקאים היו אחראים לכ-8% ממכירות מגה מדיה • וכמה עולה לפרסם על שלט בודד בנתיבי איילון? כ-300 אלף שקל לשבוע",
+   "source": "גלובס",
    "lang": "he",
-   "topic": "israel",
+   "topic": "business",
    "rtl": true,
-   "published": "2026-12-16T17:28:43+00:00"
+   "published": "2026-12-17T09:22:00+00:00"
   },
   {
-   "title": "הפגז סטה 1.3 ק\"מ, 4 נפאלים נהרגו בחרמון הסורי: התקרית החריגה, והחשש מלחץ אמריקני לנסיגה",
-   "link": "https://www.ynet.co.il/news/article/rylwnhebqe",
-   "summary": "ירו ל\"הפגנת נוכחות ושיבוש תוכניות\" - ופגעו במוצב האו\"ם: בצה\"ל בודקים מה הוביל לסטיית הפגז שירו תותחנים במילואים, הרמטכ\"ל הורה על הקמת ועדת חקירה. 4 פצועים פונו לישראל, בהם שתי נשים. מזכ\"ל האו\"ם לא גינה את ישראל, שליח ארה\"ב שיבח את תגובת דמשק - אך בירושלים חוששים שיגבר הלחץ לנסיגה",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T17:21:40+00:00"
-  },
-  {
-   "title": "מחכים יותר משנה לטיפול: הרפורמה שמדאיגה את קלינאי התקשורת",
-   "link": "https://www.walla.co.il/news/israel/383966400",
-   "summary": "האגודה הישראלית של קלינאי התקשורת דורשת משר הבריאות החדש, איתן גינזבורג, להקפיא את הפעימה השלישית ברפורמת התפתחות הילד, שנכנסת כבר ב-1 בינואר. באגודה מזהירים כי ביטול ההחזרים עבור מטופלים חדשים מתקדם בלי שנבנתה במערכת הציבורית חלופה מספקת לילדים הזקוקים לאבחון ולטיפול, ובהם ילדים על הרצף האוטיסטי וילדים עם הפרעות התפתחות סומטיות עד גיל שש.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T19:38:45+00:00"
-  },
-  {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+   "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+   "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T20:46:34+00:00"
+   "published": "2026-12-17T07:58:48+00:00"
   },
   {
-   "title": "בכיר חמאס מודה: איראן ממשיכה לממן את ארגון הטרור",
-   "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22083189",
-   "summary": "באסם נעים אמר בריאיון לערוץ הסעודי \"אל-ערביה\" כי הארגון שואף להדק את קשריו האסטרטגיים עם טהרן • הוא התנה את מסירת הנשק במילוי התחייבויותיה של ישראל במסגרת תוכנית טראמפ, והבהיר כי חמאס מתכוון להתמודד בבחירות ברשות הפלסטינית",
+   "title": "דובר צה\"ל: קצין נפצע באורח בינוני מפגיעה בשוגג של רכב פלסטיני בעקבות התפרעות אזרחים ישראלים",
+   "link": "https://www.maariv.co.il/breaking-news/article-1399624",
+   "summary": "",
+   "source": "מעריב",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T08:49:42+00:00"
+  },
+  {
+   "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
+   "link": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
+   "summary": "Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T10:04:18+00:00"
+  },
+  {
+   "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "summary": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T09:59:35+00:00"
+  },
+  {
+   "title": "עליות בתל אביב בהובלת מדדי הביטחוניות והטכנולוגיה; אנלייט קופצת",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567820#utm_source=RSS",
+   "summary": "מדד ת\"א 35 עולה בכ-1% • מניות השבבים הדואליות מתחזקות בעקבות הזינוק שנרשם אמש בסקטור בוול סטריט • אנלייט מטפסת אחרי שהודיעה שתרכוש חברה בגרמניה תמורת כ-370 מיליון אירו • החוזים העתידיים בניו יורק ירוקים • הדולר נחלש קלות מול השקל • בעולם מצפים להעלאות ריבית בבריטניה ובגוש האירו • מחירי הנפט מטפסים • ענקית השבבים מיקרון תפרסם את תוצאותיה היום",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-17T09:31:00+00:00"
+  },
+  {
+   "title": "ארה\"ב מזהירה: איראן עומדת מאחורי המהומות | זה המסר מישראל ללבנון",
+   "link": "https://www.israelhayom.co.il/news/defense/article/22085789",
+   "summary": "דיפלומט אמריקני טען כי טהרן מנהלת ומממנת את המהומות במטרה להשיב לחיזבאללה את השליטה בלבנון • ממשלת ישראל ביקשה מוושינגטון להעביר מסר לביירות: ישראל עוקבת אחר פעילות הארגון ויודעת מי עומד מאחורי פעולות החבלה",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-16T19:07:03+00:00"
+   "published": "2026-12-17T09:44:23+00:00"
   },
   {
-   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-   "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-   "source": "NY Times World",
+   "title": "כבר בוואטסאפ שלכם: כל מה ש-Muse של מטא יודע לעשות | המדריך המלא",
+   "link": "https://www.israelhayom.co.il/tech/how-to/article/22085735",
+   "summary": "מחשבים אישיים בענן, דפדפן חי שמבצע רכישות, חיבור לשירותים ישראליים ושינוי דרמטי שמתבשל בתוך וואטסאפ • מדריך מקיף לכל היכולות, המחירים, המגבלות והגדרות הפרטיות של Muse, סוכן הבינה המלאכותית החדש של מטא שנחת בישראל",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T09:41:46+00:00"
+  },
+  {
+   "title": "דו\"ח: ישראל כולאת עיתונאים בלי משפט יותר מכל מדינה אחרת",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
+   "summary": "מרבית העיתונאים הכלואים בישראל הם פלסטינים מהגדה המערבית וממזרח ירושלים, ומקצתם מעזה. לפי \"הוועד להגנה על עיתונאים\", סין המדינה היחידה שכלאה יותר עיתונאים השנה. צה\"ל: מעצר מנהלי הוא מפלט אחרון",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T04:00:21+00:00"
+  },
+  {
+   "title": "Nigeria hit by nationwide blackout after power grid collapse",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+   "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T20:51:12+00:00"
+   "published": "2026-12-17T09:33:39+00:00"
   },
   {
-   "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-   "summary": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-   "source": "NY Times World",
+   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "summary": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+   "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-16T20:51:08+00:00"
+   "published": "2026-12-17T08:35:06+00:00"
+  },
+  {
+   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+   "link": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T02:39:07+00:00"
+  },
+  {
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-17T10:00:25+00:00"
+  },
+  {
+   "title": "העוזר האישי החדש שלכם בוואטסאפ: מטא משיקה את מיוז בישראל",
+   "link": "https://www.ynet.co.il/digital/technews/article/s1pnmwwbxg",
+   "summary": "יום לאחר שבית הדין לתחרות אסר על מטא להטיל מגבלות נוספות על סוכני AI מתחרים בוואטסאפ, החברה משיקה בישראל את Muse, סוכן אישי שמסוגל להזמין חופשות, לבצע קניות ואפילו לנהל משא ומתן בשמכם. בין השותפות המקומיות: סופר-פארם, יד2 ופנגו. איך זה עובד וכמה זה יעלה? | כל הפרטים",
+   "source": "Ynet טכנולוגיה",
+   "lang": "he",
+   "topic": "tech",
+   "rtl": true,
+   "published": "2026-12-17T06:46:11+00:00"
+  },
+  {
+   "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+   "summary": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T09:20:46+00:00"
+  },
+  {
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-17T03:28:01+00:00"
+  },
+  {
+   "title": "גוגל נכנעה: תשלם מיליארד דולר ותאפשר לתלמידים להשתמש בחיפוש בלי AI",
+   "link": "https://www.ynet.co.il/digital/technews/article/hkcnhzzb7e",
+   "summary": "אחרי שאיימה, גוגל חוזרת בה. במסגרת הסדר עם הרשויות בארה\"ב תאפשר החברה גם להורים לחסום את כלי ה-AI בחיפוש, ללא תשלום נוסף. מסמכי התביעה חושפים כיצד הפעילה גוגל את ג'מיני בחשבונות של ילדים מתחת לגיל 13 ללא אישור הוריהם, ומדוע ויתרה על מנגנונים שנועדו להגביל את זמן השימוש בו",
+   "source": "Ynet טכנולוגיה",
+   "lang": "he",
+   "topic": "tech",
+   "rtl": true,
+   "published": "2026-12-17T09:18:57+00:00"
+  },
+  {
+   "title": "מתווך ניסה להכשיל מכירת דירה - ותבע 75 אלף שקל",
+   "link": "https://www.ynet.co.il/economy/article/h1epvgb11ql",
+   "summary": "הנכס הוצע ב-2.9 מיליון ש', אבל המתווך קידם הצעה נמוכה יותר. מכתב התנצלות שהשאיר מתחת לדלת סייע לדחיית תביעתו ולחיובו בהוצאות של 20 אלף שקל",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-17T08:07:48+00:00"
+  },
+  {
+   "title": "השכר שהרוויחה איילת שקד בחברת הנדל”ן - וכמה תקבל במשרד הביטחון?",
+   "link": "https://www.ynet.co.il/economy/article/bjbsfgw11xl",
+   "summary": "שקד עוזבת את תפקיד יו\"ר קרדן נדל\"ן, במסגרתו השתכרה 1.19 מיליון שקל בשנה עבור 25 שעות שבועיות בלבד. עם חזרתה לשירות הציבורי, היא תשתלב בחוזה הבכירים האחיד של הממונה על השכר ותסתפק בכ-40 אלף שקל ברוטו בחודש. כך נראים המספרים מאחורי הוויתור הכלכלי",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-17T07:51:08+00:00"
   },
   {
    "title": "OpenAI thinks AI agents need to get simpler",
@@ -141,146 +281,6 @@
    "topic": "tech",
    "rtl": false,
    "published": "2026-12-16T16:33:19+00:00"
-  },
-  {
-   "title": "\"טרור יהודי בתוך ישראל\": בממשלה תוקפים - ומאשימים את נתניהו בגל האלימות",
-   "link": "https://www.israelhayom.co.il/news/local/article/22084075",
-   "summary": "שר התרבות גלעד קריב קרא לאיזנקוט לגבש צעדי אכיפה, ענישה והרתעה בעקבות תקיפות הנהגים הערבים • השר לביטחון הפנים יאיר גולן הבהיר למפכ\"ל: מדיניות הממשלה היא אפס סובלנות לגזענות ולאלימות • שרת התחבורה קרן טרנר התחייבה לפעול לחיזוק ההגנה על נהגי התחבורה הציבורית",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T21:27:37+00:00"
-  },
-  {
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-16T21:48:51+00:00"
-  },
-  {
-   "title": "ארבעה חיילים של האו\"ם נהרגו ועוד כמה נפצעו מירי ארטילרי של צה\"ל בסוריה",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000",
-   "summary": "צה\"ל הודיע כי פגז סטה מהמטרה ופגע במוצב של האו\"ם. בתקרית נפצעו כעשרה חיילים. מתחקיר ראשוני עולה שהירי בוצע במסגרת \"הפגנת נוכחות\" – ולא כוון ליעד מסוים. סוריה: ישראל מערערת את יציבות האזור",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-16T14:35:44+00:00"
-  },
-  {
-   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T21:50:42+00:00"
-  },
-  {
-   "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-   "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-   "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T20:21:56+00:00"
-  },
-  {
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-16T19:05:16+00:00"
-  },
-  {
-   "title": "4 חיילים זרים מהגדוד הנפאלי נהרגו מפגיעת פגז צה\"ל במתקן או\"ם בסוריה",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567687#utm_source=RSS",
-   "summary": "צה\"ל אישר שפגז ארטילרי פגע בשוגג במתקן, הציע סיוע רפואי ובפינוי והודיע כי יתחקר את התקרית • לאחר בקשתה מההמשלה להפשיר מיליארד דולר לטובת שיקום עזה, מועצת השלום בתגובה להודעת הליכוד: \"התוכנית והמתווה הוסכמו ע\"י ישראל בהנהגת נתניהו\". עוד צוין כי \"פירוק מלא של חמאס מנשקו הוא דרישה יסודית של התוכנית\" • עדכונים שוטפים",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T20:46:00+00:00"
-  },
-  {
-   "title": "הנשק החדש של גוגל במלחמת ה־AI: המיילים והמסמכים של מיליארדי משתמשים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567838#utm_source=RSS",
-   "summary": "גוגל משנה את תנאי השימוש בשירותים שלה ותגביל את יכולתם של סוכני בינה מלאכותית חיצוניים לשמור מידע שהפיקו מהמיילים, מהמסמכים ומהיומנים של המשתמשים • בהמשך תחל החברה לגבות תשלום גם על גישה בהיקף נרחב למידע • המהלך עלול לייקר את פעילותן של OpenAI ואנתרופיק ולהעניק לג'מיני יתרון תחרותי משמעותי",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T16:08:00+00:00"
-  },
-  {
-   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T19:46:55+00:00"
-  },
-  {
-   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T18:47:34+00:00"
-  },
-  {
-   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-   "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T20:08:52+00:00"
-  },
-  {
-   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-   "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-16T16:15:23+00:00"
-  },
-  {
-   "title": "סוף עידן העכבר והמקלדת? החידוש של ChatGPT מסעיר את הרשת",
-   "link": "https://www.ynet.co.il/digital/technews/article/hjriapk11xx",
-   "summary": "סרטוני ההדגמה של Skydive, ממשק השליטה החדש של OpenAI, צוברים מיליוני צפיות ומספקים הצצה לעתיד שבו נוכל לתפעל את המחשב באמצעות שיחה בלבד. במקביל, החברה משיקה מודל AI מתקדם שמסוגל לעבוד באופן עצמאי במשך שעות, ומזהירה מפני הסכנה שבאובדן השליטה",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-16T09:13:25+00:00"
-  },
-  {
-   "title": "הממשלה החליטה לבטל קיצוץ של 300 מיליון שקל מתקציבי שיקום העוטף והצפון",
-   "link": "https://www.ynet.co.il/economy/article/hjcninewql",
-   "summary": "ממשלת איזנקוט הופכת את ההחלטה מהחודש שעבר: בתום דיון משותף של רוה\"מ, שרת האוצר ושרת ההתיישבות ומנהלות תקומה ותנופה, הוחלט לבטל לאלתר את הגריעה מתקציבי שיקום העוטף והצפון. המשמעות: יישמרו במלואם תקציבי החינוך, הבריאות, הדיור וההשכלה הגבוהה",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-16T16:10:16+00:00"
   }
  ]
 }
