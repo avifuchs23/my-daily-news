@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T10:15:52.586888+00:00",
- "generated_display": "Thursday, 17 December 2026 · 12:15",
+ "generated_at": "2026-12-17T18:44:07.020095+00:00",
+ "generated_display": "Thursday, 17 December 2026 · 20:44",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,184 +23,234 @@
  },
  "stories": [
   {
-   "title": "Israel eases defense export licenses to Ukraine",
-   "link": "https://www.jpost.com/defense-and-tech/article-918497",
-   "summary": "Israel is approving more defense exports to Ukraine, mainly counter-drone systems, opening new opportunities for Israeli firms across European market.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-17T09:04:45+00:00"
-  },
-  {
-   "title": "Hezbollah ordered to pay NIS 115 million to wounded Majdal Shams attack victims",
-   "link": "https://www.jpost.com/israel-news/article-918495",
-   "summary": "The Jerusalem District Court awarded NIS 5 million to each of the 23 victims who sustained permanent disabilities, including 19 minors.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-17T08:57:11+00:00"
-  },
-  {
-   "title": "תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון",
-   "link": "https://www.ynet.co.il/news/article/hksbvw11117l",
-   "summary": "4 שנים אחרי שלא עברה את אחוז החסימה, השרה לשעבר חוזרת למוקד קבלת ההחלטות - הפעם בתפקיד מקצועי. הפער התקציבי של 25 מיליארד שקל, שיקום צה\"ל אחרי 3 שנות מלחמה, גיוס החרדים, הסיוע האמריקני, משבר אנשי הקבע - והיערכות להתלקחות מחודשת מול איראן: אלה המבחנים של המנכ\"לית המיועדת",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-17T09:22:02+00:00"
-  },
-  {
-   "title": "פורעים הציתו מסגד, שרפו משאית - וריססו כתובות בכפר הפלסטיני. צה\"ל: \"פוגעים בישראל\"",
-   "link": "https://www.ynet.co.il/news/article/hyxqobb117l",
-   "summary": "פורעים יהודים פגעו בכפר כור שבין שכם לטול כרם, וריססו כתובות גרפיטי שבהן נכתב \"נקמה\", ו\"רבנים התרתם את דמה של ארץ ישראל\". בכפר טייבה רוססה הכתובת \"ד\"ש מהטרור היהודי\". המשטרה: עצרנו \"10 חשודים צעירים\" בהצתת בית של פלסטיני בדרום הר חברון. הגינוי של צה\"ל לפרעות - והפגישה שזימן השר גולן",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-17T07:04:49+00:00"
-  },
-  {
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-17T04:53:24+00:00"
+   "published": "2026-12-17T18:29:37+00:00"
   },
   {
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "summary": "Claude can also now live translate a conversation with another person",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-17T00:21:58+00:00"
+   "published": "2026-12-17T18:00:08+00:00"
   },
   {
-   "title": "הענף שכיכב הכי הרבה על שלטי חוצות בישראל ב-2026: נדל\"ן",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567614#utm_source=RSS",
-   "summary": "למרות הקשיים במכירת דירות חדשות, ענף הנדל\"ן הוביל השנה את הפרסום בשלטי החוצות, לפי נתוני שתיים מחברות השילוט בישראל • גם שנת הבחירות נתנה את אותותיה, כשהמפלגות והפוליטיקאים היו אחראים לכ-8% ממכירות מגה מדיה • וכמה עולה לפרסם על שלט בודד בנתיבי איילון? כ-300 אלף שקל לשבוע",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-17T09:22:00+00:00"
-  },
-  {
-   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-   "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-17T07:58:48+00:00"
-  },
-  {
-   "title": "דובר צה\"ל: קצין נפצע באורח בינוני מפגיעה בשוגג של רכב פלסטיני בעקבות התפרעות אזרחים ישראלים",
-   "link": "https://www.maariv.co.il/breaking-news/article-1399624",
+   "title": "שום ועדת חקירה לא תעזור, רוב הישראלים אינם רוצים לדעת מה עשה צה\"ל בעזה",
+   "link": "https://www.haaretz.co.il/opinions/2026-12-17/ty-article-opinion/.premium/000001a2-813b-d3e4-adb3-f5fbe45a0000",
    "summary": "",
-   "source": "מעריב",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-17T08:49:42+00:00"
-  },
-  {
-   "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
-   "link": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
-   "summary": "Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-17T10:04:18+00:00"
-  },
-  {
-   "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "summary": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-17T09:59:35+00:00"
-  },
-  {
-   "title": "עליות בתל אביב בהובלת מדדי הביטחוניות והטכנולוגיה; אנלייט קופצת",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567820#utm_source=RSS",
-   "summary": "מדד ת\"א 35 עולה בכ-1% • מניות השבבים הדואליות מתחזקות בעקבות הזינוק שנרשם אמש בסקטור בוול סטריט • אנלייט מטפסת אחרי שהודיעה שתרכוש חברה בגרמניה תמורת כ-370 מיליון אירו • החוזים העתידיים בניו יורק ירוקים • הדולר נחלש קלות מול השקל • בעולם מצפים להעלאות ריבית בבריטניה ובגוש האירו • מחירי הנפט מטפסים • ענקית השבבים מיקרון תפרסם את תוצאותיה היום",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-17T09:31:00+00:00"
-  },
-  {
-   "title": "ארה\"ב מזהירה: איראן עומדת מאחורי המהומות | זה המסר מישראל ללבנון",
-   "link": "https://www.israelhayom.co.il/news/defense/article/22085789",
-   "summary": "דיפלומט אמריקני טען כי טהרן מנהלת ומממנת את המהומות במטרה להשיב לחיזבאללה את השליטה בלבנון • ממשלת ישראל ביקשה מוושינגטון להעביר מסר לביירות: ישראל עוקבת אחר פעילות הארגון ויודעת מי עומד מאחורי פעולות החבלה",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-17T09:44:23+00:00"
-  },
-  {
-   "title": "כבר בוואטסאפ שלכם: כל מה ש-Muse של מטא יודע לעשות | המדריך המלא",
-   "link": "https://www.israelhayom.co.il/tech/how-to/article/22085735",
-   "summary": "מחשבים אישיים בענן, דפדפן חי שמבצע רכישות, חיבור לשירותים ישראליים ושינוי דרמטי שמתבשל בתוך וואטסאפ • מדריך מקיף לכל היכולות, המחירים, המגבלות והגדרות הפרטיות של Muse, סוכן הבינה המלאכותית החדש של מטא שנחת בישראל",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-17T09:41:46+00:00"
-  },
-  {
-   "title": "דו\"ח: ישראל כולאת עיתונאים בלי משפט יותר מכל מדינה אחרת",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
-   "summary": "מרבית העיתונאים הכלואים בישראל הם פלסטינים מהגדה המערבית וממזרח ירושלים, ומקצתם מעזה. לפי \"הוועד להגנה על עיתונאים\", סין המדינה היחידה שכלאה יותר עיתונאים השנה. צה\"ל: מעצר מנהלי הוא מפלט אחרון",
    "source": "הארץ",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-17T04:00:21+00:00"
+   "published": "2026-12-17T18:00:00+00:00"
   },
   {
-   "title": "Nigeria hit by nationwide blackout after power grid collapse",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+   "title": "Egypt to train Israeli-vetted Palestinian police recruits for Gaza security force in BoP agreement",
+   "link": "https://www.jpost.com/middle-east/article-918573",
+   "summary": "On Tuesday, the BoP said Israel had agreed to implement Trump's Gaza peace plan under former prime minister Benjamin Netanyahu's government.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-17T15:33:33+00:00"
+  },
+  {
+   "title": "המל\"ל מאשר: בקשר עם הישראלי שנמלט מהולנד בעקבות איום על חייו",
+   "link": "https://www.israelhayom.co.il/news/world-news/article/22090310",
+   "summary": "המטה לביטחון לאומי התייחס לראשונה לפרשה ומסר כי \"האירוע מוכר ובטיפול\", אך לדבריו לא ניתן לפרט מעבר לכך • אבי המשפחה היהודית מאמסטלפיין, ששירת בצה\"ל, נדרש לעזוב את הולנד עם אשתו ושלושת ילדיו ללא מועד חזרה • שר המשפטים ההולנדי לפרלמנט: \"מחריד שהמשפחה הזו עזבה את ביתה בשל איום\"",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T15:41:32+00:00"
+  },
+  {
+   "title": "כבר חשבנו שנפטרנו מאיילת שקד. ואז ליברמן קיבל החלטה איומה",
+   "link": "https://www.haaretz.co.il/digital/daily/2026-12-17/ty-article/.premium/000001a2-8487-d3e4-adb3-f5cf3b390000",
+   "summary": "ישראל מתנהלת בשני צירים מקבילים – זה שמייצב וזה שמערער. וגם: עד כמה מרוקאי גדי איזנקוט? ריאיון עם סאמי אבו שחאדה, יובל נח הררי על סוכני AI, ניר גונטז' נכנס בזאב אלקין ומתכונים לשבת קרירה | היום ביומית",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T16:59:25+00:00"
+  },
+  {
+   "title": "Police attempt to disperse anti-government protests as demonstrators block entrance to Jerusalem",
+   "link": "https://www.jpost.com/israel-news/article-918564",
+   "summary": "Demonstrations are expected in the coming hours at dozens of locations across Israel, from north to south, as part of a protest led by the right-wing Zo Artzeinu and Im Tirtzu organizations.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-17T15:23:55+00:00"
+  },
+  {
+   "title": "בריטניה עצרה את העלאות הריבית, גוש האירו ממשיך: מה עומד מאחורי הפער?",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568044#utm_source=RSS",
+   "summary": "המלחמה באיראן והזינוק במחירי האנרגיה מציבים את הבנקים המרכזיים בפני דילמה: כיצד לרסן את האינפלציה מבלי להכביד על הצמיחה • על רקע ההאטה בכלכלה הבריטית, הותיר הבנק המרכזי של אנגליה את הריבית על 4%, בניגוד לציפיות בשווקים • בגוש האירו, לעומת זאת, חוששים שגל ההתייקרויות טרם הגיע לשיאו: הבנק המרכזי העלה את הריבית ל־2.75% ואת תחזית האינפלציה לשנה הבאה מ־2.5% ל־3.1% • ומה המשמעות עבור ישראל?",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-17T15:50:00+00:00"
+  },
+  {
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-17T09:33:39+00:00"
+   "published": "2026-12-17T16:38:34+00:00"
   },
   {
-   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-   "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "summary": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+   "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T13:18:10+00:00"
+  },
+  {
+   "title": "מהירות לא מתאימה של הפגז - והמטרה המקורית: כך נפגע מוצב האו\"ם | תחקיר צה\"ל",
+   "link": "https://www.ynet.co.il/news/article/hyltpqbbqx",
+   "summary": "צירוף של כמה שגיאות, בהן תקלה בהזנת נתונים, שלח את הפגז אל מעבר לרכס, כ-1,440 מטרים מהנקודה שאליה כוון - נתיב חדירת מחבלים. הצירוף גרם לפגז לצאת מהקנה במהירות גבוהה מהמתוכנן. ארבעה אנשי או\"ם נהרגו ושמונה נפצעו. צה\"ל: \"אירוע חמור וחריג, עם תוצאות מצערות מאוד\"",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T17:49:32+00:00"
+  },
+  {
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T15:54:00+00:00"
+  },
+  {
+   "title": "הצעקות, ההאשמות בסקסיזם וההבטחה לחשוף הכול: טראמפ פיטר את הבכירה באו\"ם",
+   "link": "https://www.ynet.co.il/news/article/hjh4v5wb7e",
+   "summary": "תמי ברוס, הסגנית הפרו-ישראלית של השגריר באו\"ם, פוטרה בתום חודשים של מאבקי כוח עם השגריר מייק וולץ, אותו האשימה בהתנכלות ושבחודש הבא יקודם לדובר הבית הלבן. כמה מעמיתיה טענו כי נהגה להשפיל עובדים, להבריז מפגישות לטובת תורים במספרה ולאסוף מידע על בכירים בממשל. טראמפ, שמחבב אותה מתקופתה כפרשנית ב\"פוקס ניוז\", ניסה למצוא לה תפקיד אחר: \"לא מצא בכיר שיסכים להעסיקה\". היא מבטיחה: \"בקרוב אספר את הסיפור שלי, ",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T17:23:09+00:00"
+  },
+  {
+   "title": "\"בסיטואציה של מכבי תל אביב - עצוב לי שהמשחקים חוזרים\"",
+   "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22090047",
+   "summary": "פיני גרשון הודה ב\"על הבאזר\" שהבשורה על חזרת היורוליג לישראל פחות ריגשה אותו • \"אתה משלם 14 אלף שקל על מנוי כדי לראות את הקבוצה כמו שהיא נראית עכשיו?\" • וגם: ההצעה הדיפלומטית לגדי איזנקוט",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-17T15:41:33+00:00"
+  },
+  {
+   "title": "העליות בוול סטריט מתגברות: נאסד\"ק מזנק ב-4%, אנבידיה ב-11%",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567848#utm_source=RSS",
+   "summary": "נאסד\"ק מזנק בכ-3.8% • מניות השבבים ממשיכות להתאושש • הדולר נחלש בחדות מול השקל • הבנק המרכזי בבריטניה השאיר את הריבית ללא שינוי, והבנק המרכזי בגוש האירו העלה את הריבית • מודרנה ממריאה במסחר המוקדם בעקבות ניסוי מוצלח • מחירי הנפט מטפסים על רקע תקיפות איראניות נוספות במצר הורמוז",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-17T18:28:00+00:00"
+  },
+  {
+   "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+   "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+   "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T17:34:05+00:00"
+  },
+  {
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-17T18:12:25+00:00"
+  },
+  {
+   "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+   "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-17T18:12:00+00:00"
+  },
+  {
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
    "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-17T08:35:06+00:00"
+   "published": "2026-12-17T17:37:09+00:00"
   },
   {
-   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-   "link": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
-   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
+   "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
+   "link": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+   "summary": "Andy Burnham's \"Hope for Britain\" plan would replace the unelected Lords with a senate chosen by voters, plus free buses for teens and capped train fares.",
    "source": "Fox News World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-17T02:39:07+00:00"
+   "published": "2026-12-17T16:10:37+00:00"
+  },
+  {
+   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T10:22:33+00:00"
+  },
+  {
+   "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+   "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+   "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-17T18:17:15+00:00"
+  },
+  {
+   "title": "האוצר יאריך את העלאת דמי הביטוח הלאומי גם ל-2027 | כך זה ישפיע עליכם",
+   "link": "https://www.ynet.co.il/economy/article/ry9lvczzmg",
+   "summary": "משרד האוצר פרסם להערות הציבור צו להארכת הוראת השעה המייקרת את דמי הביטוח הלאומי במדרגת השכר הנמוכה עד סוף 2027. המהלך צפוי להכניס לקופת המדינה כ-6 מיליארד שקל לטובת מימון הוצאות הביטחון",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-17T17:21:02+00:00"
   },
   {
    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -210,77 +260,27 @@
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-17T10:00:25+00:00"
+   "published": "2026-12-17T14:04:59+00:00"
   },
   {
-   "title": "העוזר האישי החדש שלכם בוואטסאפ: מטא משיקה את מיוז בישראל",
-   "link": "https://www.ynet.co.il/digital/technews/article/s1pnmwwbxg",
-   "summary": "יום לאחר שבית הדין לתחרות אסר על מטא להטיל מגבלות נוספות על סוכני AI מתחרים בוואטסאפ, החברה משיקה בישראל את Muse, סוכן אישי שמסוגל להזמין חופשות, לבצע קניות ואפילו לנהל משא ומתן בשמכם. בין השותפות המקומיות: סופר-פארם, יד2 ופנגו. איך זה עובד וכמה זה יעלה? | כל הפרטים",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-17T06:46:11+00:00"
-  },
-  {
-   "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
-   "summary": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
-   "source": "Al Jazeera",
+   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+   "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+   "source": "Ars Technica",
    "lang": "en",
-   "topic": "world",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-12-17T09:20:46+00:00"
+   "published": "2026-12-17T16:51:38+00:00"
   },
   {
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-17T03:28:01+00:00"
-  },
-  {
-   "title": "גוגל נכנעה: תשלם מיליארד דולר ותאפשר לתלמידים להשתמש בחיפוש בלי AI",
-   "link": "https://www.ynet.co.il/digital/technews/article/hkcnhzzb7e",
-   "summary": "אחרי שאיימה, גוגל חוזרת בה. במסגרת הסדר עם הרשויות בארה\"ב תאפשר החברה גם להורים לחסום את כלי ה-AI בחיפוש, ללא תשלום נוסף. מסמכי התביעה חושפים כיצד הפעילה גוגל את ג'מיני בחשבונות של ילדים מתחת לגיל 13 ללא אישור הוריהם, ומדוע ויתרה על מנגנונים שנועדו להגביל את זמן השימוש בו",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-17T09:18:57+00:00"
-  },
-  {
-   "title": "מתווך ניסה להכשיל מכירת דירה - ותבע 75 אלף שקל",
-   "link": "https://www.ynet.co.il/economy/article/h1epvgb11ql",
-   "summary": "הנכס הוצע ב-2.9 מיליון ש', אבל המתווך קידם הצעה נמוכה יותר. מכתב התנצלות שהשאיר מתחת לדלת סייע לדחיית תביעתו ולחיובו בהוצאות של 20 אלף שקל",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-17T08:07:48+00:00"
-  },
-  {
-   "title": "השכר שהרוויחה איילת שקד בחברת הנדל”ן - וכמה תקבל במשרד הביטחון?",
-   "link": "https://www.ynet.co.il/economy/article/bjbsfgw11xl",
-   "summary": "שקד עוזבת את תפקיד יו\"ר קרדן נדל\"ן, במסגרתו השתכרה 1.19 מיליון שקל בשנה עבור 25 שעות שבועיות בלבד. עם חזרתה לשירות הציבורי, היא תשתלב בחוזה הבכירים האחיד של הממונה על השכר ותסתפק בכ-40 אלף שקל ברוטו בחודש. כך נראים המספרים מאחורי הוויתור הכלכלי",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-17T07:51:08+00:00"
-  },
-  {
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-16T16:33:19+00:00"
+   "published": "2026-12-17T15:34:08+00:00"
   }
  ]
 }
