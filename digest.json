@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T09:30:24.070270+00:00",
- "generated_display": "Saturday, 19 December 2026 · 11:30",
+ "generated_at": "2026-12-19T17:57:35.975214+00:00",
+ "generated_display": "Saturday, 19 December 2026 · 19:57",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,94 +23,214 @@
  },
  "stories": [
   {
-   "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T07:46:10+00:00"
-  },
-  {
-   "title": "Residents of West Bank's Kedumim warned to stay home following terror threat warning - report",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918684",
-   "summary": "The IDF disputed the claim that any specific instructions were given and asked the public to refrain from sharing unofficial reports that could undermine its efforts in the area.",
+   "title": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion",
+   "link": "https://www.jpost.com/opinion/article-918546",
+   "summary": "But did Lapid really need to give his first audience in Jerusalem, with gushing enthusiasm and phony affection, to EU foreign policy chief Kaja Kallas? Did he have to swoon over her?",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-19T06:32:35+00:00"
+   "published": "2026-12-19T17:43:53+00:00"
   },
   {
-   "title": "Peace starts in the classroom: Why PA textbooks glorifying martyrdom threaten Israel - opinion",
-   "link": "https://www.jpost.com/opinion/article-918543",
-   "summary": "Palestinian Authority textbooks still glorify martyrdom and erase Israel from the map, yet Britain has pledged £127 million a year to the PA without demanding curriculum reform.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-19T08:51:08+00:00"
-  },
-  {
-   "title": "עד 30% ממשקל הגוף: זריקת ההרזיה החדשה של יצרנית אוזמפיק אושרה בארה\"ב",
-   "link": "https://www.israelhayom.co.il/health/article/22095734",
-   "summary": "לאחר שהמתחרה השיגה תוצאות טובות יותר מוויגובי, מציגה נובו נורדיסק את הזריקה הראשונה שמשלבת שני חומרים פעילים • במחקרים היא הובילה לירידה ממוצעת של 22.7% במשקל ולשיפור בתפקוד הגופני • ההשקה בארצות הברית צפויה בתחילת 2027, וטרם נמסר מתי תגיע לישראל",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-19T08:25:59+00:00"
-  },
-  {
-   "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-   "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-   "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T08:25:08+00:00"
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-19T05:13:33+00:00"
+   "published": "2026-12-19T17:22:40+00:00"
   },
   {
-   "title": "דיווח: בקהיר מעריכים - נסיגת צה\"ל מעזה עד אמצע 2028",
-   "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
-   "summary": "בקהיר מביעים אופטימיות בנוגע למעבר לשלב הבא של הסכם הפסקת האש ותחילת שיקום הרצועה • במקביל, מצרים נערכת להכשרת כוח שיטור פלסטיני שימנה עד 5,000 שוטרים • אימוני המחזור הראשון צפויים להתחיל באמצע ינואר",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-19T09:06:03+00:00"
-  },
-  {
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-18T23:04:08+00:00"
-  },
-  {
-   "title": "מחאה לגיטימית? זה נראה הרבה יותר כמו ציד",
-   "link": "https://www.ynet.co.il/news/article/yokra14994425",
-   "summary": "את קמפיין הבחירות הבאות פתח נתניהו כשהציג את הממשלה כנשענת על ערבים ועל \"שמאלנים תומכי טרור\". התוצאה: מסע ציד נגד ערבים, כי פגיעה בהם היא פגיעה בממשלה החדשה",
+   "title": "חשש ממהומות הערב בת\"א, התרעה חריגה ביו\"ש, ישראל וארה\"ב בדרך לעסקת ענק | כותרות השבת",
+   "link": "https://www.ynet.co.il/news/article/sj3o2g4wqe",
+   "summary": "כוחות גדולים הוקפצו ליו\"ש עקב התרעה חריגה, בצה\"ל העריכו: הפיגוע סוכל | אלף שוטרים יאבטחו את אזור המחאה הערב בתל אביב, החשש: ההפגנה תצא משליטה | טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | גופת גבר נפלטה מהים סמוך לקיבוץ החותרים בחוף הכרמל",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-19T06:14:07+00:00"
+   "published": "2026-12-19T15:17:00+00:00"
+  },
+  {
+   "title": "'The French Intifada': Israeli journalist goes undercover to explore radical Islam in France",
+   "link": "https://www.jpost.com/diaspora/article-918601",
+   "summary": "DIASPORA AFFAIRS: Veteran Israeli journalist Zvi Yehezkeli provides a glimpse into the complexities of antisemitism, radical Islam, and Jewish life in contemporary France.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-19T10:30:45+00:00"
+  },
+  {
+   "title": "הגיע לישראל: רשת ''דומינו'ס פיצה'' בצעד ראשון מסוגו",
+   "link": "https://www.israelhayom.co.il/food/food-news/article/22097753",
+   "summary": "הרשת השיקה בכל הסניפים מוצר חדש שהגיע לכאן אחרי הצלחה בעולם, ומכוון בדיוק למי שנמאס לו להתפשר על התוספות • מה מסתתר בתוך הבצק, כמה תשלמו במשלוח ובאיסוף, ובאיזו דרך אפשר לחסוך עד 20 שקלים על אותה הארוחה",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-19T16:51:02+00:00"
+  },
+  {
+   "title": "סוריה ונפאל דורשות חקירה עצמאית להרג ארבעת חיילי האו\"ם מירי צה\"ל",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e69-d329-a1a6-bfebda890000",
+   "summary": "שר החוץ של נפאל ביקר אתמול בישראל את אנשי כוח שמירת השלום הנפאלים שנפצעו בתקרית, ונפגש היום בדמשק עם עמיתו הסורי: \"אנו מעריכים את מחויבות ממשלת ישראל, אך מבקשים חקירה שתתנהל באו\"ם\"",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-19T14:39:51+00:00"
+  },
+  {
+   "title": "יו\"ר הכנסת נצור בבית משפחתו בגלל הפגנה; כשנכנס לבית כנסת - המתפללים עזבו",
+   "link": "https://www.ynet.co.il/news/article/ryzvdhvewmx",
+   "summary": "\"לא רוצים להתפלל עם מתן כהנא\": יו\"ר הכנסת התארח בבית קרובי משפחתו ביישוב בני דקלים, שהוקם למען מפוני ההתנתקות. כשהגיע לבית הכנסת - כולם יצאו במחאה. בערב הגיעו תושבים רבים להפגין מחוץ לבית, שוטרי יס\"מ הגיעו למקום. כהנא: \"מודה לתושבים שבאו לחזק, מצער שגם בעת הזו אנו עדים לתופעות של חרם והדרה\"",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-19T16:52:52+00:00"
+  },
+  {
+   "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+   "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+   "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T16:53:49+00:00"
+  },
+  {
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T15:11:58+00:00"
+  },
+  {
+   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+   "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T15:37:06+00:00"
+  },
+  {
+   "title": "המשטרה חסמה את הירידות לאיילון לקראת ההפגנה נגד ממשלת איזנקוט",
+   "link": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article-live/.premium/000001a2-8f3c-dbce-a3e2-ff7c44d10000",
+   "summary": "המשטרה חסמה כבישים באזור צומת קפלן בתל אביב עוד לפני תחילת ההפגנה, כדי למנוע תקיפת נהגים ■ נהגי אוטובוס ערבים הותקפו אתמול בתל אביב ובראשון לציון ■ עשרות הפגינו בבני דקלים נגד יו\"ר הכנסת כהנא שהתארח במקום בשבת ■ יאיר גולן: נאפשר את חופש המחאה, אך לא ניתן לטרור להשתולל",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-19T17:13:25+00:00"
+  },
+  {
+   "title": "בהופעתו ה-50: דניאל פרץ התעלה ושמר על הרצף המטורף",
+   "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22097771",
+   "summary": "שוער נבחרת ישראל סיפק שלוש הצלות בתוך ארבע דקות בניצחון 2:3 על בלקבורן • מאז הפסיד בבכורה הביתית שלו בינואר, סאות'המפטון סופרת 21 משחקי בית ללא הפסד בליגה",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-19T16:56:30+00:00"
+  },
+  {
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T15:45:05+00:00"
+  },
+  {
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T15:59:59+00:00"
+  },
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-19T14:00:00+00:00"
+  },
+  {
+   "title": "שר ההגנה האיטלקי לשעבר: \"העליונות הצבאית של ישראל וארה\"ב מול איראן לא תורגמה להישג מדיני\"",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567968#utm_source=RSS",
+   "summary": "ג'אמפאולו די פאולה, לשעבר שר ההגנה של איטליה וראש הוועדה הצבאית של נאט\"ו, משבח את צה\"ל ואת תעשיית הביטחון הישראלית, אבל לא חוסך ביקורת מההחלטה לצאת למלחמה באיראן • \"אירופה לא תצטרף למלחמה שיזמתם\", הוא מבהיר בראיון לגלובס, ומסביר מדוע חברותה של טורקיה בנאט\"ו דווקא מרסנת אותה ומה עשוי לשפר את היחסים בין ישראל ליבשת",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-19T14:22:00+00:00"
+  },
+  {
+   "title": "The best gadgets to make traveling easier this holiday season",
+   "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+   "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-19T17:23:18+00:00"
+  },
+  {
+   "title": "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global",
+   "link": "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
+   "summary": "BTS condemned the \"senseless violence\" behind Jie Cai \"Jacky\" Liang's death as the GoFundMe soars past $12.8 million after his Brooklyn funeral.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T13:20:40+00:00"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-19T15:00:00+00:00"
+  },
+  {
+   "title": "החוקרת שמזהירה: \"ישראל עלולה להפוך לאסם הדאטה סנטרים של העולם\"",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001567668#utm_source=RSS",
+   "summary": "שיחה עם ד\"ר תומר שדמי מהאוניברסיטה העברית • על המחירים שישראל עלולה לשלם על יוזמת הדאטה סנטרים של אנבידיה, למה לא קמה בארץ מחאה כמו בארה\"ב, ומדוע מסוכן להפקיד את הידע העולמי בידי קומץ גברים מעמק הסיליקון",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-19T17:00:00+00:00"
+  },
+  {
+   "title": "As in-laws take their property, these widows have no time to mourn",
+   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-19T11:58:09+00:00"
   },
   {
    "title": "Cybersecurity leaders are not alright",
@@ -123,94 +243,14 @@
    "published": "2026-12-19T02:45:00+00:00"
   },
   {
-   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T00:33:50+00:00"
-  },
-  {
-   "title": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
-   "link": "https://www.ynet.co.il/news/article/sk93ffmbmg",
-   "summary": "ארבעה ימים לפני הפגישה המתוכננת בין נשיא ארה\"ב לראש הממשלה איזנקוט, דיווח הניו יורק טיימס כי הממשל מקדם, תוך עקיפת הקונגרס שעומד לעבור לשליטת המפלגה הדמוקרטית, עסקאות למכירת נשק התקפי לישראל. בכירה דמוקרטית: \"לבטל את המהלך ומיד\"",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-19T05:25:21+00:00"
-  },
-  {
-   "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-   "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T08:41:21+00:00"
-  },
-  {
-   "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-   "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-   "summary": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T08:31:49+00:00"
-  },
-  {
-   "title": "המדינה מציעה הטבת מס על תרומות. למה רוב הישראלים לא מנצלים אותה?",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001567662#utm_source=RSS",
-   "summary": "ישראלים תורמים לעמותות, אבל רובם המוחלט מוותרים על הטבת המס שיכולה לחסוך להם מאות שקלים • מחקר חדש חושף כי חוסר מודעות, חשש מרשות המסים ובירוקרטיה הם החסמים המרכזיים • הפתרון עשוי להיות טמון לא בהגדלת ההטבה, אלא בשינוי האופן שבו הציבור תופס אותה",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-19T07:30:00+00:00"
-  },
-  {
-   "title": "ממשל טראמפ עוקף את הקונגרס ומקדם מכירת נשק לישראל בשווי של כ־7 מיליארד דולר",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
-   "summary": "בניסיון מהמחוקקים לבלום את המהלך, משרד החוץ הודיע לקונגרס על עסקאות הנשק המוצעות ימים ספורים לפני היציאה לפגרת החגים",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-19T06:15:30+00:00"
-  },
-  {
-   "title": "מועכים, נרגעים, מתרכזים? המדע מאחורי שיגעון הפידג'טים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568040#utm_source=RSS",
-   "summary": "הסקוושים לבדם מגלגלים כ־100 מיליון שקל בשנה בישראל, ומשפיענים וילדים הפכו אותם ללהיט • אבל האם הצעצועים האלו באמת מסייעים לוויסות חושי, להפחתת לחץ ולשיפור הקשב, או שהם בעיקר מסיחים את הדעת?",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-19T06:38:00+00:00"
-  },
-  {
-   "title": "קריאות בוז סוערות בכנס השמרנים בארה\"ב: \"ישראל אינה חברה ואינה בעלת ברית\"",
-   "link": "https://www.maariv.co.il/breaking-news/article-1400174",
-   "summary": "",
-   "source": "מעריב",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-19T08:05:41+00:00"
-  },
-  {
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "source": "TechCrunch",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+   "source": "Ars Technica",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-18T23:43:27+00:00"
+   "published": "2026-12-19T12:15:32+00:00"
   },
   {
    "title": "Flat owners complain about 'unfair' service charges",
@@ -223,36 +263,6 @@
    "published": "2026-12-19T07:12:39+00:00"
   },
   {
-   "title": "מדריך ההישרדות למהפכת ה-AI: מה יקרה לעבודה, לכסף ולילדים שלנו?",
-   "link": "https://www.ynet.co.il/digital/technology/article/b1kc53gwmx",
-   "summary": "האם ה-AI תוביל לעידן של שפע שבו לא נצטרך לעבוד, למשבר תעסוקתי וכלכלי עמוק או אפילו לאובדן שליטה? בין התחזיות האופטימיות של בכירי התעשייה לאזהרות החוקרים, בחנו שלושה תרחישים אפשריים לעתיד האנושות, וכיצד נוכל להכין את עצמנו ואת ילדינו לעולם שבדרך",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-19T08:46:15+00:00"
-  },
-  {
-   "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
-   "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
-   "summary": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba's financial, manufacturing and energy sectors in a fresh Friday round.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T01:41:23+00:00"
-  },
-  {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-18T22:37:33+00:00"
-  },
-  {
    "title": "Late Christmas shopping surge 'essential' says retail association",
    "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
    "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
@@ -261,16 +271,6 @@
    "topic": "business",
    "rtl": false,
    "published": "2026-12-19T09:01:46+00:00"
-  },
-  {
-   "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-   "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-   "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-19T04:56:30+00:00"
   },
   {
    "title": "שלוש שנים בבני ברק הספיקו להם: קנו אוטובוס ב-20 אלף שקל וגרים ב\"וייב של סיני\"",
