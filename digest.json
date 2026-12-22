@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T10:36:39.535894+00:00",
- "generated_display": "Tuesday, 22 December 2026 · 12:36",
+ "generated_at": "2026-12-22T20:04:39.150168+00:00",
+ "generated_display": "Tuesday, 22 December 2026 · 22:04",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,64 +23,224 @@
  },
  "stories": [
   {
-   "title": "מיליארדי שקלים ובלי חוות שרתים משלה: ישראל נכנסת למרוץ ה-AI",
-   "link": "https://www.israelhayom.co.il/business/article/22115962",
-   "summary": "בעוד ענקיות הטכנולוגיה בונות לעצמן חוות שרתים במאות מיליונים, מדינת ישראל מנסה לקנות לאקדמיה ולסטארט-אפים כרטיס כניסה למגרש של הגדולים • בין ההבטחה ליתירות אסטרטגית בחו\"ל לבין השאלות הפתוחות על המחיר, זהו רק הצעד הראשון במרוץ הלאומי",
-   "source": "ישראל היום",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-22T19:43:10+00:00"
+  },
+  {
+   "title": "\"יכולים להגיד עד מחר למה הרבנים\": הקלטת ראש הוועדה לחוק הגיוס שהרגיזו את המשרתים",
+   "link": "https://www.ynet.co.il/news/article/hyhl3100117l",
+   "summary": "פרסום ראשון: ח\"כ טליה לנקרי מישראל ביתנו, שתעמוד בראש הוועדה המיוחדת בכנסת לגיבוש חוק הגיוס, נפגשה עם נציגים מארגוני משרתים שדורשים גיוס שוויוני לצה\"ל. \"החוק יהיה חייב להיות מקובל על הרמטכ\"ל, על בג\"ץ ועל הרבנים\", אמרה, \"אתם יכולים להגיד עד מחר 'למה הרבנים', אבל זה הסיפור\"",
+   "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-22T08:40:11+00:00"
+   "published": "2026-12-22T12:50:36+00:00"
   },
   {
-   "title": "Israel will maintain security zones, IDF chief says ahead of Trump-Eisenkot meeting",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918969",
-   "summary": "Zamir added that until Israel reached peace agreements with a particular neighbor, a security zone would need to be the standard and that he did not see any near term change in the strategy.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-22T08:13:37+00:00"
-  },
-  {
-   "title": "Ukraine eyes renewed ties with Israel under Eisenkot, seeks first Zelensky visit since 2020",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918967",
-   "summary": "Kyiv hopes to secure Zelensky's first visit to Israel in nearly seven years, but Ukrainian officials remain wary of Moscow's influence and Trump's position on Russia.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-22T07:31:52+00:00"
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-22T06:54:51+00:00"
+   "published": "2026-12-22T15:18:27+00:00"
   },
   {
-   "title": "What We Know About Iran’s Military Budget",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-22T08:46:47+00:00"
-  },
-  {
-   "title": "מקום שני מצמרר: 10 הסדרות המובילות בישראל היום בנטפליקס",
-   "link": "https://www.israelhayom.co.il/culture/tv/article/22115857",
-   "summary": "מיני-סדרת הפשע האמיתי על פרשת הרצח הבלתי-פתורה מתברגת ממש מתחת לפסגה, בעוד דרמה משפחתית מלאת סודות שומרת על המקום הראשון • הרשימה העדכנית שתסגור לכם את הפינה",
+   "title": "\"הרב לנדו - מנהיג פורץ דרך\": הח\"כית מישראל ביתנו בשינוי טון מפתיע",
+   "link": "https://www.israelhayom.co.il/news/politics/article/22121001",
+   "summary": "לאחר שהובילה עם מפלגתה קמפיין לגיוס חרדים ולשלילת הטבות ממשתמטים, ח\"כ יוליה מלינובסקי משדרת מסר מפויס בריאיון לתחנת רדיו חרדית • בעבר השוותה את שאיפות חברי הכנסת של יהדות התורה לאלו של הטליבאן ודרשה לחקור את גולדקנופף • כעת היא מצהירה: \"אנחנו פותחים דף חדש\"",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-22T10:01:50+00:00"
+   "published": "2026-12-22T18:44:07+00:00"
+  },
+  {
+   "title": "התקיפה שלא הייתה: השאלות החמורות שנתניהו יצטרך להשיב עליהן בוועדה",
+   "link": "https://www.ynet.co.il/news/article/rjarle00w7x",
+   "summary": "רה\"מ לשעבר רצה לתקוף את איראן גם בלי ארה\"ב והורה לצה\"ל להיערך לכך, חרף הסתייגות הרמטכ\"ל וללא אור ירוק מטראמפ. איזנקוט מעיד שלמד על ההנחיה רק בדיעבד, וטוב עשה שהנחה לבדוק את המקרה בוועדה חסויה בכנסת, לשם נתניהו כבר הודיע שיגיע. כעת צריך לברר: כיצד התקבלה ההחלטה, ומה המשמעות של מלחמה ערב חילופי השלטון? פרשנות",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-22T14:40:08+00:00"
+  },
+  {
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+   "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-22T18:05:19+00:00"
+  },
+  {
+   "title": "Machine guns in Tehran’s streets, snipers on rooftops: Israel’s defense establishment sizes up Iran",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-919041",
+   "summary": "Israeli defense officials assess that a decision on striking Iran is approaching on the eve of Eisenkot’s meeting with Trump, but fear Washington will make do with defensive assistance.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-22T17:59:03+00:00"
+  },
+  {
+   "title": "260 סניפים ו-7 מיליארד שקל: העסקה שעשויה לשנות את שוק הקמעונאות",
+   "link": "https://www.israelhayom.co.il/business/consumers/article/22120567",
+   "summary": "קבוצת ספיר תשקיע בשלב הראשון כ-75 מיליון שקל תמורת כ-9% ממניות קרפור ישראל • לאחר רכישת השליטה מתכננת הקבוצה למזג את החברות ולבצע הנפקה בהיקף של כ-4 מיליארד שקל",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-22T17:19:20+00:00"
+  },
+  {
+   "title": "Trump: Netanyahu is ‘certainly trying to sabotage' gov’t, says he looks forward to seeing Eisenkot",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919048",
+   "summary": "Trump went on to say that he didn’t watch Netanyahu’s interview on “Fox & Friends” and that he was unaware that the former prime minister even gave an interview.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-22T18:35:15+00:00"
+  },
+  {
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-22T18:31:08+00:00"
+  },
+  {
+   "title": "צוותי הצלה ברצועה: לפחות שלושה נהרגו בתקיפה של צה\"ל על מכונית בעיר עזה",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9de2-d1d0-a7b7-ddfa764b0000",
+   "summary": "שר הביטחון אביגדור ליברמן סייר ברצועה עם הרמטכ\"ל, והתחייב כי ישראל תעמוד בהתחייבויותיה כלפי מועצת השלום ותוכנית 20 הנקודות של טראמפ. \"לא נאפשר לחמאס לשוב ולהוות איום\"",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-22T13:35:10+00:00"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-22T15:00:00+00:00"
+  },
+  {
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-22T18:47:04+00:00"
+  },
+  {
+   "title": "20 גופי תרבות ואמנות: חידלו ממסע ההסתה והגזענות נגד הערבים בישראל",
+   "link": "https://www.haaretz.co.il/gallery/2026-12-22/ty-article/.premium/000001a2-9eed-da91-afeb-feff7d3f0000",
+   "summary": "בגילוי דעת תחת הכותרת \"לא עומדים מנגד\" גינו הארגונים את האלימות כלפי אזרחים ערבים מאז הקמת הממשלה החדשה. \"החיים המשותפים הם מציאות יומיומית\"",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-22T18:21:55+00:00"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-22T13:33:18+00:00"
+  },
+  {
+   "title": "התפקיד הבא של ראש המוסד לשעבר? קרן הדיפנס שרוצה את יוסי כהן",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568639#utm_source=RSS",
+   "summary": "יוסי כהן, ראש המוסד לשעבר ובכיר בסופטבנק, מנהל מגעים להצטרפות לקרן ההון סיכון האמריקאית לוקס קפיטל, המתמחה בהשקעות בדיפנס-טק ובינה מלאכותית • המהלך עשוי לחזק את פעילות הקרן בישראל, שבה היא מרחיבה את נוכחותה ומחפשת שותפים נוספים • לוקס, המנהלת כ-7 מיליארד דולר, מחזיקה בהשקעות בולטות בחברות ביטחוניות וטכנולוגיות",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-22T19:27:00+00:00"
+  },
+  {
+   "title": "Israeli students shave heads in solidarity with detained Palestinian",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+   "summary": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-22T13:36:17+00:00"
+  },
+  {
+   "title": "10 ימים, שורת אירועי אבטחה: אלפי עסקים בישראל תחת גל מתקפות סייבר",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568581#utm_source=RSS",
+   "summary": "פריצות לספקיות שירות, חשיפת פרטי לקוחות וניסיונות פישינג מצטרפים לזינוק של 24% במתקפות הסייבר על ארגונים בישראל בחודש החולף בהשוואה לתקופה המקבילה אשתקד • כיצד הפכה הבינה המלאכותית למעין מכפיל כוח בידי התוקפים, ולמה מנכ\"ל צ'ק פוינט נדב צפריר מזהיר שהגיע הזמן לשנות את תפיסת ההגנה?",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-22T19:02:00+00:00"
+  },
+  {
+   "title": "Israeli attacks kill five Palestinians across Gaza",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "summary": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-22T17:15:14+00:00"
+  },
+  {
+   "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
+   "link": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
+   "summary": "Mike Waltz says Trump has never said a negative word about him, dismissing Signalgate as \"a bunch of hullabaloo\" ahead of his return to the White House.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-22T19:02:11+00:00"
+  },
+  {
+   "title": "לפי שווי של 700 מיליון שקל: עסקת קרפור נחתמה - אבל מחכה לאישור רשות התחרות",
+   "link": "https://www.ynet.co.il/economy/article/bjwi2j00zql",
+   "summary": "האחים ספיר חתמו על הסכם עם אלקטרה מוצרי צריכה: יזרימו כ-75 מיליון שקל תמורת כ–9% מקרפור ישראל, ובמתווה מדורג יהפכו לבעלי השליטה ברשת. יש לציין כי ההזרמה וכל העסקה לא ייצאו לפועל עד אישור רשות התחרות. רק לפני חמישה חודשים, בראיון ל–ynet, ביקר אורן ספיר את המותג הזר, וצפה למנכ\"לית החדשה \"חיים קשים\"",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-22T17:11:42+00:00"
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-22T13:27:18+00:00"
   },
   {
    "title": "קלוד, ChatGPT או ג'מיני? כך תחסכו מאות שקלים על AI | השוואת מחירים",
@@ -93,164 +253,24 @@
    "published": "2026-12-22T04:57:13+00:00"
   },
   {
-   "title": "Singapore jails man who punched passenger for reclining seat on flight",
-   "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-   "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-22T09:11:43+00:00"
-  },
-  {
-   "title": "מבחן הפסגה הראשונה",
-   "link": "https://www.ynet.co.il/news/article/yokra14998274",
-   "summary": "איזנקוט מגיע לפגישה הראשונה עם נשיא ארה\"ב כאשר ישראל נחשבת שם לנטל, טראמפ עצמו לא הכי פופולרי, הציבור האמריקאי לא הפנים שאיראן היא אויב שמסוכן גם למדינתו – ובבית נתניהו ממשיך לנסות לחבל בעבודתו",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-22T04:50:41+00:00"
-  },
-  {
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-22T10:02:11+00:00"
-  },
-  {
-   "title": "\"אני אהרוג אותך\": צעיר נעצר בחשד שאיים על ח\"כ יונתן שלו - ושוחרר למעצר בית",
-   "link": "https://www.walla.co.il/news/israel/383967163",
-   "summary": "צעיר כבן 20, תושב אשקלון, נעצר אתמול (שני) בחשד שאיים ברשת החברתית טיקטוק על חבר הכנסת הצעיר ביותר, יונתן שלו. לפי המשטרה, בין ההודעות ששלח לכאורה לחבר הכנסת כתב הצעיר: \"אני אהרוג אותך\". במהלך הדיון בהארכת מעצרו בבית משפט השלום באשקלון, טען סנגורו, עורך הדין אהוד בן יהודה, כי חשבון הטיקטוק של מרשו נפרץ. \"הוא שלח הודעה ואמר שפרצו לו לטיקטוק\", אמר הסנגור. נציג המשטרה, רס\"מ דודו חזן, דחה את הטענה ואמ",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-22T07:29:16+00:00"
-  },
-  {
-   "title": "ירידות בבורסה בתל אביב בהובלת מניות השבבים; מניות הבנקים עולות",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568403#utm_source=RSS",
-   "summary": "מדד ת\"א 35 יורד בכ־0.3% • מניות השבבים יורדות על רקע החלטת הקונגרס האמריקאי ותגובת סין • מדד הבנקים עולה בכ־1% • הדולר מתחזק מול השקל • אנרג'יקס מפסיקה את פרויקט הרוח בגולן, אך עולה ברקע הדיווח על ההסכמים בארה\"ב • מלונות דן דיווחה על אירוע אבטחת מידע",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-22T10:01:00+00:00"
-  },
-  {
-   "title": "תחמושת בילקוט, בקבוקי תבערה במיץ תפוזים: 18 עצורים במבצע בנגב | תיעוד",
-   "link": "https://www.ynet.co.il/news/article/sjmrdidwqg",
-   "summary": "המשטרה ביצעה שורת מעצרים של חשודים במסגרת המאבק במשפחות הפשע בערערה בנגב, ואיתרה בין השאר אקדח גלוק טעון - שהוסלק ליד ארון חשמל. תחמושת צה\"לית אותרה בתיק, לצד 14 בקבוקי תבערה מוכנים לשימוש",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-22T07:59:25+00:00"
-  },
-  {
-   "title": "סם אלטמן צפוי להגיע לישראל, ובינתיים OpenAI חושפת מודל שלא תוכלו להשתמש בו",
-   "link": "https://www.ynet.co.il/digital/technews/article/r1vjrqpwxx",
-   "summary": "יממה לאחר שחשפה כי סוכני AI שלה החלו לקדם מטרות משלהם, OpenAI מציגה מודל המסוגל לתכנן שבבים ולפתח משחקי וידאו באופן עצמאי. הגישה אליו תינתן לחברות ולחוקרים נבחרים בלבד, ברקע דיווחים על עסקאות בשווי של 100 מיליון דולר ויותר לגישה למודלים מתקדמים. במקביל, אלטמן צפוי להגיע בינואר לביקור עסקי בישראל",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-22T06:47:32+00:00"
-  },
-  {
-   "title": "מייסד ארמיס: \"אין שום סיבה שלא תצא מישראל חברה של טריליון דולר\"",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568457#utm_source=RSS",
-   "summary": "עוד לפני האקזיט ב-7.75 מיליארד דולר, עובדים בארמיס מכרו מניות, קנו דירות ופרעו משכנתאות • בכנס אנשי האנשים של גלובס הסביר יבגני דיברוב מדוע דווקא האפשרות למכור מניות סייעה להשאיר עובדים בחברה, מי קיבל עדיפות במענקים ולמה הוא מתעקש על עבודה מהמשרד",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-22T09:44:00+00:00"
-  },
-  {
-   "title": "מה הסתתר בעזרת הנשים בבית הכנסת?",
-   "link": "https://www.inn.co.il/flashes/1147198",
-   "summary": "בלשי המשטרה חשפו מאות כדורי אקסטזי, חומר החשוד כסם מסוג קריסטל ויותר מ-25 אלף שקלים במזומן בבית כנסת בטבריה. תושב העיר בן 20 נעצר.",
-   "source": "ערוץ 7",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-22T09:53:09+00:00"
-  },
-  {
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "source": "TechCrunch",
+   "title": "Live-action Legend of Zelda gets first trailer",
+   "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+   "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+   "source": "Ars Technica",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-21T21:35:40+00:00"
+   "published": "2026-12-22T19:30:18+00:00"
   },
   {
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-21T21:55:48+00:00"
-  },
-  {
-   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-   "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-   "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-22T10:18:30+00:00"
-  },
-  {
-   "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-   "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-   "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-22T09:56:59+00:00"
-  },
-  {
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-21T19:00:00+00:00"
-  },
-  {
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-21T23:05:26+00:00"
-  },
-  {
-   "title": "UN Security Council backs interim secretary-general",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-   "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+   "title": "As famine looms, the people of the world's youngest nation are losing hope",
+   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
    "source": "NPR News",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-22T04:12:42+00:00"
+   "published": "2026-12-22T14:43:21+00:00"
   },
   {
    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
@@ -261,26 +281,6 @@
    "topic": "business",
    "rtl": false,
    "published": "2026-12-22T10:12:07+00:00"
-  },
-  {
-   "title": "אחרי 4 שנים בלי בוס: הגוף שמנהל 173 מיליארד שקל בדרך להבראה",
-   "link": "https://www.ynet.co.il/economy/article/s1ohrfvzqx",
-   "summary": "שרת העבודה נעמה לזימי מינתה את פרופ' מומי דהן לראש ועדת האיתור למנכ\"ל לביטוח הלאומי, בניסיון לסיים פארסה פוליטית מביכה, להחזיר יציבות למוסד שמתקרב לגירעון, ולבחור מנהל מקצועי בהליך נקי ומהיר, אחרי שנים של מינויים שסוכלו, ממלאי מקום מתחלפים ואזהרות חמורות על קרן ההון המתרוקנת במהירות מסוכנת לכולם",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-22T05:46:40+00:00"
-  },
-  {
-   "title": "UK government borrows less than expected in November",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-22T10:32:49+00:00"
   }
  ]
 }
