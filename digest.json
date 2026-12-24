@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:46:38.128327+00:00",
- "generated_display": "Thursday, 24 December 2026 · 12:46",
+ "generated_at": "2026-12-24T19:42:30.031299+00:00",
+ "generated_display": "Thursday, 24 December 2026 · 21:42",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,74 +23,214 @@
  },
  "stories": [
   {
-   "title": "IDF bolsters security around Bethlehem as Christmas tourism shows signs of recovery",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919226",
-   "summary": "Incidents heightened concerns among the IDF, Shin Bet (Israel Security Agency), Israel Police, and political leadership that attacks on holy sites could rapidly escalate into broader crises.",
+   "title": "Along Israel's tense northern border, IDF warns another war with Hezbollah is looming - exclusive",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919287",
+   "summary": "Israeli military officials say another conflict will not be enough to secure lasting gains in Lebanon, with diplomacy and continued military pressure under Eisenkot needed to cement any achievements.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-24T09:08:46+00:00"
+   "published": "2026-12-24T16:59:13+00:00"
   },
   {
-   "title": "אזהרות צה\"ל, ומחאות האשפה: כך חיזבאללה מקשה עוד יותר על דייגי לבנון",
-   "link": "https://www.ynet.co.il/news/article/ryne00wqzqg",
-   "summary": "התקשורת הערבית מאשימה את ישראל במצוקת דייגי לבנון, ומתעלמת מהאיום של חיזבאללה על פרנסתם בשתי חזיתות: ביטחונית - דרך שימוש בסירות דיג אזרחיות לאיסוף מודיעין, וסביבתית - בעזרת תומכיו שחוסמים את מטמנת החוף \"קוסטה בראווה\" ומחריפים את משבר האשפה. וגם: חוק דיג חדש מסבך את המצב",
-   "source": "Ynet חדשות",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-24T15:00:00+00:00"
+  },
+  {
+   "title": "זה היה תחקיר מבהיל. ציבור גדול פועל להפוך את ישראל למדינת הלכה פשיסטית",
+   "link": "https://www.haaretz.co.il/digital/daily/2026-12-24/ty-article/.premium/000001a2-a87a-dba8-a5f6-adfa34db0000",
+   "summary": "השלטון בישראל התמלא בקיצונים ומקורבים – מה יעלה עכשיו בגורלם? וגם: תומכי טרור בוועדת הבריאות של הכנסת, עוד פרידה מקלינט איסטווד, המסעדות המבאסות והשירים המרימים של 2026, מתכונים לשבת וסוכני AI לקינוח | היום ביומית",
+   "source": "הארץ",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-24T10:32:33+00:00"
+   "published": "2026-12-24T16:20:58+00:00"
   },
   {
-   "title": "תיעוד דרמטי: כוחות הביטחון עצרו תושב סורי שסיפק נשק שהוברח לישראל",
-   "link": "https://www.israelhayom.co.il/news/defense/article/22131573",
-   "summary": "תושב הכפר חצ'ר, שהבריח אמצעי לחימה לחייל צה\"ל שפעל בשטח סוריה, יואשם • לפי החשד, החייל הבריח את הנשק שקיבל לישראל ומכר אותו לחשודים תמורת עשרות אלפי שקלים • בפרשה נעצרו עשרות חשודים, בהם חיילים בשירות קבע ובמילואים ואזרחים ישראלים וסורים",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-24T08:39:10+00:00"
-  },
-  {
-   "title": "Israel's health, welfare systems under growing strain as doctors leave, poverty persists",
-   "link": "https://www.jpost.com/israel-news/article-919221",
-   "summary": "In 2023, Israel's poverty rate based on disposable income stood at 17.2%, compared to an OECD average of 11.5%. Only the US and Costa Rica recorded higher poverty rates.",
+   "title": "Schumer accuses Nvidia's Jensen Huang of breaking US export law with chip shipments to China",
+   "link": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-919324",
+   "summary": "Schumer called it \"an unfathomable failure of enforcement by the Trump administration\" and urged Congress to pass export control bills.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-24T08:52:57+00:00"
+   "published": "2026-12-24T18:46:35+00:00"
   },
   {
-   "title": "יהודייה נכנסה לחברון \"לצרכים אישיים\" - וחולצה בידי צה\"ל",
-   "link": "https://www.ynet.co.il/news/article/bk9hvhqbmg",
-   "summary": "הישראלית הגיעה במהלך הלילה לעיר הפלסטינית שנמצאת בשטח A. מנגנוני הביטחון הפלסטיניים זיהו את מוצאה, והזעיקו את כוחות הביטחון שחילצו אותה",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-24T07:38:55+00:00"
-  },
-  {
-   "title": "לא רק לשאול שאלות: 5 דברים שלא ידעתם ש-Muse יכול לעשות",
-   "link": "https://www.israelhayom.co.il/tech/how-to/article/22131907",
-   "summary": "השמירות שלכם באינסטגרם יכולות להפוך למסלול טיול, וקבוצות הדירות בפייסבוק - להתראה אישית • אלה השימושים הפחות מוכרים בסוכן ה-AI של מטא, שהושק בישראל החודש",
+   "title": "לא תל אביב ולא הרצליה: העיר שבמקום הראשון בהכנסה ממוצעת לנפש",
+   "link": "https://www.israelhayom.co.il/lifestyle/article/22136376",
+   "summary": "דוח הלמ\"ס החדש מציג פער של יותר מפי שישה בין הערים הגדולות בישראל: ביישוב שבפסגה מגיעה ההכנסה החודשית לנפש ל-13,647 שקלים • מי סוגרת את הטבלה (2,151 שקלים)? כל הפרטים",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-24T09:38:33+00:00"
+   "published": "2026-12-24T16:26:45+00:00"
   },
   {
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "title": "המילה שלא נאמרה בפגישת איזנקוט-טראמפ היא אולי הבשורה האמיתית",
+   "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22135910",
+   "summary": "צמד המילים \"מדינה פלסטינית\" כלל לא עלה לשולחן במאר-א-לאגו, עדות לכיוון שבו צועדים נשיא ארה\"ב וראש ממשלת ישראל • צה\"ל נקלע למלכוד פוליטי על רקע ההסכם הקואליציוני • ואיזה מבחן עומד בפני המפלגות הערביות בדרך לשותפות אמיתית",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-24T17:59:21+00:00"
+  },
+  {
+   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-24T08:44:03+00:00"
+   "published": "2026-12-24T17:33:06+00:00"
+  },
+  {
+   "title": "תושב עכו נעצר בחשד לאיומים על ח\"כ יונתן שלו ובני משפחתו",
+   "link": "https://www.ynet.co.il/news/article/hk65wkjzxe",
+   "summary": "החשוד, בן 35, אותר ועוכב לחקירה, לאחר שעל פי החשד פיזר איומים ברשתות החברתיות ובשיחה טלפונית. ביום השבעת הממשלה, הגיש קצין הכנסת תלונה למשטרה בגין איומים על חייו של חבר הכנסת, סביב נושא מתווה הגיוס",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-24T18:50:11+00:00"
+  },
+  {
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-24T17:14:35+00:00"
+  },
+  {
+   "title": "גורם ממשלתי על שב\"כ: \"האורגן המסוכן בישראל\" | כך נחשף חוסר האונים מול פשעי השנאה",
+   "link": "https://www.ynet.co.il/news/article/syx47nqbmx",
+   "summary": "אחרי שבועיים של התקפות גזעניות נגד אזרחים ערבים, דיון בין-משרדי ראשון יתקיים ביום ראשון. למשטרה אין בפועל זיהוי פנים או רוגלות - ואיש אינו מבקש לערב את שב\"כ של דוד זיני. הטור המלא - מחר במוסף לשבת של \"ידיעות אחרונות\"",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-24T17:05:02+00:00"
+  },
+  {
+   "title": "המוני מפגינים ניסו להגיע לטייבה; טיבי הרגיע: \"אנחנו לא רוצים שום חיכוך\"",
+   "link": "https://www.walla.co.il/news/israel/383967702",
+   "summary": "מפגיני ימין ניסו להגיע הערב (חמישי) לביתו של חבר הכנסת אחמד טיבי בטייבה כדי למחות נגד ממשלת איזנקוט. בעקבות זאת, מאות מתושבי העיר התאספו בכניסה לטייבה ובסביבת ביתו של חבר הכנסת. לקראת המחאה המתוכננת הציבה המשטרה מחסומים מכביש 57 לכיוון טייבה, ואינה מאפשרת מעבר כלי רכב לעיר, בניסיון למנוע חיכוך בין המפגינים לתושבים.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-24T19:06:35+00:00"
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-24T18:00:00+00:00"
+  },
+  {
+   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-24T16:38:02+00:00"
+  },
+  {
+   "title": "UK city council tells Christmas markets not to be too Christian: report",
+   "link": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report",
+   "summary": "A Liverpool City Council equality impact assessment reportedly warned Christmas markets that focusing solely on Christmas may exclude other faiths.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-24T19:10:39+00:00"
+  },
+  {
+   "title": "מושיק רוט חתום על הארוחה היקרה בישראל: מה אוכלים ב־1,900 שקל?",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568922#utm_source=RSS",
+   "summary": "השף מעוטר המישלן משיק בתל אביב ארוחה חדשה בת 14 מנות במחיר של 1,900 שקל לסועד, לפני יין, והוא לא מתכוון להתנצל • בשיחה עם גלובס הוא מפרק את מחיר הארוחה, מדבר על התבגרות הקהל הישראלי ומסביר למה הטרואר שלו משתרע בין הים הצפוני ללבנט",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-24T16:42:00+00:00"
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-24T10:50:37+00:00"
+  },
+  {
+   "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
+   "link": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
+   "summary": "Prominent educator Katharine Birbalsingh discusses Britain's changing culture after parents learned only halal turkey was served at a school Christmas lunch.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-24T18:28:26+00:00"
+  },
+  {
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-24T11:30:18+00:00"
+  },
+  {
+   "title": "באיזו שעה הכי כדאי לכם לקנות מניות?",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568853#utm_source=RSS",
+   "summary": "נתונים של איזו יחידה צבאית נחשפו השבוע כחלק ממתקפת סייבר • איזה חוק מתכוונים במשרד התחבורה לבטל בקרוב? • וגם: מהו היום הכי עמוס בכבישי ישראל • החידון הכלכלי",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-24T16:36:00+00:00"
+  },
+  {
+   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-24T18:10:23+00:00"
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-24T14:40:34+00:00"
   },
   {
    "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
@@ -103,184 +243,44 @@
    "published": "2026-12-24T10:03:23+00:00"
   },
   {
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-24T10:00:51+00:00"
-  },
-  {
-   "title": "הבורסה נסחרת ביציבות; מניות השבבים הדואליות מטפסות",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568764#utm_source=RSS",
-   "summary": "שינויים קלים בבורסה בתל אביב • קמטק, נובה וטאואר מטפסות אחרי העליות בסקטור השבבים בוול סטריט • מדד הבנייה בירידה לאחר הערכת החסר שמעניק בית ההשקעות איי.בי.איי לענף הבנייה • נופר אנרג'י מזנקת ומדווחת על הסכמים לרכישת נכסי אנרגיה מתחדשת באירופה ונג'ריישן קפיטל קופצת ורושמת מחזור מסחר גבוה פי 2 מהממוצע היומי שלה • ארה\"ב וסין האריכו את הפסקת האש במלחמת הסחר בחצי שנה • הדולר נחלש ל־3.29 שקלים ומחירי הנ",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-24T10:07:00+00:00"
-  },
-  {
-   "title": "\"איימו וקיללו\": מטופלים יהודים תקפו צוות רפואי ערבי במרפאת \"טרם\" במודיעין",
-   "link": "https://www.walla.co.il/news/israel/383967605",
-   "summary": "שני צעירים שהגיעו לקבל טיפול במרפאת \"טרם\" במודיעין תקפו בקללות ובאיומים הלילה (חמישי) את עובדי המוקד הרפואי בשל מוצאם הערבי, בשל כך, הנהלת \"טרם\" הודיעה שהגישה תלונה במשטרה והאבטחה סביב המרפאה תוגברה. התוקפים אינם תושבי העיר. \"הנהלת טרם מגנה בתוקף את אירוע האלימות המילולית החמור שהתרחש הלילה כלפי הצוות הרפואי במוקד במודיעין. זוהי תופעה פסולה וחמורה שעמה מתמודדת מערכת הבריאות בישראל, ואין להשלים עמה",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-24T10:44:38+00:00"
-  },
-  {
-   "title": "זו היתה שנה משמימה, וכשלא היה משעמם היה נורא. סיכום שנת המסעדנות 2026",
-   "link": "https://www.haaretz.co.il/food/restaurants-reviews/2026-12-24/ty-article-magazine/.highlight/000001a2-a1ea-db7b-a9b7-e9ea7b9b0000",
-   "summary": "היכן היתה הארוחה הטובה של השנה, מי גבה 342 שקל על פילה בר ים ואיך קרה שדווקא בכניסה לטייבה נפתחה המסעדה המסעירה ביותר בישראל? הטוב, הרע והמופרך במסעדות ישראל ב־2026",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-24T06:15:00+00:00"
-  },
-  {
-   "title": "Peru landslide death toll jumps as rescue efforts continue",
-   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-24T03:38:18+00:00"
-  },
-  {
-   "title": "שטראוס השלימה את רכישת השליטה בחברת החטיפים פריטו-ליי",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568815#utm_source=RSS",
-   "summary": "בעקבות המהלך, צפויה שטראוס לרשום בדוחותיה הכספיים לשנת 2026 רווח חשבונאי חד-פעמי של 630-650 מיליון שקל • השלמת העסקה מגיעה כחודשיים לאחר ששטראוס הציגה את התוכנית האסטרטגית שלה לשנים הקרובות, במסגרתה היא מתכננת להשקיע יותר מ-2 מיליארד שקל בישראל",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-24T07:44:00+00:00"
-  },
-  {
-   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-   "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-24T09:46:32+00:00"
-  },
-  {
-   "title": "נכנסת לתחום המשלוחים: קבוצת פז רוכשת את יאנגו דלי",
-   "link": "https://www.ynet.co.il/economy/article/hjqa0b9zmx",
-   "summary": "פז רכשה את מלוא הבעלות על חברת המשלוחים תמורת 17 מיליון שקל. מחזור המכירות השנתי של יאנגו דלי עומד על 200 מיליון שקל, אך היא מפסידה כ-20-30 מיליון שקל ובכוונת פז להביא אותה לאיזון במהירות",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-24T07:58:24+00:00"
-  },
-  {
-   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-   "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-   "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-24T10:34:32+00:00"
-  },
-  {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-23T18:51:10+00:00"
-  },
-  {
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-24T10:00:00+00:00"
-  },
-  {
-   "title": "אחרי שקיצצה כבר 21 אלף עובדים - ענקית הטק שוקלת לפטר 41 אלף נוספים",
-   "link": "https://www.ynet.co.il/economy/article/bkzmrv9wqe",
-   "summary": "מאחורי ההתייעלות האגרסיבית של אורקל מסתתר ההימור המסוכן שלה על ה-AI: התחייבויות של מאות מיליארדים הממומנות בחוב, תלות קריטית ב-OpenAI ומניה שאיבדה יותר מ-60% משיאה. במקביל, לפי תחקיר בביזנס אינסיידר, מתארים העובדים תרבות קיצונית ואכזרית במסגרתה הם נאלצים לעבוד 100 שעות בשבוע, כשחלקם לוקחים כדורים ממריצים כדי לעמוד ביעדים",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-24T07:00:03+00:00"
-  },
-  {
-   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-   "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "title": "Council seeks to reassure people over bank details request",
+   "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
    "source": "BBC Business",
    "lang": "en",
    "topic": "business",
    "rtl": false,
-   "published": "2026-12-24T10:01:04+00:00"
+   "published": "2026-12-24T15:44:29+00:00"
   },
   {
-   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
-   "source": "Al Jazeera",
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "source": "BBC Business",
    "lang": "en",
-   "topic": "world",
+   "topic": "business",
    "rtl": false,
-   "published": "2026-12-24T05:45:04+00:00"
+   "published": "2026-12-24T19:16:27+00:00"
   },
   {
-   "title": "האיום הקוונטי מתקרב: וואטסאפ משדרגת את ההגנה על ההודעות שלכם",
-   "link": "https://www.ynet.co.il/digital/technews/article/bj00pli9zxx",
-   "summary": "פלטפורמת המסרים של מטא החלה להטמיע הצפנה פוסט-קוונטית, שנועדה להגן על ההתכתבויות שלכם מפני מתקפות של מחשבים קוונטיים עתידיים. העדכון יופעל בהדרגה ובאופן אוטומטי, ללא צורך בשינוי הגדרות האפליקציה. גם בישראל כבר נערכים לאיום החדש",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-24T08:38:18+00:00"
-  },
-  {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-23T22:19:38+00:00"
-  },
-  {
-   "title": "Claude is refusing to do a ton of math now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-23T15:13:22+00:00"
-  },
-  {
-   "title": "One of the most intricate planetary missions ever stung by its own complexity",
-   "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
    "source": "Ars Technica",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-23T19:00:10+00:00"
+   "published": "2026-12-24T18:44:38+00:00"
+  },
+  {
+   "title": "משבר ב\"אבא חטוב\": עובדים טוענים לחובות כלפיהם ודורשים למנות נאמן",
+   "link": "https://www.ynet.co.il/economy/article/rkhncfczxl",
+   "summary": "פרסום ראשון: 13 עובדים טוענים לחוב של כ-900 אלף שקל כלפיהם ולנושים נוספים, ומבקשים דיון בהול בנושא. מהחברה נמסר: \"החברה ובעלת מניותיה משקיעות מאמצים ניכרים ומשמעותיים במטרה להביא לשיקומה\"",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-24T12:37:33+00:00"
   }
  ]
 }
