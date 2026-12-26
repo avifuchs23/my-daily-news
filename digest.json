@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T10:27:37.948428+00:00",
- "generated_display": "Saturday, 26 December 2026 · 12:27",
+ "generated_at": "2026-12-26T18:30:37.574633+00:00",
+ "generated_display": "Saturday, 26 December 2026 · 20:30",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,134 +23,244 @@
  },
  "stories": [
   {
-   "title": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919394",
-   "summary": "IDF forces track balloons crossing from Egypt until they land near Nahal Oz, prompting Atid LaOtef to warn against containment.",
+   "title": "'Just a Hand on a Knee': Israeli singer Elit Tod turns trauma into catchy pop",
+   "link": "https://www.jpost.com/israel-news/culture/article-919406",
+   "summary": "On her debut album, 23-year-old Tel Aviv artist Elit Tod pairs upbeat melodies with unflinching lyrics about sexual harassment, religious identity, and the topics Israelis still treat as taboo.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-26T09:50:25+00:00"
+   "published": "2026-12-26T15:07:12+00:00"
   },
   {
-   "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919390",
-   "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
+   "title": "EU moves to restore ties with Israel as Eisenkot government commits to Gaza peace plan",
+   "link": "https://www.jpost.com/israel-news/article-919412",
+   "summary": "European Commission President Ursula von der Leyen said the incoming government presented an opportunity to reset relations, while the EU reaffirmed its \"unwavering commitment to Israel's security.\"",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-26T07:44:09+00:00"
+   "published": "2026-12-26T17:46:23+00:00"
   },
   {
-   "title": "בלוני ענק חדרו ממצרים לישראל - ונתפסו: \"ניסיון הברחה לעזה\" | תיעוד",
-   "link": "https://www.ynet.co.il/news/article/byuqlxtb7e",
-   "summary": "תקרית שלישית תוך חודש: תצפיות צה\"ל זיהו את הבלונים שחדרו לשטח ישראל ונחתו בנחל עוז. הכוחות עקבו אחרי תנועתם, הוקפצו למקום הנחיתה בנחל עוז - וניטרלו אותם. הפעם, דובר צה\"ל ציין בהודעה הרשמית שההברחה הייתה ממצרים - ולא מ\"הגבול המערבי\". מאחורי השיטה החדשה שמאתגרת את ישראל",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T08:16:19+00:00"
-  },
-  {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-26T09:35:19+00:00"
+   "published": "2026-12-26T16:48:08+00:00"
   },
   {
-   "title": "ישראלי נהרג במלון היוקרתי, בקפריסין דיווחו: \"נפל מגובה\"",
-   "link": "https://www.ynet.co.il/news/article/sy8nqw6zxl",
-   "summary": "גופת הישראלי אותרה במלון AMARA שבלימסול. משרד החוץ עדכן את משפחתו. בקפריסין לא שוללים שהוא שם קץ לחייו: \"שהה במקום עם קבוצת חברים, הנסיבות בבדיקה\"",
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "title": "האחראי על הכוונת פיגועים ביו\"ש: \"צה\"ל חיסל בעזה את ראש מטה הגדה בחמאס\"",
+   "link": "https://www.ynet.co.il/news/article/bk8dod6zqe",
+   "summary": "צה\"ל ושב\"כ הוציאו הודעה משותפת לפיה תקפו בכיר בארגון הטרור ברצועה. לפי הפלסטינים, מדובר במחבל ששוחרר בעסקת שליט. לאורך השבוע חוסלו ברצועה כ-30 מחבלים והותקפו שלושה מחסני אמל\"ח",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-26T09:52:36+00:00"
+   "published": "2026-12-26T17:27:09+00:00"
   },
   {
-   "title": "Japan's defence minister admits communication failures over soldier's death",
-   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T05:10:00+00:00"
-  },
-  {
-   "title": "מגפת האבולה בקונגו: יותר מ-7,000 בני אדם מתו",
-   "link": "https://www.israelhayom.co.il/news/world-news/article/22142720",
-   "summary": "התפרצות האבולה הקטלנית ביותר בתולדות הרפובליקה הדמוקרטית של קונגו חצתה רף מדאיג נוסף • לפי הנתונים הרשמיים שפורסמו מוקדם יותר השבוע, שיעור התמותה בקרב החולים המאומתים עומד על כ-50% • בישראל נשלל אתמול חשד נוסף להידבקות בנגיף",
-   "source": "ישראל היום",
+   "title": "האירוניה של כריסמס ונובי גוד",
+   "link": "https://www.ynet.co.il/news/article/rj6s6d6bxg",
+   "summary": "כריסמס הנוצרי לא מאיים על הזהות היהודית - בעוד דווקא נובי גוד החילוני עורר חששות ואף היה מבוזה. ישראלים רבים, כמו תמיד, רוצים להרגיש שהם אירופאים או לפחות אמריקאים. גם אם זה אומר לחגוג חג נוצרי",
+   "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-26T08:56:46+00:00"
+   "published": "2026-12-26T16:49:59+00:00"
   },
   {
-   "title": "בדרך לעזה: בלוני הברחה ממצרים נחתו בנחל עוז",
-   "link": "https://www.israelhayom.co.il/news/defense/article/22142659",
-   "summary": "תצפיות צה\"ל זיהו מספר בלונים שחצו את גבול מצרים ועקבו אחריהם עד לנחיתתם במרחב נחל עוז • כוחות הביטחון נטרלו את הבלונים, שנשאו כמות גדולה של סמים שיועדו להברחה לרצועת עזה • ראש מועצת שער הנגב: \"אירוע כזה מחייב בדיקה יסודית ותשובות ברורות לתושבים\"",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T08:13:05+00:00"
-  },
-  {
-   "title": "\"חשבנו שנעשה הון מתמלוגים\": המוזיקאי ששינה כיוון ורשם אקזיט של מאות מיליונים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568618#utm_source=RSS",
-   "summary": "\"ב–2011 הוצאתי אלבום עם חבר שהיה די.ג'יי בתיכון. אולפן גרמני בחר להפיק אותו והיינו על גג העולם. חשבנו שנעשה הון מתמלוגים, עד שהגיע צ'ק של שניים וחצי דולר\" • שיחה קצרה עם אסף אלוביק, מנכ\"ל וממייסדי Ora, המפתחת תשתיות לסוכני AI",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-26T08:30:00+00:00"
-  },
-  {
-   "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-   "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
    "source": "NY Times World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-26T08:11:54+00:00"
+   "published": "2026-12-26T16:53:01+00:00"
   },
   {
-   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-   "summary": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
-   "source": "NY Times World",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "source": "TechCrunch",
    "lang": "en",
-   "topic": "world",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-12-26T10:01:56+00:00"
+   "published": "2026-12-26T18:25:12+00:00"
   },
   {
-   "title": "מושיק רוט חתום על הארוחה היקרה בישראל: מה אוכלים ב־1,900 שקל?",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568922#utm_source=RSS",
-   "summary": "השף מעוטר המישלן משיק בתל אביב ארוחה חדשה בת 14 מנות במחיר של 1,900 שקל לסועד, לפני יין, והוא לא מתכוון להתנצל • בשיחה עם גלובס הוא מפרק את מחיר הארוחה, מדבר על התבגרות הקהל הישראלי ומסביר למה הטרואר שלו משתרע בין הים הצפוני ללבנט",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-26T06:10:00+00:00"
-  },
-  {
-   "title": "War and inflation define uncertain future prospects for Iranians",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-   "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+   "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
    "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-26T06:26:45+00:00"
+   "published": "2026-12-26T15:05:29+00:00"
+  },
+  {
+   "title": "בזכות גור לביא: מכבי תל אביב חזרה מפיגור ענק לניצחון על נס ציונה",
+   "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22144772",
+   "summary": "הצהובים כבר היו בפיגור של 18 נקודות, אך הישראלי עלה מהספסל ובהופעה מצוינת עם 16 נקודות הוביל לניצחון 68:77 • קיטון וואלאס בלט עם 17 נקודות",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-26T18:13:33+00:00"
+  },
+  {
+   "title": "ילד בן 10 נפצע קשה מירי בכפר כנא",
+   "link": "https://www.walla.co.il/news/israel/383967868",
+   "summary": "ילד בן 10 נפצע הערב (שבת) באורח קשה מירי לעבר מבנה בכפר כנא שבגליל התחתון. בשעה 19:41 התקבל דיווח במוקד מד\"א במרחב גלבוע על פציעתו. חובשים ופרמדיקים העניקו לו טיפול רפואי ופינו אותו לבית החולים האיטלקי בנצרת כשהוא מחוסר הכרה וסובל מפציעות חודרות בגופו.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-26T18:12:09+00:00"
+  },
+  {
+   "title": "כ-2,000 שוטרים ייפרסו ברחבי הארץ לקראת מחאות מוצאי שבת",
+   "link": "https://www.israelhayom.co.il/news/local/article/22144653",
+   "summary": "ראש הממשלה גדי איזנקוט הבטיח לשמור על זכותו של כל אזרח להפגין במסגרת החוק, אך הזהיר מפני \"הסתה מסוכנת ושקרית\" • הוא הכחיש כוונה לסגור את ערוץ 14 וגלי ישראל",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-26T18:05:12+00:00"
+  },
+  {
+   "title": "מאות מפגינים נגד הממשלה התכנסו בצומת קפלן בת\"א, כ־2,000 שוטרים מוצבים ברחובות",
+   "link": "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000",
+   "summary": "חברי הכנסת נתניהו ובן גביר ינאמו בצומת קפלן ■ איזנקוט: למילים יש משמעות, על כולנו להתעשת לפני שיתורגמו למעשים ■ לפי מעקב \"הארץ\", מאז החלו המחאות נגד ממשלת איזנקוט נעצרו 212 בני אדם, 113 מתוכם קטינים",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-26T17:54:23+00:00"
+  },
+  {
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-26T15:36:06+00:00"
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-26T17:10:46+00:00"
+  },
+  {
+   "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+   "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+   "summary": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-26T13:06:43+00:00"
+  },
+  {
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-26T13:13:59+00:00"
+  },
+  {
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-26T13:00:00+00:00"
+  },
+  {
+   "title": "בנק הפועלים זו רק ההתחלה: צמצום העובדים יגיע לכל חברות הפיננסים",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569040#utm_source=RSS",
+   "summary": "בנק הפועלים, מליבת המערכת הפיננסית של ישראל, הודיע בסוף השבוע בצורה פשוטה ובלי להסתתר: בגלל הבינה המלאכותית אנחנו לא צריכים כל כך הרבה עובדים • במהלך הזה הבנקים בארץ הולכים אחרי הבנקים בעולם, שאחד אחרי השני הודיעו בשנה האחרונה על צמצום של אלפי עובדים",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-26T18:27:00+00:00"
+  },
+  {
+   "title": "נתתי לצוות של סוכני בינה מלאכותית 1,000 דולר למסחר במניות. הם הפסידו שליש מהסכום",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568327#utm_source=RSS",
+   "summary": "הסוכנים ניהלו את תיק ההשקעות שלי במשך שבועות • אסטרטגיות ההשקעה שלהם נעו בין גישה שמרנית לנטילת סיכונים ברוח \"חיים רק פעם אחת\"",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-26T18:00:00+00:00"
+  },
+  {
+   "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+   "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-26T12:38:11+00:00"
+  },
+  {
+   "title": "מפקמן ועד GTA 6: הגיימר הישראלי שמשחק באמצעות העיניים בלבד",
+   "link": "https://www.ynet.co.il/digital/gaming/article/rjy6xqabml",
+   "summary": "יוחנן גלאי, תושב בני ברק בן 37 הסובל מניוון שרירים, מרותק לכסא גלגלים ומחובר למכונת הנשמה, מתקשר עם העולם רק באמצעות תנועות העיניים. למרות זאת, בזכות מערכת שפיתח ב-AI, הוא מצליח לשחק במשחקי מחשב. הפיתוח פורץ הדרך הוצג באירוע גיימינג וחדשנות מיוחד בחברת Appcharge",
+   "source": "Ynet טכנולוגיה",
+   "lang": "he",
+   "topic": "tech",
+   "rtl": true,
+   "published": "2026-12-26T11:33:47+00:00"
+  },
+  {
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-26T18:08:04+00:00"
+  },
+  {
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-26T12:00:00+00:00"
   },
   {
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -163,76 +273,6 @@
    "published": "2026-12-26T09:50:53+00:00"
   },
   {
-   "title": "What’s happening along the Sudan-Ethiopia border?",
-   "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T09:48:32+00:00"
-  },
-  {
-   "title": "מתנחלים תקפו תושב אבו גוש בגדה: \"שמעתי אותם אומרים: 'הוא מת, בואו נלך'\"",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b176-df37-aff6-bbf6427a0000",
-   "summary": "אליאס סראחנה, בן 57, בא לשתול צמחים בחלקתו ליד ההתנחלות אפרת. לדבריו שישה צעירים, אחד מהם רעול פנים, ריססו עליו גז, חבטו בידו בקרש והטיחו אבן בראשו. שכניו פינו אותו כשהוא מדמם מראשו לקבלת טיפול רפואי",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T08:47:15+00:00"
-  },
-  {
-   "title": "Are influencers changing the way we see car boot sales?",
-   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-26T07:11:56+00:00"
-  },
-  {
-   "title": "לפחות 115 הרוגים אחרי ארבעה ימים רצופים של גשם בבירת קונגו",
-   "link": "https://www.haaretz.co.il/news/world/africa/2026-12-26/ty-article/000001a2-b128-dba8-a5f6-bdfa9dd60000",
-   "summary": "ברחבי קינשסה עוברים עשרות ערוצים של נהרות שעלו על גדותיהם וגרמו למפולות בוץ ולקריסה של מבנים רבים. \"הבית שלי קרס כשהבת שלי הייתה בפנים. היא קראה לי שאציל אותה אבל לא היה לי איך\", סיפר תושב",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T07:55:24+00:00"
-  },
-  {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T09:09:57+00:00"
-  },
-  {
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-25T23:25:29+00:00"
-  },
-  {
-   "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-   "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
-   "summary": "Christian Concern warns \"Silent Night\" and \"O Come All Ye Faithful\" may vanish from Scottish school assemblies under new guidance on religious observance.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T01:43:40+00:00"
-  },
-  {
    "title": "\"קנינו שטח ב-300 אלף שקל, אף אחד לא רצה לגור כאן. היום בית פה עולה 12 מיליון\"",
    "link": "https://www.ynet.co.il/economy/article/76xex6m0s",
    "summary": "הם הכירו בגיל 15 בקורס דוגמנות, ומאז הם בלתי נפרדים - בבית ובעסק. פנינה ושרון חושפים את המתכון לזוגיות ועבודה משותפת, מספרים למה הבת בת ה-27 מסרבת לעזוב את הפינוקים של אמא, ומסבירה מדוע השכונה היוקרתית שלהם נסגרת לכניסת זרים בכל סופ\"ש בהוראת ראש העיר. משפחת מזרחי על הספה",
@@ -241,46 +281,6 @@
    "topic": "business",
    "rtl": true,
    "published": "2026-12-26T06:00:00+00:00"
-  },
-  {
-   "title": "A look back at the European unicorns of 2026",
-   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-25T23:45:00+00:00"
-  },
-  {
-   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-25T13:00:00+00:00"
-  },
-  {
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-25T12:00:00+00:00"
-  },
-  {
-   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-   "summary": "This holiday season, give the gift of repairability.",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-25T11:00:28+00:00"
   }
  ]
 }
