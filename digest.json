@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:30:37.574633+00:00",
- "generated_display": "Saturday, 26 December 2026 · 20:30",
+ "generated_at": "2026-12-27T10:36:27.852304+00:00",
+ "generated_display": "Sunday, 27 December 2026 · 12:36",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,34 +23,224 @@
  },
  "stories": [
   {
-   "title": "'Just a Hand on a Knee': Israeli singer Elit Tod turns trauma into catchy pop",
-   "link": "https://www.jpost.com/israel-news/culture/article-919406",
-   "summary": "On her debut album, 23-year-old Tel Aviv artist Elit Tod pairs upbeat melodies with unflinching lyrics about sexual harassment, religious identity, and the topics Israelis still treat as taboo.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-26T15:07:12+00:00"
-  },
-  {
-   "title": "EU moves to restore ties with Israel as Eisenkot government commits to Gaza peace plan",
-   "link": "https://www.jpost.com/israel-news/article-919412",
-   "summary": "European Commission President Ursula von der Leyen said the incoming government presented an opportunity to reset relations, while the EU reaffirmed its \"unwavering commitment to Israel's security.\"",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-26T17:46:23+00:00"
-  },
-  {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2026-12-26T16:48:08+00:00"
+   "published": "2026-12-27T09:13:58+00:00"
+  },
+  {
+   "title": "לפרוץ את גבולות הפעולה: היעד מאחורי חיסול רמטכ\"ל חיזבאללה",
+   "link": "https://www.ynet.co.il/news/article/skkzshaz7g",
+   "summary": "חיסולו של בכיר ארגון הטרור מסמן ניסיון ישראלי להשתחרר מהמגבלות שנכפו על צה\"ל בעת האחרונה, בין היתר על ידי ממשל טראמפ, ולהפוך את סיכול האיומים הרב זירתי לכלי שגרתי - אך בלי להפר את הפסקת האש או את התיאום עם ארה\"ב. ההיערכות לתגובת חיזבאללה, הלחץ על איראן - ושאלת האישור מוושינגטון",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-27T10:18:40+00:00"
+  },
+  {
+   "title": "Losing a finger, eyesight: Two teenagers injured at right-wing protests against gov't in Tel Aviv",
+   "link": "https://www.jpost.com/israel-news/article-919450",
+   "summary": "Emergency surgery performed early Sunday morning on the 19-year-old revealed severe damage to one of his eyes, with doctors concerned that he could permanently lose his vision in the affected eye.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-27T09:48:40+00:00"
+  },
+  {
+   "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919466",
+   "summary": "Israel also carried out more than 17 airstrikes on the Shaara Heights in eastern Lebanon, with eight fighter jets taking part in the attacks, two security sources and witnesses told Reuters.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-27T09:27:22+00:00"
+  },
+  {
+   "title": "חיסול אבו עיסא: ארבע אפשרויות לחיזבאללה - ולכולן יש מחיר",
+   "link": "https://www.israelhayom.co.il/news/defense/article/22147848",
+   "summary": "נעים קאסם נקרע בין הלחץ להגיב לבין המאבק הפנימי בביירות, שבו יריביו דורשים לפרק את הארגון מנשקו • הבלגה, פגיעה בכוחות צה\"ל, פיגוע בחו\"ל או ירי רקטות: מה ישרת את הארגון, ומה עלול להמיט עליו תגובה ישראלית רחבה",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-27T09:50:44+00:00"
+  },
+  {
+   "title": "אחרי חיסול רמטכ\"ל חיזבאללה: צה\"ל תוקף בעומק לבנון",
+   "link": "https://www.israelhayom.co.il/news/defense/article/22148040",
+   "summary": "לאחר אזהרת פינוי לתושבי הכפר נבי שית, דווח בכלי תקשורת ערביים על תקיפות ישראליות • נשיא לבנון גינה את התקיפות: \"הפרה בלתי מקובלת\" • ראש הממשלה הבהיר כי ישראל תמשיך לפעול נגד איומים על ביטחונה",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-27T09:17:57+00:00"
+  },
+  {
+   "title": "מוחמד ואביגיל בראש, נאיה נכנסת לעשירייה: השמות הנפוצים לתינוקות בשנת 2026",
+   "link": "https://www.walla.co.il/news/israel/383967940",
+   "summary": "אביגיל ומוחמד ממשיכים להוביל את רשימת השמות הנפוצים לתינוקות בישראל בשנת 2026, כך עולה מנתוני רשות האוכלוסין וההגירה שמפורסמים היום (ראשון) לקראת סיום השנה האזרחית. לפי הרישומים במרשם האוכלוסין וההגירה 1,179 בנות נקראו אביגיל ו-1,684 בנים נקראו מוחמד. לצד השמות ששמרו על מקומם בצמרת, נרשמו גם שינויים בדירוג, ובהם עלייתם של אריאל וליה וכניסתה של נאיה לעשירייה בקרב הבנות היהודיות.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-27T08:21:52+00:00"
+  },
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T08:33:11+00:00"
+  },
+  {
+   "title": "\"נבחר ציבור אמור לנוע בחופשיות\": הוארך מעצרי החשודים בתקיפה ואיומים נגד שלו וגולן",
+   "link": "https://www.ynet.co.il/news/article/hjbpm8a11xg",
+   "summary": "שון גרובמן (30) הוא תושב אזור החשוד כי ירק על רכבו של חבר הכנסת הצעיר מהקואליציה, ניסה לבעוט בו ואף לפתוח בכוח את הדלת. הוא יישאר במעצר, וכך גם מור מרדכי פרנקו (29) מבת ים החשוד בשליחת הודעות מאיימות לשר לביטחון הפנים. השופט טרם קיבל את הסרטון שלטענת המשטרה מציג את תקיפת הח\"כ",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-27T10:02:16+00:00"
+  },
+  {
+   "title": "How Ukraine Is Fighting Russia Around the World",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+   "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T10:00:59+00:00"
+  },
+  {
+   "title": "כמה מרוויחים האנשים שמנהלים את ההון של המשפחות העשירות בישראל ולמה כולם רוצים לקנות אותם",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001568970#utm_source=RSS",
+   "summary": "הפניקס בדרך לרכוש את הפמילי אופיס של רני עטר לפי שווי של עד 400 מיליון שקל, העסקה השלישית שלה בתחום רק השנה • האם פמילי אופיס יהיו היעד הבא של המוסדיים אחרי סוכנויות הביטוח? • גלובס צולל לתעשיית ניהול העושר שמתנהלת הרחק מאור הזרקורים: איך ייתכן שדווקא מנהלי ההשקעות שנוגעים בסכומים הגדולים ביותר יכולים לפעול עם אפס פיקוח? וכמה כסף מרוויח בשנה מנהל עושר?",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-27T09:36:00+00:00"
+  },
+  {
+   "title": "הפגין בקפלן וסיים באיכילוב: חבר מועצה מנתיבות ״נפגעתי מפרש״",
+   "link": "https://www.walla.co.il/sheva/israel/383967947",
+   "summary": "חבר מועצת העיר נתיבות, ישראל חניה, נפצע אמש (שבת) במהלך הפגנת הימין שהתקיימה בצומת קפלן בתל אביב, ופונה לקבלת טיפול רפואי בבית החולים איכילוב. לדבריו, הוא נפגע מפרש משטרתי במהלך האירועים שהתרחשו במקום. צוותי מד\"א העניקו לו טיפול ופינו אותו לבית החולים, שם אושפז להמשך טיפול.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-27T08:50:46+00:00"
+  },
+  {
+   "title": "הישראלית הזו ירדה ביותר מ־40% השנה. האם היא תהיה יעד רכישה?",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569067#utm_source=RSS",
+   "summary": "במדור השבועי של גלובס בדקנו מה קרה למניות הישראליות הבולטות בוול סטריט בסוף השבוע • טידס זינקה בכ־70% במחזור מסחר חריג וללא סיבה ברורה • וויקס עלתה למרות הליך משפטי וסומנה כיעד אפשרי לרכישה • ונאייקס השלימה גיוס חוב של 300 מיליון שקל",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-27T09:30:00+00:00"
+  },
+  {
+   "title": "Will Serbia’s New Government Take On Russia?",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T05:01:22+00:00"
+  },
+  {
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T07:31:29+00:00"
+  },
+  {
+   "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T09:41:08+00:00"
+  },
+  {
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T02:42:33+00:00"
+  },
+  {
+   "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+   "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+   "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-27T09:00:30+00:00"
+  },
+  {
+   "title": "המלחמה במעלימי המס: רשות המסים תבדוק 100% מהדיווחים בעזרת AI",
+   "link": "https://www.ynet.co.il/economy/article/yokra15002211",
+   "summary": "עד היום נבדקו לעומק רק 4% מהדוחות. מערכת חדשה תעבור על כל הדוחות, תצליב עם דוחות עבר ומידע ברשת. הצפי: תוספת של מיליארדי שקלים בשנה לקופת המדינה",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-27T05:16:58+00:00"
+  },
+  {
+   "title": "\"פרנואידי מדי\": קלוד משנה נתונים ללא ידיעת המשתמשים",
+   "link": "https://www.ynet.co.il/digital/technews/article/bkxl11bc11qx",
+   "summary": "חוקר מאוניברסיטת סטנפורד גילה כי קלוד הסיר מידע חיוני מנתוני אימון של מודל שפיתח, ככל הנראה משיקולי בטיחות, מבלי ליידע אותו. מתברר שגם באנתרופיק מתמודדים עם עשרות עד מאות מקרים דומים, שבהם סוכני AI שינו נתונים בניגוד לרצונם של החוקרים",
+   "source": "Ynet טכנולוגיה",
+   "lang": "he",
+   "topic": "tech",
+   "rtl": true,
+   "published": "2026-12-27T08:16:52+00:00"
+  },
+  {
+   "title": "ממלא מקום מנהל רשות מקרקעי ישראל, יהודה אליהו, פורש מהתפקיד",
+   "link": "https://www.ynet.co.il/economy/article/bjbbq8a11ml",
+   "summary": "אליהו הודיע ביום חמישי האחרון בכנס של עובדי רמ\"י בת\"א כי בכוונתו לסיים את תפקידו ולא להתמודד על מינוי קבע. זאת, לאחר חודשים של מחלוקות סביב מינויו, שבמהלכם אף זומן לשימוע אצל שר השיכון הקודם חיים כץ. אחד המועמדים האפשריים להחליפו הוא מנכ\"ל משרד השיכון יהודה מורגנשטרן",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-27T09:03:07+00:00"
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-26T21:30:32+00:00"
   },
   {
    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -63,134 +253,24 @@
    "published": "2026-12-26T16:00:00+00:00"
   },
   {
-   "title": "האחראי על הכוונת פיגועים ביו\"ש: \"צה\"ל חיסל בעזה את ראש מטה הגדה בחמאס\"",
-   "link": "https://www.ynet.co.il/news/article/bk8dod6zqe",
-   "summary": "צה\"ל ושב\"כ הוציאו הודעה משותפת לפיה תקפו בכיר בארגון הטרור ברצועה. לפי הפלסטינים, מדובר במחבל ששוחרר בעסקת שליט. לאורך השבוע חוסלו ברצועה כ-30 מחבלים והותקפו שלושה מחסני אמל\"ח",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T17:27:09+00:00"
-  },
-  {
-   "title": "האירוניה של כריסמס ונובי גוד",
-   "link": "https://www.ynet.co.il/news/article/rj6s6d6bxg",
-   "summary": "כריסמס הנוצרי לא מאיים על הזהות היהודית - בעוד דווקא נובי גוד החילוני עורר חששות ואף היה מבוזה. ישראלים רבים, כמו תמיד, רוצים להרגיש שהם אירופאים או לפחות אמריקאים. גם אם זה אומר לחגוג חג נוצרי",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T16:49:59+00:00"
-  },
-  {
-   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-   "source": "NY Times World",
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "source": "BBC Business",
    "lang": "en",
-   "topic": "world",
+   "topic": "business",
    "rtl": false,
-   "published": "2026-12-26T16:53:01+00:00"
+   "published": "2026-12-27T07:22:19+00:00"
   },
   {
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "source": "TechCrunch",
-   "lang": "en",
+   "title": "40 שנה למהפכת הסלולר בישראל – איך הסמארטפון ישנה את חיינו בעשור הבא?",
+   "link": "https://www.ynet.co.il/digital/article/bkrwwwfzql",
+   "summary": "הטלפון הנייד ינהל עבורנו משימות, המכוניות יקבלו מידע זו מזו וגם באמצע המדבר נוכל להישאר מחוברים. 40 שנה אחרי שהטלפון הסלולרי הראשון הגיע לישראל, אנחנו עומדים בפני מהפכת תקשורת נוספת. לקראת ועידת עתיד התקשורת של ישראל של פלאפון, מבט על הטכנולוגיות שעשויות לשנות את חיי היומיום שלנו בשנים הקרובות",
+   "source": "Ynet טכנולוגיה",
+   "lang": "he",
    "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-26T18:25:12+00:00"
-  },
-  {
-   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-   "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T15:05:29+00:00"
-  },
-  {
-   "title": "בזכות גור לביא: מכבי תל אביב חזרה מפיגור ענק לניצחון על נס ציונה",
-   "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22144772",
-   "summary": "הצהובים כבר היו בפיגור של 18 נקודות, אך הישראלי עלה מהספסל ובהופעה מצוינת עם 16 נקודות הוביל לניצחון 68:77 • קיטון וואלאס בלט עם 17 נקודות",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
    "rtl": true,
-   "published": "2026-12-26T18:13:33+00:00"
-  },
-  {
-   "title": "ילד בן 10 נפצע קשה מירי בכפר כנא",
-   "link": "https://www.walla.co.il/news/israel/383967868",
-   "summary": "ילד בן 10 נפצע הערב (שבת) באורח קשה מירי לעבר מבנה בכפר כנא שבגליל התחתון. בשעה 19:41 התקבל דיווח במוקד מד\"א במרחב גלבוע על פציעתו. חובשים ופרמדיקים העניקו לו טיפול רפואי ופינו אותו לבית החולים האיטלקי בנצרת כשהוא מחוסר הכרה וסובל מפציעות חודרות בגופו.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T18:12:09+00:00"
-  },
-  {
-   "title": "כ-2,000 שוטרים ייפרסו ברחבי הארץ לקראת מחאות מוצאי שבת",
-   "link": "https://www.israelhayom.co.il/news/local/article/22144653",
-   "summary": "ראש הממשלה גדי איזנקוט הבטיח לשמור על זכותו של כל אזרח להפגין במסגרת החוק, אך הזהיר מפני \"הסתה מסוכנת ושקרית\" • הוא הכחיש כוונה לסגור את ערוץ 14 וגלי ישראל",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T18:05:12+00:00"
-  },
-  {
-   "title": "מאות מפגינים נגד הממשלה התכנסו בצומת קפלן בת\"א, כ־2,000 שוטרים מוצבים ברחובות",
-   "link": "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000",
-   "summary": "חברי הכנסת נתניהו ובן גביר ינאמו בצומת קפלן ■ איזנקוט: למילים יש משמעות, על כולנו להתעשת לפני שיתורגמו למעשים ■ לפי מעקב \"הארץ\", מאז החלו המחאות נגד ממשלת איזנקוט נעצרו 212 בני אדם, 113 מתוכם קטינים",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-26T17:54:23+00:00"
-  },
-  {
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T15:36:06+00:00"
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T17:10:46+00:00"
-  },
-  {
-   "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
-   "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
-   "summary": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T13:06:43+00:00"
-  },
-  {
-   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-   "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-   "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T13:13:59+00:00"
+   "published": "2026-12-27T00:44:00+00:00"
   },
   {
    "title": "One company says Congress just gave it a green light for deep-sea mining",
@@ -201,86 +281,6 @@
    "topic": "tech",
    "rtl": false,
    "published": "2026-12-26T13:00:00+00:00"
-  },
-  {
-   "title": "בנק הפועלים זו רק ההתחלה: צמצום העובדים יגיע לכל חברות הפיננסים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569040#utm_source=RSS",
-   "summary": "בנק הפועלים, מליבת המערכת הפיננסית של ישראל, הודיע בסוף השבוע בצורה פשוטה ובלי להסתתר: בגלל הבינה המלאכותית אנחנו לא צריכים כל כך הרבה עובדים • במהלך הזה הבנקים בארץ הולכים אחרי הבנקים בעולם, שאחד אחרי השני הודיעו בשנה האחרונה על צמצום של אלפי עובדים",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-26T18:27:00+00:00"
-  },
-  {
-   "title": "נתתי לצוות של סוכני בינה מלאכותית 1,000 דולר למסחר במניות. הם הפסידו שליש מהסכום",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568327#utm_source=RSS",
-   "summary": "הסוכנים ניהלו את תיק ההשקעות שלי במשך שבועות • אסטרטגיות ההשקעה שלהם נעו בין גישה שמרנית לנטילת סיכונים ברוח \"חיים רק פעם אחת\"",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-26T18:00:00+00:00"
-  },
-  {
-   "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-   "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-26T12:38:11+00:00"
-  },
-  {
-   "title": "מפקמן ועד GTA 6: הגיימר הישראלי שמשחק באמצעות העיניים בלבד",
-   "link": "https://www.ynet.co.il/digital/gaming/article/rjy6xqabml",
-   "summary": "יוחנן גלאי, תושב בני ברק בן 37 הסובל מניוון שרירים, מרותק לכסא גלגלים ומחובר למכונת הנשמה, מתקשר עם העולם רק באמצעות תנועות העיניים. למרות זאת, בזכות מערכת שפיתח ב-AI, הוא מצליח לשחק במשחקי מחשב. הפיתוח פורץ הדרך הוצג באירוע גיימינג וחדשנות מיוחד בחברת Appcharge",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-26T11:33:47+00:00"
-  },
-  {
-   "title": "Boxing Day sales footfall down 11% year on year",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-26T18:08:04+00:00"
-  },
-  {
-   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-   "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-26T12:00:00+00:00"
-  },
-  {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-26T09:50:53+00:00"
-  },
-  {
-   "title": "\"קנינו שטח ב-300 אלף שקל, אף אחד לא רצה לגור כאן. היום בית פה עולה 12 מיליון\"",
-   "link": "https://www.ynet.co.il/economy/article/76xex6m0s",
-   "summary": "הם הכירו בגיל 15 בקורס דוגמנות, ומאז הם בלתי נפרדים - בבית ובעסק. פנינה ושרון חושפים את המתכון לזוגיות ועבודה משותפת, מספרים למה הבת בת ה-27 מסרבת לעזוב את הפינוקים של אמא, ומסבירה מדוע השכונה היוקרתית שלהם נסגרת לכניסת זרים בכל סופ\"ש בהוראת ראש העיר. משפחת מזרחי על הספה",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-26T06:00:00+00:00"
   }
  ]
 }
