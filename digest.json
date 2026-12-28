@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T12:03:55.350039+00:00",
- "generated_display": "Monday, 28 December 2026 · 14:03",
+ "generated_at": "2026-12-28T23:33:47.406150+00:00",
+ "generated_display": "Tuesday, 29 December 2026 · 01:33",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,64 +23,234 @@
  },
  "stories": [
   {
-   "title": "Israel to delay Spanish ambassador's return until Sánchez leaves office, Feijóo takes power",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919547",
-   "summary": "Jerusalem wants Spain's incoming government to take credit for the ambassador's return, denying outgoing PM Pedro Sánchez a final political victory.",
-   "source": "Jerusalem Post",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "source": "TechCrunch",
    "lang": "en",
-   "topic": "israel",
+   "topic": "tech",
    "rtl": false,
-   "published": "2026-12-28T05:58:48+00:00"
+   "published": "2026-12-28T20:33:01+00:00"
   },
   {
-   "title": "האובססיה של החות'ים לישראל - וה\"ריאיון\" עם נתניהו: \"רודף אחר אשליה\"",
-   "link": "https://www.ynet.co.il/news/article/r1opejkfme",
-   "summary": "ארגון הטרור ממשיך לעסוק בישראל, למרות שירד מהכותרות בארץ. בתוכנית הלייט נייט של החות'ים \"אל-חאסל\", המשודרת בכלי תקשורת המזוהה עימם, פורסמו לאחרונה תכנים מסיתים נגד ישראל, ואף נערך \"ריאיון\" עם נתניהו שזויף באמצעות בינה מלאכותית, ושבו תקפו אותו בחריפות: \"מטרתנו - ישראל הגדולה\"",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-28T22:30:28+00:00"
+  },
+  {
+   "title": "בין איילון להר המכוש והדאחייה: האזהרה של איזנקוט והחזיתות הבוערות",
+   "link": "https://www.ynet.co.il/news/article/s11t0mlgqx",
+   "summary": "ראש הממשלה הזהיר שאויבי ישראל מזהים בשסע הפנימי את נקודת התורפה שלה. הצפון דרוך אחרי חיסול רמטכ\"ל חיזבאללה, וטראמפ שוב אותת על אפשרות לפגיעה בהר המכוש: \"יש פעילות מועטה מאוד, גם זה לא טוב\". בעזה נערך צה\"ל לחידוש אפשרי של האש - וביו\"ש טרם נעצרו חשודים בתכנון הפיגוע",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-28T11:33:34+00:00"
+   "published": "2026-12-28T22:39:30+00:00"
   },
   {
-   "title": "Liberman, Zamir appoint new IDF Central Command, HR chiefs, leaving Avi Bluth's future unclear",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919559",
-   "summary": "An IDF statement did not mentioמ Bluth's future role, and multiple IDF sources said that this could be an open question for months.",
-   "source": "Jerusalem Post",
-   "lang": "en",
-   "topic": "israel",
-   "rtl": false,
-   "published": "2026-12-28T09:24:46+00:00"
-  },
-  {
-   "title": "\"אמירה שגויה, אני חוזר ממנה\": עמית בכר מתנצל אחרי הסערה בכנסת",
-   "link": "https://www.israelhayom.co.il/news/politics/article/22157714",
-   "summary": "ראש לשכת עורכי הדין טען כי התכוון לומר ש\"אין שום דבר יהודי באלימות גזענית\" • לדבריו, הביקורת הופנתה למיעוט מהמשתתפים בדיון, ולא לכלל נכי צה\"ל והלומי הקרב",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-28T11:15:36+00:00"
-  },
-  {
-   "title": "מדיניות לפיד החדשה: הגבלת הפעילות הרשמית מול מפלגות רדיקליות בעולם",
-   "link": "https://www.ynet.co.il/news/article/hjoa25kzqg",
-   "summary": "פרסום ראשון: שר החוץ שיגר מברק לנציגויות בעולם, וקבע קווים מנחים לעבודה מול גורמים פוליטיים מקומיים: התייעצות עם הקהילות היהודיות, אי-שימוש בישראל לקבלת הכשר פוליטי, ואי-התערבות במערכות בחירות. זאת ברקע קשריו של השר לשעבר שיקלי עם מפלגות ימין קיצוני באירופה - שגררו ביקורת חריפה",
+   "title": "נכנס בנקודת שפל: שלושת האתגרים של \"הדובר הלאומי\" הגרי",
+   "link": "https://www.ynet.co.il/news/article/rj6anzlmmg",
+   "summary": "דובר צה\"ל לשעבר נכנס לתפקיד כשמעמדה של ישראל בעולם נמוך מאי-פעם, ובפניו יעמדו מספר אתגרים מרכזיים: איחוד גופי הסברה עם אגו, ניהול מלחמות תודעה, והשבת \"ישראל הנורמלית\" לקהל העולמי. גורמים במשרד רה\"מ האשימו: ציפי חוטובלי השאירה פערים דרמטיים, היא השיבה: \"התמקדנו בדוברי אנגלית\"",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-28T08:29:03+00:00"
+   "published": "2026-12-28T20:54:17+00:00"
   },
   {
-   "title": "מייסד צ'ק פוינט: \"היום כל אחד יכול לקחת מודל LLM ולחפש חולשות\"",
-   "link": "https://www.israelhayom.co.il/business/article/22157877",
-   "summary": "גיל שוויד בוועידת \"עתיד התקשורת\": ארגון ממוצע בישראל מותקף כ-2,500 פעמים בשבוע, ומערכת החינוך כ-6,000 • לדבריו, בעידן ה-AI כל אחד יכול לחפש חולשות, אבל דווקא היתרון של ישראל ביזמות \"עולה לשמיים\" • סגן נשיא גוגל העולמית, מאיר ברנד: \"אסור לנוח על זרי הדפנה\"",
+   "title": "השקל נחלש והמשקיעים דרוכים: האתגר הכפול שמשאיר אחריו נגיד בנק ישראל",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569285#utm_source=RSS",
+   "summary": "ברקע הודעת העזיבה המפתיעה של פרופ' אמיר ירון, הדולר קפץ והבורסה ירדה עם פתיחת המסחר, אך הסערה האמיתית עוד לפנינו • הנגיד הבא ייכנס לתפקיד בשיא מאבקי התקציב, עם איום בעלייה של יחס החוב־תוצר וחשש מעלייה באינפלציה",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-28T16:30:00+00:00"
+  },
+  {
+   "title": "Karhi proposes nationwide pork ban to strengthen Israel’s Jewish identity",
+   "link": "https://www.jpost.com/israel-news/article-919631",
+   "summary": "The former communications minister argued that banning pig farming and the sale and import of pork products would help preserve Israel’s Jewish identity.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-28T22:12:42+00:00"
+  },
+  {
+   "title": "Why Trump's Cuba offensive is both an opportunity and a risk for Israel - analysis",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
+   "summary": "Trump's strikes on Cuba undercut claims Israel drags the US into wars and hit an Iranian ally, but risk draining munitions, political capital, and focus needed to finish the job in Iran.",
+   "source": "Jerusalem Post",
+   "lang": "en",
+   "topic": "israel",
+   "rtl": false,
+   "published": "2026-12-28T18:02:42+00:00"
+  },
+  {
+   "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T23:27:05+00:00"
+  },
+  {
+   "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+   "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T22:50:07+00:00"
+  },
+  {
+   "title": "בפורטלנד התייאשו מדני אבדיה: \"צריך להביא לו מהפנט\"",
+   "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22162848",
+   "summary": "בפודקאסט \"Rip City Wrap-Up\" דנו על אחוזי העונשין הרעים של האולסטאר והעלו הצעה לא שגרתית, שכללה את המנטליסט הישראלי-אמריקני שמגיע לקבוצות ספורט ברחבי ארצות הברית: \"שיבדוק מה קורה שם\"",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-28T11:40:33+00:00"
+   "published": "2026-12-28T21:25:42+00:00"
+  },
+  {
+   "title": "התקשורת מתמקדת באלימות, אבל מתעלמת מהסיבה האמיתית למחאה",
+   "link": "https://www.israelhayom.co.il/opinions/article/22160165",
+   "summary": "המאבק נגד הממשלה הוא גם מאבק על דמותה היהודית והדמוקרטית של ישראל • העיסוק בגילויי האלימות בשולי ההפגנות מסיט את תשומת הלב מהמסרים המרכזיים של ההפגנות ומהקריאה לאחדות",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-28T21:00:00+00:00"
+  },
+  {
+   "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+   "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+   "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-28T15:46:39+00:00"
+  },
+  {
+   "title": "אלפי שריפות, נזק צפוי של מיליארדים ורק 29 פקחי שטח: משבר הפסולת בישראל",
+   "link": "https://www.walla.co.il/news/israel/383968244",
+   "summary": "שריפות הפסולת הבלתי חוקיות אחראיות לפליטת 72% מהחומרים המסרטנים בישראל, כך עולה מנתוני המשרד להגנת הסביבה שהוצגו לקראת דיון החירום שקיימה ועדת הפנים והגנת הסביבה של הכנסת. אל מול ממדי התופעה, המדינה מציבה 29 פקחי שטח בלבד במשטרה הירוקה, שכמעט אינם פועלים בלילות ובסופי שבוע, ו-15 תקנים ביחידת ינשו\"ף – ללא סמכויות חקירה או הוצאת צווי ניקיון, כך עולה ממסמך עמותת \"אזרחים למען אוויר נקי\".",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-28T15:04:21+00:00"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T20:28:25+00:00"
+  },
+  {
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T23:12:47+00:00"
+  },
+  {
+   "title": "הכנסת אישרה: מירי רגב, יעקב ברדוגו ולימור סון הר מלך יכהנו כסגני היו\"ר",
+   "link": "https://www.maariv.co.il/breaking-news/article-1403437",
+   "summary": "",
+   "source": "מעריב",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-28T22:08:07+00:00"
+  },
+  {
+   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+   "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T18:41:07+00:00"
+  },
+  {
+   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+   "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T23:01:08+00:00"
+  },
+  {
+   "title": "פרטים חדשים על ביקור סם אלטמן בישראל",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569291#utm_source=RSS",
+   "summary": "לגלובס נודע שבמסגרת הגעתו של מנכ\"ל OpenAI לישראל, הוא מתכנן להיפגש עם בכירים במשק • ההערכה בתעשייה: ענקית ה־AI מנסה להרחיב שיתופי פעולה עם חברות מקומיות",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-28T15:48:00+00:00"
+  },
+  {
+   "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+   "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+   "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-28T12:07:00+00:00"
+  },
+  {
+   "title": "על רקע הודעת ההתפטרות של הנגיד: המסחר בבורסה ננעל בירידות",
+   "link": "https://www.ynet.co.il/economy/article/bkigyqkz7l",
+   "summary": "מדד ת\"א 35 ירד ב-0.32%, ת\"א 125 ב-0.62% ות\"א 90 ב-1.52%. מדד הנדל\"ן הוביל את הירידות עם 1.77%, מדד הבנקים כמעט שלא זז. הדולר נסחר סביב 3.33 שקלים והאירו סביב 3.55 שקלים",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-28T16:05:04+00:00"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-28T15:13:10+00:00"
+  },
+  {
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-28T15:13:05+00:00"
   },
   {
    "title": "נערך ליום שבו ה-AI יתקוף: האחוזה המבוצרת של סם אלטמן נחשפת",
@@ -93,174 +263,14 @@
    "published": "2026-12-28T10:00:04+00:00"
   },
   {
-   "title": "לפיד: על הנציגויות להתייעץ עם הקהילה היהודית על קשר עם מפלגות קיצוניות",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bbe2-da91-afeb-fbff9a620000",
-   "summary": "בתגובת־נגד להתקרבות הממשלה היוצאת לימין הקיצוני באירופה, הנחה שר החוץ את הדיפלומטים למנוע שימוש בקשרים עם ישראל לצורך הענקת הכשר פוליטי למפלגות קיצוניות. לפיד גם אסר על התערבות במערכות בחירות זרות",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-28T10:04:56+00:00"
-  },
-  {
-   "title": "החוזים על הנאסד\"ק יורדים בכ-1% אחרי הודעת טראמפ על תקיפה בקובה",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569057#utm_source=RSS",
-   "summary": "החוזים על ה-S&P 500 יורדים בכ-0.6% • בורסות אסיה נסחרות בירידות • המשקיעים בתל אביב יגיבו להודעת הפרישה המפתיעה של נגיד בנק ישראל, הדולר מתחזק בחדות מול השקל לרמה של 3.33 שקלים • וגם: המשקיע הפסימי שמהמר נגד אקוסיסטם ה-AI מסמן את מניית השבבים המועדפת עליו",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-28T10:35:00+00:00"
-  },
-  {
-   "title": "המשטרה: 149 שוטרים נפצעו מתחילת הפגנות הימין נגד הממשלה",
-   "link": "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bb92-d3dc-a3ba-fbdbbf960000",
-   "summary": "בדיון בוועדה לביטחון הפנים בכנסת אמרו נציגי המשטרה כי נערכים להגן על שכונות המגורים הסמוכות להפגנות. היו\"ר מירב כהן: \"מה שקורה בגבעות יו\"ש הועתק גם לאיילון, הפורעים הגזענים הם כתם על מדינת ישראל\"",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-28T08:11:45+00:00"
-  },
-  {
-   "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "summary": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T11:58:06+00:00"
-  },
-  {
-   "title": "Will Serbia’s New Government Take On Russia?",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "summary": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T10:13:06+00:00"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T11:41:32+00:00"
-  },
-  {
-   "title": "The Pixel Tag is almost the best Android tracker around",
-   "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-   "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-28T12:00:00+00:00"
-  },
-  {
-   "title": "The AI race to where?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-28T12:00:00+00:00"
-  },
-  {
-   "title": "Japan executes man who stabbed 19 people in a care home",
-   "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T07:15:27+00:00"
-  },
-  {
-   "title": "ירידות בתל אביב בעקבות הודעת הפרישה של הנגיד; מדד ת\"א־נפט וגז נופל ב-3%",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569123#utm_source=RSS",
-   "summary": "מדד ת\"א 35 יורד בכ-1%, ת\"א 90 מאבד כ-1.8% • כל הסקטורים נסחרים באדום, מניות הנפט והביטוח בולטות בירידות • המסחר מתנהל בצל הודעת הפרישה של נגיד בנק ישראל • הדולר מתחזק מול השקל בשיעור חד של 1.5%, שערו נע סביב 3.32 שקלים • השווקים הגלובליים פתחו את שבוע המסחר האחרון של 2026 ברגל שמאל - החוזים בניו יורק אדומים",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-28T11:15:00+00:00"
-  },
-  {
-   "title": "Who is Radomir Saicic, Serbia’s new president?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-   "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T11:40:55+00:00"
-  },
-  {
-   "title": "Bernie Sanders calls for urgent guardrails on AI",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-   "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T11:24:12+00:00"
-  },
-  {
-   "title": "Trump says U.S. launched 'precision strike' against Cuba",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T08:20:42+00:00"
-  },
-  {
-   "title": "כשה–AI תוקף, הנייר מנצח: כך הפכה חרדת הסייבר למכונת כסף עבור חברות גוססות",
-   "link": "https://www.ynet.co.il/economy/article/h1sqng3117g",
-   "summary": "מנהלים בחברות הגדולות בעולם מורים לעובדים להדפיס רשומות קריטיות ולשמור אותן עמוק במגירה, למקרה שמתקפת סייבר תנעל את כל המערכות. המשקיעים הפרטיים הפכו את הפחד להימור: חברת המדפסות זירוקס זינקה ב–138% בתוך שמונה ימי מסחר, חברת הצילום קודאק עלתה ב–46% והמיקרופילם חוזר אחרי עשור וחצי",
+   "title": "שינויים בהרגלי הצריכה: הטרנדים של 2026 והתחזית ל-2027",
+   "link": "https://www.ynet.co.il/economy/article/yokra15004229",
+   "summary": "מהזריקות שמשנות את הרגלי האכילה והמראה, דרך השימוש בסוכני AI שמשנים את כללי הקנייה ועד התלות המוגזמת בשליחים עד הבית • 2026 טלטלה את עולם הצרכנות: מה נמשיך לקנות, על מה נוותר ואיך ייראו הרגלי הצריכה שלנו ב–2027?",
    "source": "Ynet כלכלה",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2026-12-28T09:32:19+00:00"
-  },
-  {
-   "title": "ב-2026 שילמנו הרבה יותר על סלולרי | אלו המכשירים הכי נמכרים",
-   "link": "https://www.ynet.co.il/economy/article/bjnrshawxl",
-   "summary": "הישראלים התנפלו ב-2026 על מכשירי הפרימיום גלקסי s26 אולטרה, אייפון 17 ו-18 פרו מקס, ושיאומי מוכרת סמארטפון ב-6,000 שקל. אחד מכל ארבעה סמארטפונים שנמכרו ברשתות אלקטרה עלה למעלה מ-4,000 שקל ומכירות המכשירים שמחירם מעל 5,000 שקל זינקו ב-41%",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-28T07:26:04+00:00"
-  },
-  {
-   "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
-   "link": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
-   "summary": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-28T07:17:38+00:00"
-  },
-  {
-   "title": "אפילו מנכ\"ל מיקרוסופט כבר לא בטוח שה-AI ישפר את חיינו",
-   "link": "https://www.ynet.co.il/digital/technews/article/hj9dv2yzmg",
-   "summary": "סאטיה נדלה מודה כי הוא תוהה אם האנושות באמת תצא נשכרת מהמהפכה הטכנולוגית. במאמר לסיכום השנה השווה נאדלה את עידן ה-AI לרנסנס, והזהיר כי הישגים טכנולוגיים אדירים אינם ערובה לחיים טובים יותר. במקביל, קרא לצייד את סוכני הבינה המלאכותית ב\"בלם חירום\"",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-28T10:25:17+00:00"
+   "published": "2026-12-28T22:00:00+00:00"
   },
   {
    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -271,16 +281,6 @@
    "topic": "business",
    "rtl": false,
    "published": "2026-12-28T09:25:52+00:00"
-  },
-  {
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-27T19:32:22+00:00"
   }
  ]
 }
