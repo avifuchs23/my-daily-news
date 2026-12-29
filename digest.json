@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T11:27:29.542779+00:00",
- "generated_display": "Tuesday, 29 December 2026 · 13:27",
+ "generated_at": "2026-12-29T20:59:20.054682+00:00",
+ "generated_display": "Tuesday, 29 December 2026 · 22:59",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,44 +23,204 @@
  },
  "stories": [
   {
-   "title": "Who is Shai Fisher, the youngest female MK in Israel's history? - explainer",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919648",
-   "summary": "Fisher, who was placed 24th on Prime Minister Gadi Eisenkot's Yashar party electoral list, is expected to enter the Knesset, following the resignation of the deputy PM under the Norwegian Law.",
+   "title": "Israel’s aliyah recession and the multimillion-shekel industry behind it",
+   "link": "https://www.jpost.com/aliyah/article-919739",
+   "summary": "Four consecutive years of declining immigration, conflicting official figures, and millions spent on encouraging aliyah raise uncomfortable questions about how Israel measures its Zionist success.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-29T07:11:14+00:00"
+   "published": "2026-12-29T19:33:33+00:00"
   },
   {
-   "title": "עם שני חתני פרס נובל: מפתחת הטיפול התרופתי לאוטיזם נכנסת לבורסה",
-   "link": "https://www.israelhayom.co.il/business/article/22165722",
-   "summary": "חברת הביוטכנולוגיה הישראלית NeuroNOS השלימה את המיזוג עם יוניבו ותוכל לגייס הון בבורסה בתל אביב • החברה מפתחת טיפול שנועד להשפיע על מאפייני הליבה של האוטיזם, ומתכננת לפנות למינהל המזון והתרופות האמריקאי ב-2027",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-29T10:02:12+00:00"
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-29T16:05:00+00:00"
   },
   {
-   "title": "'Grave and despicable': IDF legal chief condemns rising nationalist crime in West Bank",
-   "link": "https://www.jpost.com/israel-news/article-919662",
-   "summary": "The IDF’s first priority is to protect Israeli citizens, he said, but it must also uphold the law. Commitment to the law is “an inseparable part” of how the army carries out its missions, he said.",
+   "title": "Women breaking IDF glass ceilings in all arms of military",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919733",
+   "summary": "In June, the IDF announced that the first woman ever graduated from the incredibly intensive General Staff Reconnaissance Unit special forces course and will join operations in the future.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2026-12-29T09:30:39+00:00"
+   "published": "2026-12-29T18:23:42+00:00"
   },
   {
-   "title": "היועמ\"שית קוראת \"לפעול בדחיפות\" נגד המהומות בהפגנות: \"'מוות לערבים' - הסתה מסוכנת\"",
-   "link": "https://www.ynet.co.il/news/article/bk68me11z7g",
-   "summary": "גלי בהרב-מיארה גינתה בחריפות את האלימות נגד ערביי ישראל בהפגנות האופוזיציה, ואמרה בוועידת המשפט של לשכת עורכי הדין: \"אני מוטרדת. לא ייתכן שאזרח בישראל יהיה יעד לאלימות משום היותו ערבי\". היא בירכה על ביטול חוקי המהפכה המשפטית של ממשלת נתניהו: \"היו אנטי-דמוקרטיים\". פורר יקים \"צוות לייעול מערכת המשפט\", יו\"ר הכנסת קרא לכונן חוקה \"רזה\": \"בשלה העת\"",
+   "title": "ראש המל\"ל ייפגש עם ואנס. דיווח: \"טראמפ עדיין שוקל לחדש את הלחימה עם איראן\"",
+   "link": "https://www.ynet.co.il/news/article/b1urclwmxg",
+   "summary": "שבוע אחרי הפסגה במאר-א-לאגו, ראש המל\"ל ניצן אלון וסגן נשיא ארה\"ב יובילו את הדיאלוג האסטרטגי שעליו סיכמו איזנקוט וטראמפ. גורם ישראלי אישר ל-ynet את דבר הנסיעה. לפי אקסיוס, במוקד השיחות תעמוד איראן, כשטראמפ עדיין שוקל לחדש את המלחמה בשבועות הקרובים",
    "source": "Ynet חדשות",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2026-12-29T08:47:32+00:00"
+   "published": "2026-12-29T16:17:56+00:00"
+  },
+  {
+   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T20:32:19+00:00"
+  },
+  {
+   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+   "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T17:48:33+00:00"
+  },
+  {
+   "title": "חמאס החליט: אל-חיה ימשיך לעמוד בראש ארגון הטרור שנתיים נוספות",
+   "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22170512",
+   "summary": "לפי דיווח בעיתון הסעודי \"א-שרק אל-אווסט\", כהונתם של כלל חברי הלשכה המדינית הוארכה גם היא • הבחירות להנהגת חמאס צפויות להתקיים בסוף 2028 או בתחילת 2029 • ברקע ההחלטה: החיסולים הישראליים והמחלוקות הפנימיות בארגון",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-29T17:47:28+00:00"
+  },
+  {
+   "title": "התועלת האגבית שמאחורי חיסול רמטכ\"ל חיזבאללה",
+   "link": "https://www.israelhayom.co.il/news/defense/article/22170428",
+   "summary": "הסיכול בשבת הוא לא רק מכה מבצעית שמסכלת פיגועים בטווח המיידי, אלא שלב נוסף בפרימת הקשר בין איראן לחיזבאללה • חיסולי הרמטכ\"לים, בזה אחר זה, יוצרים תחושת נרדפות קבועה ותגובת שרשרת מערכתית של ערעור פנימי • בצה\"ל שקלו בין ההכרח המבצעי-ביטחוני לבין הנזק האגבי, ההכרח גבר",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-29T17:45:01+00:00"
+  },
+  {
+   "title": "Several Cuban Activists Arrested After U.S. Strike",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T19:54:01+00:00"
+  },
+  {
+   "title": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
+   "link": "https://www.ynet.co.il/news/article/r1mxvyzz7e",
+   "summary": "אישה ערבייה, אם חד-הורית לשלושה ילדים עם מוגבלויות מבאר שבע, גילתה שפורצים החריבו את ביתה, שפכו אקונומיקה וגנבו את כל חסכונותיה. לטענתה, קצין בילוש הציע לה להחליף צילינדר ולעבור דירה. \"ריסקו לי את החיים. בערב אני לא יוצאת מהבית ומסתגרת\". המשטרה: \"החקירה עודנה מתנהלת, לא נתייחס\"",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-29T20:13:58+00:00"
+  },
+  {
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "source": "BBC World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T20:40:58+00:00"
+  },
+  {
+   "title": "Why nuclear startups are supersizing their small modular reactors",
+   "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-29T16:17:00+00:00"
+  },
+  {
+   "title": "מפקידים 25 אלף שקל בשנה ולא מוכרים מניות: המשקיעים הצעירים סופרים שנה רביעית של רווחים",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569475#utm_source=RSS",
+   "summary": "נתוני שישה גופים ואפליקציות מסחר חושפים מה באמת עושים הצעירים בשוק ההון: מתחילים להשקיע עוד לפני הקריירה, בודקים את התיק הרבה יותר מהמבוגרים, וממעטים למכור • הם מציבים את מניות הטכנולוגיה בראש, ונוטשים את הזהב, הקריפטו והמניות הביטחוניות • וגם: כמה כסף הם משקיעים בממוצע בשנה • הבורסה בת\"א: מחזור המסחר היומי של משקיעי הריטייל זינק ב-66% תוך שנתיים ל-362 מיליון שקל",
+   "source": "גלובס",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-29T19:00:00+00:00"
+  },
+  {
+   "title": "אחרי \"אחמד טיבי התבלבל\": טלי גוטליב מכה שוב - והפעם עם \"יונתן הקטן\"",
+   "link": "https://www.walla.co.il/news/israel/383968511",
+   "summary": "חברת הכנסת טלי גוטליב ממשיכה בקריירה המוזיקלית שלה במליאת הכנסת. אחרי הלהיט \"אחמד טיבי התבלבל\", שהפך לוויראלי ברשתות החברתיות, אמש (שני) סיפקה גוטליב שיר נוסף, והפעם בהשראת שירי הילדים \"יונתן הקטן\" ו\"השפן הקטן\". במהלך הדיון על בחירת סגנים ליושב ראש הכנסת, סיפרה גוטליב כי היא מתקשה להבחין בין שני שירי הילדים וביקשה מיושב ראש הישיבה להעניק לה 15 שניות כדי להקדיש כמה מילים ליונתן שלו. \"בזכותך אני אזכ",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-29T19:18:04+00:00"
+  },
+  {
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+   "summary": "The Israeli military remains on the UN blacklist for grave violations against children.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T19:13:28+00:00"
+  },
+  {
+   "title": "השף שמאכיל את עזה יותר משלוש שנים: \"המטרה שלי היא שבתוך עשר שנים ייסגרו כל ארגוני הסיוע ברצועה\"",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article-magazine/.premium/000001a2-b91a-dba8-a5f6-bdda998f0000",
+   "summary": "שבעה מעובדיו של חוסה אנדרס, מייסד \"המטבח המרכזי העולמי\", נהרגו בתקיפת צה\"ל, אך הוא אינו מאשים בכך את העם הישראלי. בריאיון ל\"הארץ\" הוא מסביר מדוע הוא ממשיך לפעול בתיאום עם ישראל ומדוע פנה לנשיא הרצוג: \"אני קתולי, אבל סנטה קלאוס אמר לי שזה לא התחום שלו\"",
+   "source": "הארץ",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2026-12-29T12:18:31+00:00"
+  },
+  {
+   "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+   "link": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+   "summary": "Cuba's ambassador to Iran says Havana may launch a \"military strike against the U.S.\" after U.S. airstrikes hit a Havana naval shipyard and cut ties.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T20:33:17+00:00"
+  },
+  {
+   "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
+   "link": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
+   "summary": "Trump gathers the Shield of the Americas at Mar-a-Lago after U.S. strikes on Cuba, as CARICOM urges restraint and the U.N. Security Council meets.",
+   "source": "Fox News World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T20:03:37+00:00"
+  },
+  {
+   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+   "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2026-12-29T20:01:21+00:00"
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2026-12-29T13:00:00+00:00"
   },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -73,134 +233,44 @@
    "published": "2026-12-29T11:11:29+00:00"
   },
   {
-   "title": "כבר לא שרה? עידית סילמן מתקשה להיפרד מהתואר",
-   "link": "https://www.israelhayom.co.il/news/local/article/22164769",
-   "summary": "חברת הכנסת והשרה להגנת הסביבה לשעבר סיימה את תפקידה עם השבעת הממשלה החדשה - אך בעמוד הרשמי שלה ברשת X התואר עדיין נשאר • בעקבות ביקורת שהופנתה - בעמודי הפייסבוק והאינסטגרם נוסף הכיתוב \"בממשלת ישראל ה- 37\" • מטעם השרה לשעבר לא נמסרה תגובה",
-   "source": "ישראל היום",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-29T09:51:28+00:00"
-  },
-  {
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T11:22:35+00:00"
-  },
-  {
-   "title": "צעירה ישראלית נהרגה בתאונת טרקטורון בבטומי",
-   "link": "https://www.ynet.co.il/news/article/s1700ugbmxx",
-   "summary": "במוקד זק\"א פועלים לצד משרד החוץ כדי להסדיר את כל ההליכים להשבת גופת הצעירה, תושבת אשדוד, לקבורה בישראל",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-29T11:19:37+00:00"
-  },
-  {
-   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T10:04:29+00:00"
-  },
-  {
-   "title": "בהשקעה של 100 מיליון שקל: כך ייראו סניפי מקדונלד'ס אחרי הרכישה ע\"י אסף רפפורט",
-   "link": "https://www.ynet.co.il/economy/article/b13ovwwzql",
-   "summary": "הרשת יוצאת בתוכנית שדרוג בהשקעה גדולה: במסגרת המהלך ישופצו הסניפים, יוחלפו המטבחים ויוטמעו מערכות AI לשיפור הניקיון, היעילות והמשלוחים. במקביל, הרשת בוחנת הרחבת כשרות המהדרין, פתיחת סניפי דרייב-תרו והשקת מוצרים גלובליים לצד התאמות לחיך הישראלי כמו סופגניות ואוזני המן",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-29T10:18:25+00:00"
-  },
-  {
-   "title": "פנייה לצה\"ל: עבודות להקמת התנחלות ממערב לגוש עציון מסכנות שטח בעל חשיבות אקולוגית גדולה",
-   "link": "https://www.haaretz.co.il/nature/2026-12-29/ty-article/.premium/000001a2-c0bc-d7bb-afa6-f9bd5df40000",
-   "summary": "\"החברה להגנת הטבע\" דורשת להפסיק עבודות שמבוצעות מטעם המועצה האזורית גוש עציון בגבעות עדולם בטענה שהן בלתי חוקיות. \"אחד ממרחבי הטבע והמורשת הייחודיים בשפלת יהודה\"",
-   "source": "הארץ",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-29T11:22:01+00:00"
-  },
-  {
-   "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "summary": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
-   "source": "NY Times World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T09:18:35+00:00"
-  },
-  {
-   "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-   "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T09:05:38+00:00"
-  },
-  {
-   "title": "שתי צעירות אושפזו אחרי שהזריקו חומר הרזיה שמשווק בטלגרם - משרד הבריאות מזהיר",
-   "link": "https://www.walla.co.il/news/israel/383968385",
-   "summary": "שתי נשים צעירות אושפזו לאחרונה בבתי חולים במרכז הארץ בעקבות שימוש בחומר ניסיוני להרזיה שנמכר בשוק השחור. בעקבות המקרים פרסם היום (שלישי) משרד הבריאות אזהרה מפני שימוש ברטאטרוטייד (Retatrutide), חומר המוצע למכירה ברשתות החברתיות ובאתרי אינטרנט למרות שטרם אושר לשיווק בישראל או בעולם.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2026-12-29T09:40:05+00:00"
-  },
-  {
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-28T20:33:01+00:00"
-  },
-  {
-   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-   "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T06:57:28+00:00"
-  },
-  {
-   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-   "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
-   "source": "NPR News",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T11:20:54+00:00"
-  },
-  {
-   "title": "הנשק החדש של צה\"ל במלחמה מול חיזבאללה",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569372#utm_source=RSS",
-   "summary": "כותרות העיתונים בעולם: צה\"ל משתמש בטכנולוגיה של מכוניות אוטונומיות כדי להשמיד כטב\"מים של חיזבאללה, בינתיים ארגון הטרור מתמקד במלחמה במדינת לבנון, ובצרפת מסקרים את האלימות בהפגנות • גלובס מגיש מדי יום סקירה קצרה של ידיעות מעניינות מהתקשורת העולמית על ישראל",
+   "title": "הכשלים נחשפים: \"חיילים גילו על המלחמה ברשתות החברתיות\"",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569349#utm_source=RSS",
+   "summary": "תכנון חפוז, מחסור במיירטים וחשש מהדלפות: התחקיר שחושף את הכשלים בצבא ארה\"ב • טראמפ עדיין שוקל לתקוף באיראן בקרוב. ניצן אלון יגיע לפגישה באוהיו אצל סגן הנשיא עם משלחת של בכירים במערכת הביטחון • לאחר רצף החיסולים המסתורי, ובעקבות הפנייה הישירה של ארה\"ב להנהגת המשטר, באיראן מנסים להבין: מה וושינגטון מנסה להשיג? • דיווחים בלבנון: צה\"ל בגל תקיפות נוסף בדרום המדינה • סנטקום: צבא ארה\"ב השמיד כלי שיט בלתי",
    "source": "גלובס",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2026-12-29T10:11:00+00:00"
+   "published": "2026-12-29T20:36:00+00:00"
+  },
+  {
+   "title": "בניגוד לעצת הנגיד ובכירים באוצר: אבישר בן חורין החליטה לא להעלות את המע\"מ",
+   "link": "https://www.ynet.co.il/economy/article/bjmcch11mqg",
+   "summary": "שרת האוצר לירן אבישר בן חורין הודיעה כי העלאת המע\"מ לא על הפרק, בניגוד להערכת גורמי המקצוע באוצר שפורסמה אתמול ב-ynet, שלפיה לא יהיה מנוס מהעלאה ל-19% שתכניס 8.5 מיליארד שקל בשנה. הבעיה: הבור התקציבי הענק לא נעלם, והחלופות כואבות לא פחות - ביטול פטורים על מזון, העלאת מס הכנסה או גירעון וחוב גדלים, שייפגעו בציבור ובמשק הישראלי",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-29T15:06:02+00:00"
+  },
+  {
+   "title": "דני רופ ושותפו נקנסו בכ-50 אלף שקל: שיווקו מתחם פאדל בארה\"ב ללא תשקיף",
+   "link": "https://www.ynet.co.il/economy/article/by711qezmxe",
+   "summary": "רשות ניירות ערך הטילה עיצום כספי על החזאי, מחלוצי הענף בישראל, ושותפו ברשת PadelNet, לאחר שפרסמו ברשתות החברתיות הצעת השקעה במתחם פאדל בארה\"ב ללא תשקיף כחוק, תוך כדי שהם טוענים לתשואה פוטנציאלית של כ-35%. הרשות דחתה את טענותיהם כי פעלו בתום לב ולא גייסו משקיעים בפועל. רופ: \"לא ראינו מזה אגורה אחת\"",
+   "source": "Ynet כלכלה",
+   "lang": "he",
+   "topic": "business",
+   "rtl": true,
+   "published": "2026-12-29T14:41:03+00:00"
+  },
+  {
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "source": "BBC Business",
+   "lang": "en",
+   "topic": "business",
+   "rtl": false,
+   "published": "2026-12-29T16:18:28+00:00"
   },
   {
    "title": "בלי אפשרות לסרב: סוני תוכל להשתמש במידע של שחקני פלייסטיישן לאימון AI",
@@ -211,76 +281,6 @@
    "topic": "tech",
    "rtl": true,
    "published": "2026-12-29T10:47:36+00:00"
-  },
-  {
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "source": "BBC World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T09:13:04+00:00"
-  },
-  {
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-28T22:30:28+00:00"
-  },
-  {
-   "title": "במקום בנק ששולט, כרטיס האשראי ישלוט בו: הסכנות בעסקת ישראכרט וואן זירו",
-   "link": "https://www.ynet.co.il/economy/article/bj0iqezzxl",
-   "summary": "ישראכרט רוכשת את וואן זירו בעסקה של 750 מיליון שקל, שזוכה לברכת נגיד בנק ישראל. בטווח הקצר המיזוג צפוי ככל הנראה להזניק את התחרות ולהיטיב עם הצרכנים, אך בטווח הארוך הוא עלול ליצור מחדש ריכוזיות וניגודי עניינים - ולהחזיר דרך הדלת האחורית את האיחוד בין הבנקים לחברות האשראי שוועדת שטרום ביקשה לפרק",
-   "source": "Ynet כלכלה",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-29T09:29:12+00:00"
-  },
-  {
-   "title": "מקדונלד'ס בעידן אסף רפפורט: יוצאת להשקעה של 100 מיליון שקל בשדרוג הסניפים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569381#utm_source=RSS",
-   "summary": "התוכנית, שתחל בתחילת 2027 ותתקדם בהדרגה לאורך השנה, תכלול חידוש של מערך המטבחים, הטמעת מערכות טכנולוגיות חדשות ושינוי עיצוב המסעדות בהתאם לסטנדרטים של מקדונלד'ס העולמית",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2026-12-29T10:52:00+00:00"
-  },
-  {
-   "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-   "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-   "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2026-12-29T07:39:20+00:00"
-  },
-  {
-   "title": "\"תוכנת ריגול\": מנגנון איסוף המידע של קלוד מעורר סערה",
-   "link": "https://www.ynet.co.il/digital/technews/article/ryw6og11mxx",
-   "summary": "מפתחים חשפו רכיב סמוי באפליקציית קלוד, שהיה מסוגל לאסוף מידע נרחב על מחשבי המשתמשים, ממפרט החומרה ועד לפעילות המקלדת והעכבר. באנתרופיק טוענים כי מדובר בניסוי למניעת הונאות, אבל בעקבות הסערה הודיעה החברה על הסרת הרכיב ועל מחיקת המידע שנאסף",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-29T09:34:52+00:00"
-  },
-  {
-   "title": "Man who sofa surfed for two years calls for housing action",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
-   "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
-   "source": "BBC Business",
-   "lang": "en",
-   "topic": "business",
-   "rtl": false,
-   "published": "2026-12-29T07:10:17+00:00"
   }
  ]
 }
