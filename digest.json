@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T11:37:07.678861+00:00",
- "generated_display": "Friday, 01 January 2027 · 13:37",
+ "generated_at": "2027-01-01T21:03:47.822859+00:00",
+ "generated_display": "Friday, 01 January 2027 · 23:03",
  "site_title": "The Morning הבוקר",
  "demo": false,
  "topics": {
@@ -23,174 +23,234 @@
  },
  "stories": [
   {
-   "title": "Middle Israel: Cry, beloved Tel Aviv - opinion",
-   "link": "https://www.jpost.com/opinion/article-919984",
-   "summary": "On the face of it, this clash is about one man’s opportunism and one mob’s racism. But it's about much more than that, and the setting of Tel Aviv could hardly be more emblematic.",
+   "title": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920061",
+   "summary": "Israeli defense officials say Jerusalem is awaiting Trump’s decision, while preparing for possible responses by Iran and its regional allies.",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2027-01-01T10:45:28+00:00"
+   "published": "2027-01-01T18:36:04+00:00"
   },
   {
-   "title": "A year of paradoxes: Four lessons from 2026 that will shape Israel in 2027",
-   "link": "https://www.jpost.com/israel-news/article-919994",
-   "summary": "NATIONAL AFFAIRS: Israel emerged from 2026 militarily and economically resilient, but deeply divided at home and facing growing uncertainty over its ties with Washington.",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2027-01-01T16:56:47+00:00"
+  },
+  {
+   "title": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
+   "summary": "The strikes followed an IDF announcement earlier on Friday that it had killed Hamas terrorists in a central Gaza strike on Wednesday in a joint operation with the Shin Bet (Israel Security Agency).",
    "source": "Jerusalem Post",
    "lang": "en",
    "topic": "israel",
    "rtl": false,
-   "published": "2027-01-01T10:03:57+00:00"
+   "published": "2027-01-01T17:36:45+00:00"
   },
   {
-   "title": "עליות בתל אביב; מדד הבנייה קופץ ביותר מ-2%, ישראל קנדה מזנקת",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569899#utm_source=RSS",
-   "summary": "מדד ת\"א 35 עולה בכ-0.2% • המסחר מתנהל כשברקע המתיחות הגבוהה מול איראן • ישראל קנדה דיווחה כי תמכור 33% ממניות ICR פרויקטים וקומת משרדים תמורת כ-435 מיליון שקל • הבורסה בת\"א סיכמה את שנת 2026 עם תשואות מרשימות • וול סטריט ננעלה אמש באדום אך סיכמה שנה חיובית - אם כי ראלי סנטה קלאוס עלול לרדת מהשולחן • הדולר התחזק אתמול בחדות מול השקל, שערו נע סביב 3.38 שקלים",
-   "source": "גלובס",
-   "lang": "he",
-   "topic": "business",
-   "rtl": true,
-   "published": "2027-01-01T10:21:00+00:00"
-  },
-  {
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2027-01-01T10:41:37+00:00"
+   "published": "2027-01-01T20:52:08+00:00"
   },
   {
-   "title": "דיווח פלסטיני: לפחות 15 הרוגים בעזה - צה\"ל הודיע: חוסל מחבל שפשט לישראל ב-7 באוקטובר",
-   "link": "https://www.israelhayom.co.il/news/defense/article/22188786",
-   "summary": "לפי הדיווחים ברצועה, התקיפות בוצעו בנוסיראת, בדיר אל-בלח, בעיר עזה ובג'באליה, ובין ההרוגים מפקד בג'יהאד האסלאמי • בהודעה משותפת עם שב\"כ נמסר כי ראש חוליית נוח'בה ופעיל נוסף בזרוע הצבאית של חמאס נפגעו בתקיפה אווירית",
+   "title": "גל חיסולים ברצועת עזה: בין המחוסלים - צלף שפשט לישראל ב-7 באוקטובר",
+   "link": "https://www.israelhayom.co.il/news/defense/article/22191758",
+   "summary": "צה\"ל חיסל יותר מחמישה מחבלים מחמאס ומהג'יהאד האסלאמי בסדרת תקיפות מהאוויר • בין היתר חוסלו מפקד בזרוע הצבאית של הג'יהאד האסלאמי וצלף נוח'בה • לפי צה\"ל, המחבלים פעלו לשיקום היכולות הצבאיות של ארגוני הטרור ולקידום מתווי טרור, תוך הפרה שיטתית של הסכם הפסקת האש",
    "source": "ישראל היום",
    "lang": "he",
    "topic": "israel",
    "rtl": true,
-   "published": "2027-01-01T08:03:04+00:00"
+   "published": "2027-01-01T17:52:23+00:00"
   },
   {
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "title": "מהיום: OpenAI, גוגל ומטא חייבות לדווח כשה-AI מסתבך",
+   "link": "https://www.israelhayom.co.il/tech/tech-news/article/22192056",
+   "summary": "חוק ה-RAISE של מדינת ניו יורק נכנס לתוקף ומחייב מפתחות מודלי חזית לדווח על \"אירוע בטיחות קריטי\" בתוך 72 שעות, או בתוך 24 שעות במקרה של סכנה מיידית • OpenAI, גוגל, מטא, מיקרוסופט, אנתרופיק ו-SpaceX כבר נרשמו, אך ההגדרה הצרה והעובדה שהדוחות לא יפורסמו לציבור מעלות לא מעט סימני שאלה",
+   "source": "ישראל היום",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2027-01-01T20:56:55+00:00"
+  },
+  {
+   "title": "פחות ממלחמה רחבה, יותר ממבצע נקודתי: הספירה לאחור - וההמתנה להחלטת טראמפ",
+   "link": "https://www.ynet.co.il/news/article/hydje00rgqx",
+   "summary": "שעון החול התהפך, אבל בישראל מודים: \"לא יודעים מה יחליט טראמפ\". המערכה עשויה להימשך ימים ואף מעבר, משך הזמן תלוי בתגובת איראן ובגמישות שייתן הקונגרס החדש. בין האפשרויות: תקיפה בהר המכוש. זהו שינוי הגישה בישראל",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2027-01-01T20:10:52+00:00"
+  },
+  {
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "source": "BBC World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2027-01-01T11:03:29+00:00"
+   "published": "2027-01-01T20:09:27+00:00"
   },
   {
-   "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
-   "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
-   "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+   "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2027-01-01T19:23:44+00:00"
+  },
+  {
+   "title": "לפחות 20 הרוגים בתקיפות בעזה; צה\"ל טען: חוסלו 5 מחבלים",
+   "link": "https://www.walla.co.il/news/israel/383969024",
+   "summary": "צה\"ל הודיע הערב (שישי) כי חיסל יותר מחמישה מחבלים מחמאס ומהג'יהאד האסלאמי הפלסטיני בשורת תקיפות שבוצעו לאורך היום ברחבי רצועת עזה, בהם צלף שהשתתף בטבח 7 באוקטובר. מנגד, מנכ\"ל משרד הבריאות בעזה דיווח על 17 הרוגים פלסטינים מאז שעות הבוקר, וסגן נשיא הרשות הפלסטינית, חוסיין א-שייח', האשים את ישראל בהפרת הסכם הפסקת האש וקרא לקהילה הבינלאומית להתערב.",
+   "source": "וואלה",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2027-01-01T16:46:09+00:00"
+  },
+  {
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
    "source": "NY Times World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2027-01-01T10:41:08+00:00"
+   "published": "2027-01-01T20:25:15+00:00"
   },
   {
-   "title": "טיוטת חוק ההסדרים: רפורמה מבנית במערכת החינוך, הטבות למשרתי מילואים",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001569963#utm_source=RSS",
-   "summary": "לירן אבישר בן חורין הגישה את טיוטת חוברת ההחלטות של חוק ההסדרים שכוללת 75 רפורמות, לקראת אישור התקציב הדו־שנתי בממשלה בעוד כחודש • בין הרפורמות שיקודמו: שינוי מבני ברכבת ישראל, שינוי תגמול סוכני הביטוח, הסדרת שירות קבע קצר בצה\"ל, סיוע במימון חינוך לגיל הרך למשרתי מילואים, רפורמה מבנית במערכת החינוך, הטמעת AI במשרדי הממשלה ועוד • הטיוטה המלאה",
+   "title": "דגל \"ישראל\" עורר סערה בסוריה: \"מייצג את המדינה הדרוזית\"",
+   "link": "https://www.ynet.co.il/news/article/r13ivdhg7l",
+   "summary": "לבן, שני פסים כחולים - וחמישה כוכבים: לפי הדיווחים הדגל הונף בא-סווידא ע\"י \"המשמר הלאומי\" של מנהיג המתנגדים הדרוזים למשטר א-שרע. המושל הסורי תקף: \"מדינות לא מוקמות בתפירת דגלים - אינכם יכולים לתפור לגיטימיות\". שנתיים לנפילת משטר אסד, קראו הדרוזים לישראל: \"כבדו את התחייבויותיכם\"",
+   "source": "Ynet חדשות",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2027-01-01T19:26:10+00:00"
+  },
+  {
+   "title": "גל החיסולים בעזה: צה\"ל חיסל 5 מחבלים - בהם צלף שפשט לישראל ב-7 באוקטובר",
+   "link": "https://www.maariv.co.il/breaking-news/article-1404689",
+   "summary": "",
+   "source": "מעריב",
+   "lang": "he",
+   "topic": "israel",
+   "rtl": true,
+   "published": "2027-01-01T17:34:55+00:00"
+  },
+  {
+   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+   "source": "NY Times World",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2027-01-01T20:00:17+00:00"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2027-01-01T18:00:00+00:00"
+  },
+  {
+   "title": "מקומי, מיינסטרים והרבה זמרות: מה שמעו הישראלים ב-2026",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569918#utm_source=RSS",
+   "summary": "המוזיקה שצרכנו השנה נעה בין AI לאנושיות, ובין ישראל לעולם שמנגד: \"כבר אין בשורה אחת גדולה לכולם, כל אחד חווה איזה אלגוריתם פרטי\"",
    "source": "גלובס",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2027-01-01T10:15:00+00:00"
+   "published": "2027-01-01T18:35:00+00:00"
   },
   {
-   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-   "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
-   "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-   "source": "NY Times World",
+   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+   "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+   "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+   "source": "Al Jazeera",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2027-01-01T10:02:05+00:00"
+   "published": "2027-01-01T19:15:02+00:00"
   },
   {
-   "title": "המסלול שהכניס לחוסכים הישראלים כמעט פי שניים ב-2026",
-   "link": "https://www.israelhayom.co.il/business/article/22188984",
-   "summary": "המסלולים העוקבים אחר מדד S&P 500 הניבו תשואה שנתית של 11.9%, לעומת 6.3% במסלולים הכלליים • על כל מיליון שקל בחיסכון, מדובר בפער של 56 אלף שקל • גם בקרנות הפנסיה בלט היתרון של המסלולים בעלי החשיפה הגבוהה למניות, לפי הערכות ראשוניות של מיטב",
-   "source": "ישראל היום",
+   "title": "החל מ-319 אלף שקל: החלופה הצרפתית לטסלה ולחשמליות הסיניות",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569834#utm_source=RSS",
+   "summary": "הקרוס־אובר החדש של מותג הפרימיום מבית סיטרואן מציע עיצוב שאי־אפשר להתעלם ממנו, תא נוסעים מוקפד ונסיעה רגועה • השאלה היא כמה ישראלים מוכנים לשלם פרמיה כדי לא להיראות כמו כולם",
+   "source": "גלובס",
    "lang": "he",
-   "topic": "israel",
+   "topic": "business",
    "rtl": true,
-   "published": "2027-01-01T07:31:50+00:00"
+   "published": "2027-01-01T15:00:00+00:00"
   },
   {
-   "title": "טראמפ: \"אין תכנון מיידי\" | צה\"ל דוחף לפעולה באיראן, מול חלון הזדמנויות שנסגר",
-   "link": "https://www.ynet.co.il/news/article/yokra15008654",
-   "summary": "בצה\"ל סבורים כי יש לנצל את המאזן הפוליטי בארה\"ב לפני השבעת הקונגרס החדש, אך הנשיא שכבר ביטל תקיפות ברגע האחרון, ממשיך לשגר מסרים סותרים. \"לא הייתי מספר לכם אם היינו עומדים לעשות את זה\", אמר לכתבים בחגיגות השנה החדשה באחוזתו. במערכת הביטחון חוששים ממיסקלקולציה של טהרן, שמכנסת מפגש אזורי: \"לא נזנח את הדיפלומטיה, ולא ניכנע לתכתיבים\"",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2027-01-01T03:36:10+00:00"
+   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+   "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "tech",
+   "rtl": false,
+   "published": "2027-01-01T14:00:00+00:00"
   },
   {
-   "title": "החקלאים נגד שרת האוצר: \"זו לא רפורמה, זו פגיעה אסטרטגית בישראל\"",
-   "link": "https://www.walla.co.il/news/israel/383969003",
-   "summary": "ההנהגה החקלאית יוצאת במתקפה חריפה נגד שרת האוצר, לירן אבישר בן חורין, בעקבות הגשת חוק ההסדרים , שלטענתה צפוי לפגוע באופן משמעותי בענפי הפירות והירקות, הביצים והחלב. בהנהגה טוענים כי התוכנית שמקדמת הממשלה אינה רפורמה, אלא מהלך שעלול לפרק את התשתית החקלאית בישראל.",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2027-01-01T11:11:07+00:00"
-  },
-  {
-   "title": "25 תלמידים בכיתה ומענה אישי לכל ילד: השינוי שמקדמים משרדי החינוך והאוצר",
-   "link": "https://www.walla.co.il/news/israel/383969002",
-   "summary": "משרדי החינוך והאוצר הגיעו לסיכום על שינוי מבני במערכת החינוך והרחבת מודל החינוך המכיל לכלל בתי הספר וגני הילדים בישראל. במסגרת המהלך, שמקודם כחלק מטיוטת חוק ההסדרים, יוקטן מספר התלמידים בכיתות ל-25 ויפותחו מענים אישיים, רגשיים וטיפוליים לכל ילד. הסיכום הושג בין שרת החינוך עדי אלטשולר לשרת האוצר לירן אבישר בן חורין. לצורך יישום המהלך תגובש תוכנית רב-שנתית שתכלול תוספת תקציבית ייעודית, גיוס אנשי חינ",
-   "source": "וואלה",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2027-01-01T11:09:18+00:00"
-  },
-  {
-   "title": "בין טראמפ לקונגרס הדמוקרטי: הדילמה של איזנקוט לקראת תקיפה אפשרית באיראן",
-   "link": "https://www.ynet.co.il/news/article/sjc2jrngmx",
-   "summary": "פרסום ראשון: בעוד טראמפ מעוניין לנטרל את הגרעין והכלכלה האיראנית, 3 גורמים המקורבים לדמוקרטים מתריעים: חידוש המלחמה יהיה מכה קשה לאתחול היחסים עם ישראל ועלול לחסום אישור נשק וסיוע בקונגרס החדש",
-   "source": "Ynet חדשות",
-   "lang": "he",
-   "topic": "israel",
-   "rtl": true,
-   "published": "2027-01-01T07:53:45+00:00"
-  },
-  {
-   "title": "The government squeezes in one more startup stake before 2027",
-   "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-   "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
    "source": "TechCrunch",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2027-01-01T00:27:13+00:00"
+   "published": "2027-01-01T17:00:00+00:00"
   },
   {
-   "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-   "link": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
-   "summary": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA's readiness.",
+   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+   "source": "NPR News",
+   "lang": "en",
+   "topic": "world",
+   "rtl": false,
+   "published": "2027-01-01T12:23:19+00:00"
+  },
+  {
+   "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
+   "link": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
+   "summary": "Pope Leo XIV expressed deep sorrow over attacks on Christian communities in northern Mozambique, appealing to authorities to protect religious freedom.",
    "source": "Fox News World",
    "lang": "en",
    "topic": "world",
    "rtl": false,
-   "published": "2027-01-01T10:00:05+00:00"
+   "published": "2027-01-01T16:31:01+00:00"
   },
   {
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "source": "TechCrunch",
+   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+   "source": "Ars Technica",
    "lang": "en",
    "topic": "tech",
    "rtl": false,
-   "published": "2026-12-31T18:30:00+00:00"
+   "published": "2027-01-01T14:11:07+00:00"
   },
   {
    "title": "המערכת קרסה ומילואימניקים עלולים להפסיד עשרות אלפי שקלים מקרן הסיוע",
@@ -203,44 +263,14 @@
    "published": "2027-01-01T09:24:44+00:00"
   },
   {
-   "title": "From Havana: Cuba on edge amid fears of another US attack",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-   "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2027-01-01T08:12:45+00:00"
-  },
-  {
-   "title": "Iran to host foreign ministers of five nations for regional security talks",
-   "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2027-01-01T08:07:19+00:00"
-  },
-  {
-   "title": "שנה חדשה, תקציב לשנתיים: מה כבר יכול להשתבש?",
-   "link": "https://www.ynet.co.il/economy/article/skvzpc7mqg",
-   "summary": "שרת האוצר מקדמת תקציב דו-שנתי שאמור לתת לממשלה שקט פוליטי אך כרוך בסיכון משמעותי, ואמיר ירון מפתיע בהתפטרות מוקדמת. וגם: האימפריה שהחלה בפאי ירקות, מתקפת הסייבר שהשביתה אלפי עסקים בישראל והכלבו הפריזאי שנסגר לאחר 170 שנה | הצמרת הכלכלית – הכתבות הנצפות של השבוע",
+   "title": "אסופה כאוטית: חוק ההסדרים שובר שיאים שליליים | סבר פלוצקר",
+   "link": "https://www.ynet.co.il/economy/article/ryyzqbbm7x",
+   "summary": "טיוטת חוק ההסדרים החדשה מתפרשת על פני קרוב ל-670 עמודים וכוללת כ-100 הצעות חקיקה. לצד רעיונות חיוניים לצמיחה, דחס האוצר רפורמות השייכות למשרדים אחרים - מהפרטת הרכבת ועד פירוק משרד החינוך - מהלך המשדר חיפזון ומסכן את אישור התקציב והקואליציה. פרשנות",
    "source": "Ynet כלכלה",
    "lang": "he",
    "topic": "business",
    "rtl": true,
-   "published": "2027-01-01T04:50:29+00:00"
-  },
-  {
-   "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
-   "link": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
-   "summary": "Iran's military leaders say revenge for former Supreme Leader Ali Khamenei's killing is \"certain,\" warning U.S. strikes would trigger unlimited war.",
-   "source": "Fox News World",
-   "lang": "en",
-   "topic": "world",
-   "rtl": false,
-   "published": "2027-01-01T00:13:50+00:00"
+   "published": "2027-01-01T15:24:50+00:00"
   },
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -251,36 +281,6 @@
    "topic": "business",
    "rtl": false,
    "published": "2027-01-01T10:43:50+00:00"
-  },
-  {
-   "title": "What made California storms bad enough to postpone the Rose Parade",
-   "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-   "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "tech",
-   "rtl": false,
-   "published": "2026-12-31T19:24:54+00:00"
-  },
-  {
-   "title": "מטראמפ ועד ביל גייטס: ההפתעות שהתגלו בקוד המקור של ווינדוס 3.1",
-   "link": "https://www.ynet.co.il/digital/technews/article/bjagir4zmg",
-   "summary": "יותר משלושה עשורים לאחר השקתה של ווינדוס 3.1, קוד המקור של מערכת ההפעלה דלף לרשת וחשף בדיחות גסות, קללות ועקיצות שהשאירו מתכנתי מיקרוסופט בתחילת שנות ה-90. בינתיים, חובבי מחשבים כבר הצליחו להריץ מחדש את מערכת ההפעלה באמצעות הקוד שדלף",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2027-01-01T08:04:31+00:00"
-  },
-  {
-   "title": "השנה שהייתה: מרוץ הבינה המלאכותית הגיע לנקודת רתיחה",
-   "link": "https://www.ynet.co.il/digital/technology/article/sy700nt7zml",
-   "summary": "שנת 2026 עמדה בסימן עלייתם של סוכני הבינה המלאכותית, פריצות דרך מדעיות וגל של מתקפות סייבר מבוססות AI. במקביל, התחרות בין ארה\"ב לסין החריפה וגברו החששות מפני אובדן שליטה על הטכנולוגיה. למרות האזהרות, ההוצאה העולמית על בינה מלאכותית צפויה להגיע בשנה הקרובה לכ-4 טריליון דולר",
-   "source": "Ynet טכנולוגיה",
-   "lang": "he",
-   "topic": "tech",
-   "rtl": true,
-   "published": "2026-12-31T10:42:38+00:00"
   }
  ]
 }
